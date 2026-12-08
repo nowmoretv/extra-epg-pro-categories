@@ -806,11 +806,19 @@ CATEGORIAS = {
         "RedeTV.br": "Rede TV Parana"
     },
     "asia": {
-        "": "",
-        "": "",
-        "": "",
-        "": "",
-        "": ""
+        "AlArabiya.ae": "Al Arabiya",
+        "SkyNewsArabia.ae": "Sky News Arabia",
+        "AlJazeeraEnglish.ae": "Al Jazeera english",
+        "AlJazeeraArabic.uk": "Al Jazeera arabic",
+        "NDTV24x7.in": "NDTV 24x7",
+        "CNA.sg": "CNA Mediacorp",
+        "Channel8.sg": "Channel 8 Mediacorp",
+        "MetroTV.id": "Metro TV ID",
+        "CCTV13.cn": "CCTV13",
+        "ABSCBNNewsChannel.sg": "ABS CBN News Channel",
+        "KBSWorld.pt": "KBS World",
+        "ArirangTV.pt": "Arirang TV",
+        "NHKWorldJapan.fr": "NHK World Japan"
     },
     "africa": {
         "": "",
