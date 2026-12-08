@@ -37,22 +37,22 @@ FUENTES_XML = {
 # ==============================================================================
 
 ETIQUETAS_LIMPIEZA = {
-    "deportes": ["category", "date", "episode-num", "icon", "rating", "series-id", "star-rating", "sub-title"],
-    "cine": ["category", "date", "episode-num", "icon", "rating", "series-id", "star-rating", "sub-title"],
-    "entretenimiento": ["desc", "category", "date", "episode-num", "icon", "rating", "series-id", "star-rating", "sub-title"],
-    "nacionales": ["desc", "category", "date", "episode-num", "icon", "rating", "series-id", "star-rating", "sub-title"],
-    "regionales": ["desc", "category", "date", "episode-num", "icon", "rating", "series-id", "star-rating", "sub-title"],
-    "locales": ["category", "date", "episode-num", "icon", "rating", "series-id", "star-rating", "sub-title"],
-    "europa_occidental": ["desc", "category", "date", "episode-num", "icon", "rating", "series-id", "star-rating", "sub-title"],
-    "europa_central": ["desc", "category", "date", "episode-num", "icon", "rating", "series-id", "star-rating", "sub-title"],
-    "europa_oriental": ["desc", "category", "date", "episode-num", "icon", "rating", "series-id", "star-rating", "sub-title"],
-    "norteamerica": ["desc", "category", "date", "episode-num", "icon", "rating", "series-id", "star-rating", "sub-title"],
-    "centroamerica": ["desc", "category", "date", "episode-num", "icon", "rating", "series-id", "star-rating", "sub-title"],
-    "sudamerica": ["desc", "category", "date", "episode-num", "icon", "rating", "series-id", "star-rating", "sub-title"],
-    "asia": ["desc", "category", "date", "episode-num", "icon", "rating", "series-id", "star-rating", "sub-title"],
-    "africa": ["desc", "category", "date", "episode-num", "icon", "rating", "series-id", "star-rating", "sub-title"],
-    "oceania": ["desc", "category", "date", "episode-num", "icon", "rating", "series-id", "star-rating", "sub-title"],
-    "otros": ["desc", "category", "date", "episode-num", "icon", "rating", "series-id", "star-rating", "sub-title"]
+    "deportes": ["category", "date", "episode-num", "icon", "credits", "rating", "series-id", "star-rating", "sub-title"],
+    "cine": ["category", "date", "episode-num", "icon", "credits", "rating", "series-id", "star-rating", "sub-title"],
+    "entretenimiento": ["desc", "category", "date", "episode-num", "icon", "credits", "rating", "series-id", "star-rating", "sub-title"],
+    "nacionales": ["desc", "category", "date", "episode-num", "icon", "credits", "rating", "series-id", "star-rating", "sub-title"],
+    "regionales": ["desc", "category", "date", "episode-num", "icon", "credits", "rating", "series-id", "star-rating", "sub-title"],
+    "locales": ["category", "date", "episode-num", "icon", "credits", "rating", "series-id", "star-rating", "sub-title"],
+    "europa_occidental": ["desc", "category", "date", "episode-num", "icon", "credits", "rating", "series-id", "star-rating", "sub-title"],
+    "europa_central": ["desc", "category", "date", "episode-num", "icon", "credits", "rating", "series-id", "star-rating", "sub-title"],
+    "europa_oriental": ["desc", "category", "date", "episode-num", "icon", "credits", "rating", "series-id", "star-rating", "sub-title"],
+    "norteamerica": ["desc", "category", "date", "episode-num", "icon", "credits", "rating", "series-id", "star-rating", "sub-title"],
+    "centroamerica": ["desc", "category", "date", "episode-num", "icon", "credits", "rating", "series-id", "star-rating", "sub-title"],
+    "sudamerica": ["desc", "category", "date", "episode-num", "icon", "credits", "rating", "series-id", "star-rating", "sub-title"],
+    "asia": ["desc", "category", "date", "episode-num", "icon", "credits", "rating", "series-id", "star-rating", "sub-title"],
+    "africa": ["desc", "category", "date", "episode-num", "icon", "credits", "rating", "series-id", "star-rating", "sub-title"],
+    "oceania": ["desc", "category", "date", "episode-num", "icon", "credits", "rating", "series-id", "star-rating", "sub-title"],
+    "otros": ["desc", "category", "date", "episode-num", "icon", "credits", "rating", "series-id", "star-rating", "sub-title"]
 }
 
 # Etiquetas a eliminar por defecto si una categoría no está en el diccionario anterior
