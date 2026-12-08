@@ -178,7 +178,10 @@ CATEGORIAS = {
         "FOX SPORTS.mx": "Fox Sports MX",
         "FOX SPORTS 2.mx": "Fox Sports 2 MX",
         "FOX SPORTS 3.mx": "Fox Sports 3 MX",
-        "FOX SPORTS PREMIUM.mx": "Fox Sports Premium MX"
+        "FOX SPORTS PREMIUM.mx": "Fox Sports Premium MX",
+        "Sport1Baltic.lt": "Sport1 Baltic",
+        "Sport2Baltic.lt": "Sport2 Baltic",
+        "Sport4.lt": "Sport4 LT"
     },
     "cine": {
         "Somos Cine": "Somos Cine",
@@ -228,7 +231,25 @@ CATEGORIAS = {
         "ES26000025M": "Hola Play", #SamsungES
         "61922be835f3910007fc58f6": "En el punto de mira",
         "Equipo de investigación": "Equipo de investigacion",
-        "604f8125c6669b00077f7699": "Wipeout"
+        "604f8125c6669b00077f7699": "Wipeout",
+        "Cuéntame": "Cuentame como paso", #DMUMA
+        "Aquí no hay quién viva": "Aqui no hay quien viva", #DMUMA
+        "FoQ": "Fisica o quimica",
+        "683457aebbc703dfd45a89eb": "Merli",
+        "65b91e530d9ab40008340d8d": "Al salir de clase",
+        "657868a7a620e30008fdbfeb": "Embrujadas",
+        "628751bb7154a40007168843": "South Park",
+        "Mr Bean Animated": "Mr Bean Animated", #DMUMA
+        "Kidz": "Kidz Atresplayer", #DMUMA
+        "685a996c7c4f2ad40cb4f276": "Dragon Ball",
+        "680ba8992472a7200a183eb5": "One Piece",
+        "683457e5f59cc6a13212fce4": "Lupin 3rd",
+        "629a066860ef810008267b70": "Detective Conan",
+        "63c69c87808b740007599fe1": "Erase una vez",
+        "Inquietos atresplayer": "Inquietos Atresplayer", #DMUMA
+        "Flooxer": "Flooxer Atresplayer", #DMUMA
+        "60218baa464ef900073168c1": "Empenos a lo bestia",
+        "RekTV": "REK TV"
     },
     "nacionales": {
         "La 1 HD": "La 1", #DMUMA
