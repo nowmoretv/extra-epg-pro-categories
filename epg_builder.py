@@ -821,25 +821,18 @@ CATEGORIAS = {
         "NHKWorldJapan.fr": "NHK World Japan"
     },
     "africa": {
-        "": "",
-        "": "",
-        "": "",
-        "": "",
-        "": ""
+        "Africanews.se": "Africanews",
+        "Medi1TV.fr": "Medi1TV Afrique",
+        "AlMasriyah.ae": "Al Masriyah",
+        "Al24News.ae": "AL24 News"
     },
     "oceania": {
-        "": "",
-        "": "",
-        "": "",
-        "": "",
-        "": ""
+        "ABCNewsNSW.au": "ABC News AU",
+        "ABCTVNSW.au": "ABC TV AU",
+        "News24.au": "News24 AU"
     },
     "otros": {
-        "": "",
-        "": "",
-        "": "",
-        "": "",
-        "": ""
+        "StingrayClassica.es": "Stingray Classica"
     }
     # Puedes añadir todas las categorías que quieras:
     # "deportes": { "id_original": "id_nuevo" },
