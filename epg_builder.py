@@ -503,7 +503,7 @@ CATEGORIAS = {
         "STUDIO47.de": "Studio 47",
         "tvingolstadt.de": "TV Ingolstadt",
         "TVMainfranken.de": "TV Mainfranken",
-        "TVOberfranken.de": "TV Oberfranken ",
+        "TVOberfranken.de": "TV Oberfranken",
         "TVAOstbayern.de": "TVA Regensburg",
         "TVMittelrhein.de": "TV Mittelrhein",
         "SRF 1.ch": "SRF 1",
