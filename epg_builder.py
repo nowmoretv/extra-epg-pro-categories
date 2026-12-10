@@ -682,7 +682,7 @@ CATEGORIAS = {
         "TV8.tr": "TV8 TR",
         "TRT HABER.tr": "TRT Haber",
         "TRT WORLD.tr": "TRT World",
-        "NTV.tr": "NTV RT",
+        "NTV.tr": "NTV TR",
         "HABERTURK.tr": "Haberturk",
         "TGRT HABER.tr": "TGRT Haber",
         "1 Канал.ge": "1TV GE",
