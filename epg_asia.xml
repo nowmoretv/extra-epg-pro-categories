@@ -12,10 +12,6 @@
     <display-name>KBS World</display-name>
     <icon src="https://images.open-epg.com/x2032.png" />
   </channel>
-  <channel id="Al Jazeera arabic">
-    <display-name>Al Jazeera arabic</display-name>
-    <icon src="https://images.open-epg.com/12947.png" />
-  </channel>
   <channel id="Metro TV ID">
     <display-name>Metro TV ID</display-name>
     <icon src="https://images.open-epg.com/x1303.png" />
@@ -32,6 +28,14 @@
     <display-name>Sky News Arabia</display-name>
     <icon src="https://images.open-epg.com/1300090.png" />
   </channel>
+  <channel id="NHK World Japan">
+    <display-name>NHK World Japan</display-name>
+    <icon src="https://images.open-epg.com/19984695.png" />
+  </channel>
+  <channel id="Al Jazeera arabic">
+    <display-name>Al Jazeera arabic</display-name>
+    <icon src="https://images.open-epg.com/12947.png" />
+  </channel>
   <channel id="ABS CBN News Channel">
     <display-name>ABS CBN News Channel</display-name>
     <icon src="https://images.open-epg.com/6751.png" />
@@ -43,10 +47,6 @@
   <channel id="CNA Mediacorp">
     <display-name>CNA Mediacorp</display-name>
     <icon src="https://images.open-epg.com/6766.png" />
-  </channel>
-  <channel id="NHK World Japan">
-    <display-name>NHK World Japan</display-name>
-    <icon src="https://images.open-epg.com/19984695.png" />
   </channel>
   <channel id="NDTV 24x7">
     <display-name>NDTV 24x7</display-name>
@@ -637,6 +637,9 @@
   <programme start="20261218050000 +0000" stop="20261218053000 +0000" channel="NHK World Japan">
     <title>NHK Newsline</title>
   </programme>
+  <programme start="20261218053000 +0000" stop="20261218060000 +0000" channel="NHK World Japan">
+    <title>Today's Close-up</title>
+  </programme>
   <programme start="20261216000000 +0000" stop="20261216003000 +0000" channel="NDTV 24x7">
     <title>India Matters</title>
   </programme>
@@ -891,123 +894,6 @@
   </programme>
   <programme start="20261217180000 +0000" stop="20261217183000 +0000" channel="NDTV 24x7">
     <title>News</title>
-  </programme>
-  <programme start="20261216000000 +0000" stop="20261216000500 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261216000500 +0000" stop="20261216003000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261216003000 +0000" stop="20261216010000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261216010000 +0000" stop="20261216010500 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261216010500 +0000" stop="20261216013000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261216013000 +0000" stop="20261216015500 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261216015500 +0000" stop="20261216020000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261216020000 +0000" stop="20261216020500 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261216020500 +0000" stop="20261216023000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261216023000 +0000" stop="20261216030000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261216030000 +0000" stop="20261216030500 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261216030500 +0000" stop="20261216033000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261216033000 +0000" stop="20261216040000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261216040000 +0000" stop="20261216040500 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261216040500 +0000" stop="20261216043000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261216043000 +0000" stop="20261216050000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261216050000 +0000" stop="20261216053000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261216053000 +0000" stop="20261216055500 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261216055500 +0000" stop="20261216060000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261216060000 +0000" stop="20261216062500 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261216062500 +0000" stop="20261216063000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261216063000 +0000" stop="20261216065500 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261216065500 +0000" stop="20261216070000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261216070000 +0000" stop="20261216070500 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261216070500 +0000" stop="20261216072500 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261216072500 +0000" stop="20261216073000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261216073000 +0000" stop="20261216075500 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261216075500 +0000" stop="20261216080000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261216080000 +0000" stop="20261216080500 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261216080500 +0000" stop="20261216082500 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261216082500 +0000" stop="20261216083000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261216083000 +0000" stop="20261216090000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261216090000 +0000" stop="20261216090500 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261216090500 +0000" stop="20261216093000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261216093000 +0000" stop="20261216100000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261216100000 +0000" stop="20261216103000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261216103000 +0000" stop="20261216110000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261216110000 +0000" stop="20261216113000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261216113000 +0000" stop="20261216120000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
   </programme>
   <programme start="20261216120000 +0000" stop="20261216120500 +0000" channel="Metro TV ID">
     <title>Metro TV</title>
@@ -1399,6 +1285,12 @@
   <programme start="20261218050000 +0000" stop="20261218053000 +0000" channel="Metro TV ID">
     <title>Metro TV</title>
   </programme>
+  <programme start="20261218053000 +0000" stop="20261218055500 +0000" channel="Metro TV ID">
+    <title>Metro TV</title>
+  </programme>
+  <programme start="20261218055500 +0000" stop="20261218060000 +0000" channel="Metro TV ID">
+    <title>Metro TV</title>
+  </programme>
   <programme start="20261216000000 +0000" stop="20261216003000 +0000" channel="Arirang TV">
     <title>Arirang Special</title>
   </programme>
@@ -1753,32 +1645,8 @@
   <programme start="20261218050000 +0000" stop="20261218053000 +0000" channel="Arirang TV">
     <title>K-Culture Dive</title>
   </programme>
-  <programme start="20261216000500 +0000" stop="20261216001000 +0000" channel="KBS World">
-    <title>National Heritage Pilgrimage De O</title>
-  </programme>
-  <programme start="20261216001000 +0000" stop="20261216002500 +0000" channel="KBS World">
-    <title>The Seasons W</title>
-  </programme>
-  <programme start="20261216002500 +0000" stop="20261216010000 +0000" channel="KBS World">
-    <title>Mission: Mompossible</title>
-  </programme>
-  <programme start="20261216010000 +0000" stop="20261216014000 +0000" channel="KBS World">
-    <title>A Trap Called Desire</title>
-  </programme>
-  <programme start="20261216014000 +0000" stop="20261216022000 +0000" channel="KBS World">
-    <title>Pearl in Red</title>
-  </programme>
-  <programme start="20261216022000 +0000" stop="20261216033500 +0000" channel="KBS World">
-    <title>Love on the Menu</title>
-  </programme>
-  <programme start="20261216033500 +0000" stop="20261216034000 +0000" channel="KBS World">
-    <title>ROUND PLAYLIST</title>
-  </programme>
-  <programme start="20261216034000 +0000" stop="20261216045500 +0000" channel="KBS World">
-    <title>The Detox Project</title>
-  </programme>
-  <programme start="20261216045500 +0000" stop="20261216051000 +0000" channel="KBS World">
-    <title>My Run, My Way</title>
+  <programme start="20261218053000 +0000" stop="20261218060000 +0000" channel="Arirang TV">
+    <title>News Generation</title>
   </programme>
   <programme start="20261216051000 +0000" stop="20261216062500 +0000" channel="KBS World">
     <title>Villains Everywhere</title>
@@ -2239,6 +2107,9 @@
   <programme start="20261218050000 +0000" stop="20261218053000 +0000" channel="ABS CBN News Channel">
     <title>24X24</title>
   </programme>
+  <programme start="20261218053000 +0000" stop="20261218060000 +0000" channel="ABS CBN News Channel">
+    <title>24X24</title>
+  </programme>
   <programme start="20261216000000 +0000" stop="20261216010000 +0000" channel="Channel 8 Mediacorp">
     <title>Indebted - EP 14 / 非比寻偿</title>
   </programme>
@@ -2502,6 +2373,9 @@
   </programme>
   <programme start="20261218050000 +0000" stop="20261218053000 +0000" channel="Channel 8 Mediacorp">
     <title>(Live) News 8 At One / 一点新闻</title>
+  </programme>
+  <programme start="20261218053000 +0000" stop="20261218060000 +0000" channel="Channel 8 Mediacorp">
+    <title>Lo And Behold - EP 2409 / 愛回家之开心速递</title>
   </programme>
   <programme start="20261216020000 +0000" stop="20261216030000 +0000" channel="CNA Mediacorp">
     <title>Inside The Great ATM Heist</title>
@@ -2881,6 +2755,39 @@
   <programme start="20261217233000 +0000" stop="20261218000000 +0000" channel="Al Arabiya">
     <title>The Political Memory</title>
   </programme>
+  <programme start="20261218000000 +0000" stop="20261218000500 +0000" channel="Al Arabiya">
+    <title>Al Arabiya News</title>
+  </programme>
+  <programme start="20261218000500 +0000" stop="20261218010000 +0000" channel="Al Arabiya">
+    <title>An Hour Of Discussion</title>
+  </programme>
+  <programme start="20261218010000 +0000" stop="20261218013000 +0000" channel="Al Arabiya">
+    <title>Al Arabiya News</title>
+  </programme>
+  <programme start="20261218013000 +0000" stop="20261218020000 +0000" channel="Al Arabiya">
+    <title>Do They Not Understand?</title>
+  </programme>
+  <programme start="20261218020000 +0000" stop="20261218020500 +0000" channel="Al Arabiya">
+    <title>Al Arabiya News</title>
+  </programme>
+  <programme start="20261218020500 +0000" stop="20261218030000 +0000" channel="Al Arabiya">
+    <title>Out Of The Box</title>
+  </programme>
+  <programme start="20261218030000 +0000" stop="20261218030500 +0000" channel="Al Arabiya">
+    <title>Al Arabiya News</title>
+  </programme>
+  <programme start="20261218030500 +0000" stop="20261218040000 +0000" channel="Al Arabiya">
+    <title>Goal!</title>
+  </programme>
+  <programme start="20261218040000 +0000" stop="20261218050000 +0000" channel="Al Arabiya">
+    <title>Al Arabiya News</title>
+  </programme>
+  <programme start="20261218050000 +0000" stop="20261218053000 +0000" channel="Al Arabiya">
+    <title>Al Arabiya News</title>
+  </programme>
+  <programme start="20261218053000 +0000" stop="20261218060000 +0000" channel="Al Arabiya">
+    <title>Chapter Of The Article</title>
+  </programme>
   <programme start="20261216000000 +0000" stop="20261216010000 +0000" channel="Al Jazeera english">
     <title>Newshour</title>
   </programme>
@@ -3103,6 +3010,33 @@
   <programme start="20261217233000 +0000" stop="20261218000000 +0000" channel="Al Jazeera english">
     <title>Inside Story</title>
   </programme>
+  <programme start="20261218000000 +0000" stop="20261218010000 +0000" channel="Al Jazeera english">
+    <title>Newshour</title>
+  </programme>
+  <programme start="20261218010000 +0000" stop="20261218020000 +0000" channel="Al Jazeera english">
+    <title>Witness</title>
+  </programme>
+  <programme start="20261218020000 +0000" stop="20261218030000 +0000" channel="Al Jazeera english">
+    <title>Newshour</title>
+  </programme>
+  <programme start="20261218030000 +0000" stop="20261218033000 +0000" channel="Al Jazeera english">
+    <title>News Live</title>
+  </programme>
+  <programme start="20261218033000 +0000" stop="20261218040000 +0000" channel="Al Jazeera english">
+    <title>People and Power</title>
+  </programme>
+  <programme start="20261218040000 +0000" stop="20261218043000 +0000" channel="Al Jazeera english">
+    <title>News Live</title>
+  </programme>
+  <programme start="20261218043000 +0000" stop="20261218050000 +0000" channel="Al Jazeera english">
+    <title>Dying Earth</title>
+  </programme>
+  <programme start="20261218050000 +0000" stop="20261218053000 +0000" channel="Al Jazeera english">
+    <title>News Live</title>
+  </programme>
+  <programme start="20261218053000 +0000" stop="20261218060000 +0000" channel="Al Jazeera english">
+    <title>Inside Story</title>
+  </programme>
   <programme start="20261216000000 +0000" stop="20261216010000 +0000" channel="Sky News Arabia">
     <title>سكاي نيوز عربية</title>
   </programme>
@@ -3245,6 +3179,24 @@
     <title>سكاي نيوز عربية</title>
   </programme>
   <programme start="20261217230000 +0000" stop="20261218000000 +0000" channel="Sky News Arabia">
+    <title>سكاي نيوز عربية</title>
+  </programme>
+  <programme start="20261218000000 +0000" stop="20261218010000 +0000" channel="Sky News Arabia">
+    <title>سكاي نيوز عربية</title>
+  </programme>
+  <programme start="20261218010000 +0000" stop="20261218020000 +0000" channel="Sky News Arabia">
+    <title>سكاي نيوز عربية</title>
+  </programme>
+  <programme start="20261218020000 +0000" stop="20261218030000 +0000" channel="Sky News Arabia">
+    <title>سكاي نيوز عربية</title>
+  </programme>
+  <programme start="20261218030000 +0000" stop="20261218040000 +0000" channel="Sky News Arabia">
+    <title>سكاي نيوز عربية</title>
+  </programme>
+  <programme start="20261218040000 +0000" stop="20261218050000 +0000" channel="Sky News Arabia">
+    <title>سكاي نيوز عربية</title>
+  </programme>
+  <programme start="20261218050000 +0000" stop="20261218060000 +0000" channel="Sky News Arabia">
     <title>سكاي نيوز عربية</title>
   </programme>
   <programme start="20261216000000 +0000" stop="20261216000500 +0000" channel="Al Jazeera arabic">

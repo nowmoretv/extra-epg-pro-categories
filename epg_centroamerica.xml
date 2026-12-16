@@ -1,8 +1,16 @@
 <?xml version='1.0' encoding='utf-8'?>
 <tv generator_info_name="EPG - Centroamerica">
-  <channel id="TV8 CBC">
-    <display-name>TV8 CBC</display-name>
-    <icon src="https://images.open-epg.com/x352.png" />
+  <channel id="Digital 15 Telemicro">
+    <display-name>Digital 15 Telemicro</display-name>
+    <icon src="https://images.open-epg.com/17956445.png" />
+  </channel>
+  <channel id="Canal 5 Telemicro">
+    <display-name>Canal 5 Telemicro</display-name>
+    <icon src="https://images.open-epg.com/2118.png" />
+  </channel>
+  <channel id="Color Vision DO">
+    <display-name>Color Vision DO</display-name>
+    <icon src="https://images.open-epg.com/18921231.png" />
   </channel>
   <channel id="Canal 4 Repretel">
     <display-name>Canal 4 Repretel</display-name>
@@ -15,18 +23,6 @@
   <channel id="Canal 8 Multimedios">
     <display-name>Canal 8 Multimedios</display-name>
     <icon src="https://images.open-epg.com/5192.png" />
-  </channel>
-  <channel id="Digital 15 Telemicro">
-    <display-name>Digital 15 Telemicro</display-name>
-    <icon src="https://images.open-epg.com/17956445.png" />
-  </channel>
-  <channel id="Canal 5 Telemicro">
-    <display-name>Canal 5 Telemicro</display-name>
-    <icon src="https://images.open-epg.com/2118.png" />
-  </channel>
-  <channel id="Color Vision DO">
-    <display-name>Color Vision DO</display-name>
-    <icon src="https://images.open-epg.com/18921231.png" />
   </channel>
   <channel id="Canal 10 SV">
     <display-name>Canal 10 SV</display-name>
@@ -60,18 +56,6 @@
     <display-name>TV Azteca Guate</display-name>
     <icon src="https://images.open-epg.com/18815.png" />
   </channel>
-  <channel id="TVN PA">
-    <display-name>TVN PA</display-name>
-    <icon src="https://images.open-epg.com/18927391.png" />
-  </channel>
-  <channel id="Cubavision Internacional">
-    <display-name>Cubavision Internacional</display-name>
-    <icon src="https://images.open-epg.com/4980.png" />
-  </channel>
-  <channel id="Cubavision">
-    <display-name>Cubavision</display-name>
-    <icon src="https://images.open-epg.com/12665652.png" />
-  </channel>
   <channel id="Canal 11 HN">
     <display-name>Canal 11 HN</display-name>
     <icon src="https://images.open-epg.com/18120.png" />
@@ -88,31 +72,26 @@
     <display-name>VTV HN</display-name>
     <icon src="https://images.open-epg.com/18226.png" />
   </channel>
+  <channel id="TVN PA">
+    <display-name>TVN PA</display-name>
+    <icon src="https://images.open-epg.com/18927391.png" />
+  </channel>
+  <channel id="Cubavision">
+    <display-name>Cubavision</display-name>
+    <icon src="https://images.open-epg.com/12665652.png" />
+  </channel>
+  <channel id="TV8 CBC">
+    <display-name>TV8 CBC</display-name>
+    <icon src="https://images.open-epg.com/x352.png" />
+  </channel>
   <channel id="TVJ JM">
     <display-name>TVJ JM</display-name>
     <icon src="https://images.open-epg.com/x339.png" />
   </channel>
-  <programme start="20261216000000 +0000" stop="20261216003000 +0000" channel="TV8 CBC">
-    <title>Coronation Street</title>
-  </programme>
-  <programme start="20261216003000 +0000" stop="20261216010000 +0000" channel="TV8 CBC">
-    <title>Family Feud Canada</title>
-  </programme>
-  <programme start="20261216010000 +0000" stop="20261216030000 +0000" channel="TV8 CBC">
-    <title>Last Holiday</title>
-  </programme>
-  <programme start="20261216030000 +0000" stop="20261216040000 +0000" channel="TV8 CBC">
-    <title>Live: The National</title>
-  </programme>
-  <programme start="20261216040000 +0000" stop="20261216043000 +0000" channel="TV8 CBC">
-    <title>Live: CBC News: Late Night</title>
-  </programme>
-  <programme start="20261216043000 +0000" stop="20261216050000 +0000" channel="TV8 CBC">
-    <title>This Hour Has 22 Minutes</title>
-  </programme>
-  <programme start="20261216050000 +0000" stop="20261216053000 +0000" channel="TV8 CBC">
-    <title>Coronation Street</title>
-  </programme>
+  <channel id="Cubavision Internacional">
+    <display-name>Cubavision Internacional</display-name>
+    <icon src="https://images.open-epg.com/4980.png" />
+  </channel>
   <programme start="20261216053000 +0000" stop="20261216073000 +0000" channel="TV8 CBC">
     <title>Once Upon a Murdoch Christmas</title>
   </programme>
@@ -374,6 +353,9 @@
   <programme start="20261218050000 +0000" stop="20261218053000 +0000" channel="TV8 CBC">
     <title>Coronation Street</title>
   </programme>
+  <programme start="20261218053000 +0000" stop="20261218073000 +0000" channel="TV8 CBC">
+    <title>Murdoch Mysteries: Home for the Holidays</title>
+  </programme>
   <programme start="20261216000000 +0000" stop="20261216010000 +0000" channel="Canal 4 Repretel">
     <title>Corazones heridos</title>
   </programme>
@@ -407,16 +389,52 @@
   <programme start="20261216183000 +0000" stop="20261216200000 +0000" channel="Canal 4 Repretel">
     <title>Perdoname</title>
   </programme>
-  <programme start="20261216200000 +0000" stop="20261216210000 +0000" channel="Canal 4 Repretel">
+  <programme start="20261216200000 +0000" stop="20261216214500 +0000" channel="Canal 4 Repretel">
     <title>Soltero con Hijas</title>
-  </programme>
-  <programme start="20261216210000 +0000" stop="20261216214500 +0000" channel="Canal 4 Repretel">
-    <title>Vencer el Miedo</title>
   </programme>
   <programme start="20261216214500 +0000" stop="20261216223000 +0000" channel="Canal 4 Repretel">
     <title>Corona de Lágrimas</title>
   </programme>
   <programme start="20261216223000 +0000" stop="20261217000000 +0000" channel="Canal 4 Repretel">
+    <title>Perdoname</title>
+  </programme>
+  <programme start="20261217000000 +0000" stop="20261217010000 +0000" channel="Canal 4 Repretel">
+    <title>Corazones heridos</title>
+  </programme>
+  <programme start="20261217010000 +0000" stop="20261217014500 +0000" channel="Canal 4 Repretel">
+    <title>Si nos dejan</title>
+  </programme>
+  <programme start="20261217014500 +0000" stop="20261217023000 +0000" channel="Canal 4 Repretel">
+    <title>Cuando los ángeles caen</title>
+  </programme>
+  <programme start="20261217023000 +0000" stop="20261217033000 +0000" channel="Canal 4 Repretel">
+    <title>Minas de Pasión</title>
+  </programme>
+  <programme start="20261217033000 +0000" stop="20261217050000 +0000" channel="Canal 4 Repretel">
+    <title>Tierra amarga</title>
+  </programme>
+  <programme start="20261217050000 +0000" stop="20261217060000 +0000" channel="Canal 4 Repretel">
+    <title>Esto ya es personal</title>
+  </programme>
+  <programme start="20261217060000 +0000" stop="20261217160000 +0000" channel="Canal 4 Repretel">
+    <title>Fuera del aire</title>
+  </programme>
+  <programme start="20261217160000 +0000" stop="20261217173000 +0000" channel="Canal 4 Repretel">
+    <title>Soltero con Hijas</title>
+  </programme>
+  <programme start="20261217173000 +0000" stop="20261217183000 +0000" channel="Canal 4 Repretel">
+    <title>Corona de Lágrimas</title>
+  </programme>
+  <programme start="20261217183000 +0000" stop="20261217200000 +0000" channel="Canal 4 Repretel">
+    <title>Perdoname</title>
+  </programme>
+  <programme start="20261217200000 +0000" stop="20261217214500 +0000" channel="Canal 4 Repretel">
+    <title>Soltero con Hijas</title>
+  </programme>
+  <programme start="20261217214500 +0000" stop="20261217223000 +0000" channel="Canal 4 Repretel">
+    <title>Corona de Lágrimas</title>
+  </programme>
+  <programme start="20261217223000 +0000" stop="20261218000000 +0000" channel="Canal 4 Repretel">
     <title>Perdoname</title>
   </programme>
   <programme start="20261216005500 +0000" stop="20261216020000 +0000" channel="Canal 6 Repretel">
@@ -548,92 +566,134 @@
   <programme start="20261218050000 +0000" stop="20261218060000 +0000" channel="Canal 6 Repretel">
     <title>Mujer Casos de la Vida Real</title>
   </programme>
-  <programme start="20261216000000 +0000" stop="20261216010000 +0000" channel="Canal 8 Multimedios">
-    <title>Telediario internacional</title>
-  </programme>
-  <programme start="20261216010000 +0000" stop="20261216020000 +0000" channel="Canal 8 Multimedios">
-    <title>Inaudito Revelaciones</title>
-  </programme>
-  <programme start="20261216020000 +0000" stop="20261216030000 +0000" channel="Canal 8 Multimedios">
-    <title>Homenaje</title>
-  </programme>
-  <programme start="20261216030000 +0000" stop="20261216050000 +0000" channel="Canal 8 Multimedios">
-    <title>Telediario en directo</title>
-  </programme>
-  <programme start="20261216050000 +0000" stop="20261216060000 +0000" channel="Canal 8 Multimedios">
-    <title>Telediario internacional</title>
-  </programme>
-  <programme start="20261216060000 +0000" stop="20261216070000 +0000" channel="Canal 8 Multimedios">
-    <title>Tocando al corazón</title>
-  </programme>
   <programme start="20261216070000 +0000" stop="20261216080000 +0000" channel="Canal 8 Multimedios">
-    <title>Mi casa es su casa</title>
-  </programme>
-  <programme start="20261216080000 +0000" stop="20261216090000 +0000" channel="Canal 8 Multimedios">
     <title>Alerta 8</title>
   </programme>
-  <programme start="20261216090000 +0000" stop="20261216110000 +0000" channel="Canal 8 Multimedios">
+  <programme start="20261216080000 +0000" stop="20261216100000 +0000" channel="Canal 8 Multimedios">
     <title>Telediario estelar</title>
   </programme>
-  <programme start="20261216110000 +0000" stop="20261216120000 +0000" channel="Canal 8 Multimedios">
+  <programme start="20261216100000 +0000" stop="20261216110000 +0000" channel="Canal 8 Multimedios">
     <title>No mientas, el show</title>
   </programme>
-  <programme start="20261216120000 +0000" stop="20261216123000 +0000" channel="Canal 8 Multimedios">
+  <programme start="20261216110000 +0000" stop="20261216113000 +0000" channel="Canal 8 Multimedios">
     <title>Fútbol al día</title>
   </programme>
-  <programme start="20261216123000 +0000" stop="20261216133000 +0000" channel="Canal 8 Multimedios">
+  <programme start="20261216113000 +0000" stop="20261216123000 +0000" channel="Canal 8 Multimedios">
     <title>El mundialito</title>
   </programme>
-  <programme start="20261216133000 +0000" stop="20261216150000 +0000" channel="Canal 8 Multimedios">
+  <programme start="20261216123000 +0000" stop="20261216140000 +0000" channel="Canal 8 Multimedios">
     <title>El Curubito</title>
   </programme>
-  <programme start="20261216150000 +0000" stop="20261216170000 +0000" channel="Canal 8 Multimedios">
+  <programme start="20261216140000 +0000" stop="20261216160000 +0000" channel="Canal 8 Multimedios">
     <title>Es show</title>
   </programme>
-  <programme start="20261216170000 +0000" stop="20261216180000 +0000" channel="Canal 8 Multimedios">
+  <programme start="20261216160000 +0000" stop="20261216170000 +0000" channel="Canal 8 Multimedios">
     <title>Mi casa es su casa</title>
   </programme>
-  <programme start="20261216180000 +0000" stop="20261216190000 +0000" channel="Canal 8 Multimedios">
+  <programme start="20261216170000 +0000" stop="20261216180000 +0000" channel="Canal 8 Multimedios">
     <title>TD Internacional</title>
   </programme>
-  <programme start="20261216190000 +0000" stop="20261216200000 +0000" channel="Canal 8 Multimedios">
+  <programme start="20261216180000 +0000" stop="20261216190000 +0000" channel="Canal 8 Multimedios">
     <title>Inaudito Revelaciones</title>
   </programme>
-  <programme start="20261216200000 +0000" stop="20261216210000 +0000" channel="Canal 8 Multimedios">
+  <programme start="20261216190000 +0000" stop="20261216200000 +0000" channel="Canal 8 Multimedios">
     <title>Mi casa es su casa</title>
   </programme>
-  <programme start="20261216210000 +0000" stop="20261216213000 +0000" channel="Canal 8 Multimedios">
+  <programme start="20261216200000 +0000" stop="20261216203000 +0000" channel="Canal 8 Multimedios">
     <title>Problemas y soluciones</title>
   </programme>
-  <programme start="20261216213000 +0000" stop="20261216220000 +0000" channel="Canal 8 Multimedios">
+  <programme start="20261216203000 +0000" stop="20261216210000 +0000" channel="Canal 8 Multimedios">
     <title>Testigo Directo</title>
   </programme>
-  <programme start="20261216220000 +0000" stop="20261216230000 +0000" channel="Canal 8 Multimedios">
+  <programme start="20261216210000 +0000" stop="20261216220000 +0000" channel="Canal 8 Multimedios">
     <title>Homenaje</title>
   </programme>
-  <programme start="20261216230000 +0000" stop="20261217000000 +0000" channel="Canal 8 Multimedios">
+  <programme start="20261216220000 +0000" stop="20261216230000 +0000" channel="Canal 8 Multimedios">
     <title>Alerta 8</title>
   </programme>
-  <programme start="20261217000000 +0000" stop="20261217010000 +0000" channel="Canal 8 Multimedios">
+  <programme start="20261216230000 +0000" stop="20261217000000 +0000" channel="Canal 8 Multimedios">
     <title>Telediario internacional</title>
   </programme>
-  <programme start="20261217010000 +0000" stop="20261217020000 +0000" channel="Canal 8 Multimedios">
+  <programme start="20261217000000 +0000" stop="20261217010000 +0000" channel="Canal 8 Multimedios">
     <title>Inaudito Revelaciones</title>
   </programme>
-  <programme start="20261217020000 +0000" stop="20261217030000 +0000" channel="Canal 8 Multimedios">
+  <programme start="20261217010000 +0000" stop="20261217020000 +0000" channel="Canal 8 Multimedios">
     <title>Homenaje</title>
   </programme>
-  <programme start="20261217030000 +0000" stop="20261217050000 +0000" channel="Canal 8 Multimedios">
+  <programme start="20261217020000 +0000" stop="20261217040000 +0000" channel="Canal 8 Multimedios">
     <title>Telediario en directo</title>
   </programme>
-  <programme start="20261217050000 +0000" stop="20261217060000 +0000" channel="Canal 8 Multimedios">
+  <programme start="20261217040000 +0000" stop="20261217050000 +0000" channel="Canal 8 Multimedios">
     <title>Telediario internacional</title>
   </programme>
-  <programme start="20261217060000 +0000" stop="20261217070000 +0000" channel="Canal 8 Multimedios">
+  <programme start="20261217050000 +0000" stop="20261217060000 +0000" channel="Canal 8 Multimedios">
     <title>Tocando al corazón</title>
   </programme>
-  <programme start="20261217070000 +0000" stop="20261217080000 +0000" channel="Canal 8 Multimedios">
+  <programme start="20261217060000 +0000" stop="20261217070000 +0000" channel="Canal 8 Multimedios">
     <title>Mi casa es su casa</title>
+  </programme>
+  <programme start="20261217070000 +0000" stop="20261217080000 +0000" channel="Canal 8 Multimedios">
+    <title>Alerta 8</title>
+  </programme>
+  <programme start="20261217080000 +0000" stop="20261217100000 +0000" channel="Canal 8 Multimedios">
+    <title>Telediario estelar</title>
+  </programme>
+  <programme start="20261217100000 +0000" stop="20261217110000 +0000" channel="Canal 8 Multimedios">
+    <title>No mientas, el show</title>
+  </programme>
+  <programme start="20261217110000 +0000" stop="20261217113000 +0000" channel="Canal 8 Multimedios">
+    <title>Fútbol al día</title>
+  </programme>
+  <programme start="20261217113000 +0000" stop="20261217123000 +0000" channel="Canal 8 Multimedios">
+    <title>El mundialito</title>
+  </programme>
+  <programme start="20261217123000 +0000" stop="20261217140000 +0000" channel="Canal 8 Multimedios">
+    <title>Programación local</title>
+  </programme>
+  <programme start="20261217140000 +0000" stop="20261217160000 +0000" channel="Canal 8 Multimedios">
+    <title>Es show</title>
+  </programme>
+  <programme start="20261217160000 +0000" stop="20261217170000 +0000" channel="Canal 8 Multimedios">
+    <title>Mi casa es su casa</title>
+  </programme>
+  <programme start="20261217170000 +0000" stop="20261217180000 +0000" channel="Canal 8 Multimedios">
+    <title>TD Internacional</title>
+  </programme>
+  <programme start="20261217180000 +0000" stop="20261217190000 +0000" channel="Canal 8 Multimedios">
+    <title>Inaudito Revelaciones</title>
+  </programme>
+  <programme start="20261217190000 +0000" stop="20261217200000 +0000" channel="Canal 8 Multimedios">
+    <title>Mi casa es su casa</title>
+  </programme>
+  <programme start="20261217200000 +0000" stop="20261217203000 +0000" channel="Canal 8 Multimedios">
+    <title>Problemas y soluciones</title>
+  </programme>
+  <programme start="20261217203000 +0000" stop="20261217210000 +0000" channel="Canal 8 Multimedios">
+    <title>Testigo Directo</title>
+  </programme>
+  <programme start="20261217210000 +0000" stop="20261217220000 +0000" channel="Canal 8 Multimedios">
+    <title>Homenaje</title>
+  </programme>
+  <programme start="20261217220000 +0000" stop="20261217230000 +0000" channel="Canal 8 Multimedios">
+    <title>Alerta 8</title>
+  </programme>
+  <programme start="20261217230000 +0000" stop="20261218000000 +0000" channel="Canal 8 Multimedios">
+    <title>Telediario internacional</title>
+  </programme>
+  <programme start="20261218000000 +0000" stop="20261218010000 +0000" channel="Canal 8 Multimedios">
+    <title>Inaudito Revelaciones</title>
+  </programme>
+  <programme start="20261218010000 +0000" stop="20261218020000 +0000" channel="Canal 8 Multimedios">
+    <title>Homenaje</title>
+  </programme>
+  <programme start="20261218020000 +0000" stop="20261218040000 +0000" channel="Canal 8 Multimedios">
+    <title>Telediario en directo</title>
+  </programme>
+  <programme start="20261218040000 +0000" stop="20261218050000 +0000" channel="Canal 8 Multimedios">
+    <title>Telediario internacional</title>
+  </programme>
+  <programme start="20261218050000 +0000" stop="20261218060000 +0000" channel="Canal 8 Multimedios">
+    <title>Tocando al corazón</title>
   </programme>
   <programme start="20261216020000 +0000" stop="20261216030000 +0000" channel="Digital 15 Telemicro">
     <title>Echando el pulso</title>
@@ -675,6 +735,48 @@
     <title>Portada digital</title>
   </programme>
   <programme start="20261216230000 +0000" stop="20261217020000 +0000" channel="Digital 15 Telemicro">
+    <title>Juegos de pelota invernal</title>
+  </programme>
+  <programme start="20261217020000 +0000" stop="20261217030000 +0000" channel="Digital 15 Telemicro">
+    <title>Echando el pulso</title>
+  </programme>
+  <programme start="20261217030000 +0000" stop="20261217040000 +0000" channel="Digital 15 Telemicro">
+    <title>Noticiero Digital 15</title>
+  </programme>
+  <programme start="20261217040000 +0000" stop="20261217090000 +0000" channel="Digital 15 Telemicro">
+    <title>Bloque de repeticiones</title>
+  </programme>
+  <programme start="20261217090000 +0000" stop="20261217120000 +0000" channel="Digital 15 Telemicro">
+    <title>La opción de la mañana</title>
+  </programme>
+  <programme start="20261217120000 +0000" stop="20261217130000 +0000" channel="Digital 15 Telemicro">
+    <title>La revista del 15</title>
+  </programme>
+  <programme start="20261217130000 +0000" stop="20261217140000 +0000" channel="Digital 15 Telemicro">
+    <title>La belleza es mia</title>
+  </programme>
+  <programme start="20261217140000 +0000" stop="20261217150000 +0000" channel="Digital 15 Telemicro">
+    <title>Ponte fit</title>
+  </programme>
+  <programme start="20261217150000 +0000" stop="20261217160000 +0000" channel="Digital 15 Telemicro">
+    <title>Chispita</title>
+  </programme>
+  <programme start="20261217160000 +0000" stop="20261217190000 +0000" channel="Digital 15 Telemicro">
+    <title>Extremo a extremo</title>
+  </programme>
+  <programme start="20261217190000 +0000" stop="20261217200000 +0000" channel="Digital 15 Telemicro">
+    <title>Como dice el dicho</title>
+  </programme>
+  <programme start="20261217200000 +0000" stop="20261217210000 +0000" channel="Digital 15 Telemicro">
+    <title>Rebelde</title>
+  </programme>
+  <programme start="20261217210000 +0000" stop="20261217220000 +0000" channel="Digital 15 Telemicro">
+    <title>El premio mayor</title>
+  </programme>
+  <programme start="20261217220000 +0000" stop="20261217230000 +0000" channel="Digital 15 Telemicro">
+    <title>Portada digital</title>
+  </programme>
+  <programme start="20261217230000 +0000" stop="20261218020000 +0000" channel="Digital 15 Telemicro">
     <title>Juegos de pelota invernal</title>
   </programme>
   <programme start="20261216000000 +0000" stop="20261216010000 +0000" channel="Canal 5 Telemicro">
@@ -815,6 +917,9 @@
   <programme start="20261218043000 +0000" stop="20261218053000 +0000" channel="Canal 5 Telemicro">
     <title>Primer impacto</title>
   </programme>
+  <programme start="20261218053000 +0000" stop="20261218063000 +0000" channel="Canal 5 Telemicro">
+    <title>De Extremo a Extremo</title>
+  </programme>
   <programme start="20261216000000 +0000" stop="20261216010000 +0000" channel="Color Vision DO">
     <title>Bemberé</title>
   </programme>
@@ -875,14 +980,65 @@
   <programme start="20261216230000 +0000" stop="20261217000000 +0000" channel="Color Vision DO">
     <title>Noticias y mucho más</title>
   </programme>
-  <programme start="20261216000000 +0000" stop="20261216010000 +0000" channel="Canal 10 SV">
-    <title>+ Deportes</title>
+  <programme start="20261217000000 +0000" stop="20261217010000 +0000" channel="Color Vision DO">
+    <title>Bemberé</title>
   </programme>
-  <programme start="20261216010000 +0000" stop="20261216020000 +0000" channel="Canal 10 SV">
-    <title>Noticiero El Salvador</title>
+  <programme start="20261217010000 +0000" stop="20261217020000 +0000" channel="Color Vision DO">
+    <title>Dominicanos a simple vista</title>
   </programme>
-  <programme start="20261216020000 +0000" stop="20261216030000 +0000" channel="Canal 10 SV">
-    <title>Noticiero El Salvador, entrevista</title>
+  <programme start="20261217020000 +0000" stop="20261217030000 +0000" channel="Color Vision DO">
+    <title>Noticias SIN: Edición estelar</title>
+  </programme>
+  <programme start="20261217030000 +0000" stop="20261217040000 +0000" channel="Color Vision DO">
+    <title>Juegos del destino</title>
+  </programme>
+  <programme start="20261217040000 +0000" stop="20261217050000 +0000" channel="Color Vision DO">
+    <title>Oye país</title>
+  </programme>
+  <programme start="20261217050000 +0000" stop="20261217053000 +0000" channel="Color Vision DO">
+    <title>Problemas y soluciones</title>
+  </programme>
+  <programme start="20261217053000 +0000" stop="20261217063000 +0000" channel="Color Vision DO">
+    <title>Es temprano todavía</title>
+  </programme>
+  <programme start="20261217063000 +0000" stop="20261217073000 +0000" channel="Color Vision DO">
+    <title>Noticias Sin</title>
+  </programme>
+  <programme start="20261217073000 +0000" stop="20261217090000 +0000" channel="Color Vision DO">
+    <title>El show del mediodía</title>
+  </programme>
+  <programme start="20261217090000 +0000" stop="20261217120000 +0000" channel="Color Vision DO">
+    <title>Hoy Mismo</title>
+  </programme>
+  <programme start="20261217120000 +0000" stop="20261217140000 +0000" channel="Color Vision DO">
+    <title>El Despertador</title>
+  </programme>
+  <programme start="20261217140000 +0000" stop="20261217150000 +0000" channel="Color Vision DO">
+    <title>Flor salvaje</title>
+  </programme>
+  <programme start="20261217150000 +0000" stop="20261217160000 +0000" channel="Color Vision DO">
+    <title>Lágrimas de justicia</title>
+  </programme>
+  <programme start="20261217160000 +0000" stop="20261217180000 +0000" channel="Color Vision DO">
+    <title>El show del mediodía</title>
+  </programme>
+  <programme start="20261217180000 +0000" stop="20261217190000 +0000" channel="Color Vision DO">
+    <title>Noticias SIN - 1ra emisión</title>
+  </programme>
+  <programme start="20261217190000 +0000" stop="20261217200000 +0000" channel="Color Vision DO">
+    <title>Golden boy</title>
+  </programme>
+  <programme start="20261217200000 +0000" stop="20261217210000 +0000" channel="Color Vision DO">
+    <title>Lilet Matias Abogada</title>
+  </programme>
+  <programme start="20261217210000 +0000" stop="20261217220000 +0000" channel="Color Vision DO">
+    <title>Yo soy Betty, la fea</title>
+  </programme>
+  <programme start="20261217220000 +0000" stop="20261217230000 +0000" channel="Color Vision DO">
+    <title>Una luz de esperanza</title>
+  </programme>
+  <programme start="20261217230000 +0000" stop="20261218000000 +0000" channel="Color Vision DO">
+    <title>Noticias y mucho más</title>
   </programme>
   <programme start="20261216030000 +0000" stop="20261216050000 +0000" channel="Canal 10 SV">
     <title>El precio de la historia</title>
@@ -1343,21 +1499,6 @@
   <programme start="20261218020000 +0000" stop="20261218113000 +0000" channel="Canal 19 Megavision">
     <title>Fin de transmisión</title>
   </programme>
-  <programme start="20261216000000 +0000" stop="20261216000200 +0000" channel="Canal 2 TCS">
-    <title>Sorteo de Loto</title>
-  </programme>
-  <programme start="20261216000200 +0000" stop="20261216003000 +0000" channel="Canal 2 TCS">
-    <title>Llevátelo+</title>
-  </programme>
-  <programme start="20261216003000 +0000" stop="20261216010000 +0000" channel="Canal 2 TCS">
-    <title>Conexión digital</title>
-  </programme>
-  <programme start="20261216010000 +0000" stop="20261216020000 +0000" channel="Canal 2 TCS">
-    <title>Teledos - Estelar</title>
-  </programme>
-  <programme start="20261216020000 +0000" stop="20261216030000 +0000" channel="Canal 2 TCS">
-    <title>En tierra lejana</title>
-  </programme>
   <programme start="20261216030000 +0000" stop="20261216040000 +0000" channel="Canal 2 TCS">
     <title>Doménica Montero</title>
   </programme>
@@ -1709,11 +1850,8 @@
   <programme start="20261218043000 +0000" stop="20261218053000 +0000" channel="Canal 21 Megavision">
     <title>Diálogo</title>
   </programme>
-  <programme start="20261216000000 +0000" stop="20261216013000 +0000" channel="Canal 4 TCS">
-    <title>Primer impacto</title>
-  </programme>
-  <programme start="20261216013000 +0000" stop="20261216030000 +0000" channel="Canal 4 TCS">
-    <title>La polémica</title>
+  <programme start="20261218053000 +0000" stop="20261218060000 +0000" channel="Canal 21 Megavision">
+    <title>Studio 21</title>
   </programme>
   <programme start="20261216030000 +0000" stop="20261216030200 +0000" channel="Canal 4 TCS">
     <title>Sorteo de Loto</title>
@@ -1846,6 +1984,9 @@
   </programme>
   <programme start="20261218043000 +0000" stop="20261218053000 +0000" channel="Canal 4 TCS">
     <title>Primer impacto</title>
+  </programme>
+  <programme start="20261218053000 +0000" stop="20261218063000 +0000" channel="Canal 4 TCS">
+    <title>Noticias 4 visión</title>
   </programme>
   <programme start="20261216000000 +0000" stop="20261216010000 +0000" channel="Canal 6 TCS">
     <title>Guardián de mi vida</title>
@@ -2093,6 +2234,9 @@
   <programme start="20261218044500 +0000" stop="20261218053000 +0000" channel="TV Azteca Guate">
     <title>Conciencia económica</title>
   </programme>
+  <programme start="20261218053000 +0000" stop="20261218060000 +0000" channel="TV Azteca Guate">
+    <title>Casa de Dios</title>
+  </programme>
   <programme start="20261216000000 +0000" stop="20261216010000 +0000" channel="Canal 11 HN">
     <title>La goleada</title>
   </programme>
@@ -2209,6 +2353,9 @@
   </programme>
   <programme start="20261218035000 +0000" stop="20261218053000 +0000" channel="Canal 11 HN">
     <title>Once Deportes</title>
+  </programme>
+  <programme start="20261218053000 +0000" stop="20261218073000 +0000" channel="Canal 11 HN">
+    <title>La entrevista</title>
   </programme>
   <programme start="20261216000000 +0000" stop="20261216010000 +0000" channel="Canal 5 El Lider">
     <title>La rosa de Guadalupe</title>
@@ -2332,15 +2479,6 @@
   </programme>
   <programme start="20261218043000 +0000" stop="20261218063000 +0000" channel="Canal 5 El Lider">
     <title>Frente a frente</title>
-  </programme>
-  <programme start="20261216000000 +0000" stop="20261216010000 +0000" channel="HCH HN">
-    <title>HCH Hable como habla</title>
-  </programme>
-  <programme start="20261216010000 +0000" stop="20261216020000 +0000" channel="HCH HN">
-    <title>HCH Hable como habla</title>
-  </programme>
-  <programme start="20261216020000 +0000" stop="20261216030000 +0000" channel="HCH HN">
-    <title>HCH Hable como habla</title>
   </programme>
   <programme start="20261216030000 +0000" stop="20261216040000 +0000" channel="HCH HN">
     <title>HCH Hable como habla</title>
@@ -2494,15 +2632,6 @@
   </programme>
   <programme start="20261218050000 +0000" stop="20261218060000 +0000" channel="HCH HN">
     <title>HCH Hable como habla</title>
-  </programme>
-  <programme start="20261216000000 +0000" stop="20261216010000 +0000" channel="VTV HN">
-    <title>Caso cerrado</title>
-  </programme>
-  <programme start="20261216010000 +0000" stop="20261216020000 +0000" channel="VTV HN">
-    <title>Impacto VTV Estelar: El poder de la noticia</title>
-  </programme>
-  <programme start="20261216020000 +0000" stop="20261216040000 +0000" channel="VTV HN">
-    <title>Destilando amor</title>
   </programme>
   <programme start="20261216040000 +0000" stop="20261216050000 +0000" channel="VTV HN">
     <title>El cuerpo del deseo</title>
@@ -2777,14 +2906,107 @@
   <programme start="20261217103000 +0000" stop="20261217110000 +0000" channel="TVJ JM">
     <title>GENERATIONS LEGACY</title>
   </programme>
-  <programme start="20261217110000 +0000" stop="20261217190000 +0000" channel="TVJ JM">
-    <title>FIFA WORLD CUP 2026</title>
+  <programme start="20261217110000 +0000" stop="20261217125400 +0000" channel="TVJ JM">
+    <title>SMILE JAMAICA</title>
   </programme>
-  <programme start="20261217190000 +0000" stop="20261218030000 +0000" channel="TVJ JM">
-    <title>FIFA WORLD CUP 2026</title>
+  <programme start="20261217125400 +0000" stop="20261217130000 +0000" channel="TVJ JM">
+    <title>GATW</title>
   </programme>
-  <programme start="20261218030000 +0000" stop="20261218110000 +0000" channel="TVJ JM">
-    <title>FIFA WORLD CUP 2026</title>
+  <programme start="20261217130000 +0000" stop="20261217133000 +0000" channel="TVJ JM">
+    <title>PSOJ HALL OF FAME 2026</title>
+  </programme>
+  <programme start="20261217133000 +0000" stop="20261217133500 +0000" channel="TVJ JM">
+    <title>Lotto Draw</title>
+  </programme>
+  <programme start="20261217133500 +0000" stop="20261217153000 +0000" channel="TVJ JM">
+    <title>PSOJ HALL OF FAME 2026</title>
+  </programme>
+  <programme start="20261217153000 +0000" stop="20261217153500 +0000" channel="TVJ JM">
+    <title>Lotto Draw</title>
+  </programme>
+  <programme start="20261217153500 +0000" stop="20261217160000 +0000" channel="TVJ JM">
+    <title>Documentary</title>
+  </programme>
+  <programme start="20261217160000 +0000" stop="20261217165400 +0000" channel="TVJ JM">
+    <title>Documentary</title>
+  </programme>
+  <programme start="20261217165400 +0000" stop="20261217170000 +0000" channel="TVJ JM">
+    <title>GATW</title>
+  </programme>
+  <programme start="20261217170000 +0000" stop="20261217173000 +0000" channel="TVJ JM">
+    <title>Midday News</title>
+  </programme>
+  <programme start="20261217173000 +0000" stop="20261217180000 +0000" channel="TVJ JM">
+    <title>ATS UNFILTERED</title>
+  </programme>
+  <programme start="20261217180000 +0000" stop="20261217180500 +0000" channel="TVJ JM">
+    <title>Lotto Draw</title>
+  </programme>
+  <programme start="20261217180500 +0000" stop="20261217183000 +0000" channel="TVJ JM">
+    <title>Documentary</title>
+  </programme>
+  <programme start="20261217183000 +0000" stop="20261217190000 +0000" channel="TVJ JM">
+    <title>Documentary</title>
+  </programme>
+  <programme start="20261217190000 +0000" stop="20261217200000 +0000" channel="TVJ JM">
+    <title>Keep Smiling Jamaica</title>
+  </programme>
+  <programme start="20261217200000 +0000" stop="20261217200200 +0000" channel="TVJ JM">
+    <title>Lotto Draw</title>
+  </programme>
+  <programme start="20261217200200 +0000" stop="20261217203000 +0000" channel="TVJ JM">
+    <title>Cartoon</title>
+  </programme>
+  <programme start="20261217203000 +0000" stop="20261217210000 +0000" channel="TVJ JM">
+    <title>Cartoon</title>
+  </programme>
+  <programme start="20261217210000 +0000" stop="20261217213000 +0000" channel="TVJ JM">
+    <title>Cartoon</title>
+  </programme>
+  <programme start="20261217213000 +0000" stop="20261217220000 +0000" channel="TVJ JM">
+    <title>Cartoon</title>
+  </programme>
+  <programme start="20261217220000 +0000" stop="20261217220500 +0000" channel="TVJ JM">
+    <title>Lotto Draw</title>
+  </programme>
+  <programme start="20261217220500 +0000" stop="20261217223500 +0000" channel="TVJ JM">
+    <title>Jamaica Magazine 2026</title>
+  </programme>
+  <programme start="20261217223500 +0000" stop="20261217233000 +0000" channel="TVJ JM">
+    <title>All Together Sing</title>
+  </programme>
+  <programme start="20261217233000 +0000" stop="20261218000000 +0000" channel="TVJ JM">
+    <title>MOJ DEBATE SERIES 2026</title>
+  </programme>
+  <programme start="20261218000000 +0000" stop="20261218011900 +0000" channel="TVJ JM">
+    <title>Prime Time News</title>
+  </programme>
+  <programme start="20261218011900 +0000" stop="20261218012500 +0000" channel="TVJ JM">
+    <title>GATW</title>
+  </programme>
+  <programme start="20261218012500 +0000" stop="20261218013000 +0000" channel="TVJ JM">
+    <title>Lotto Draw</title>
+  </programme>
+  <programme start="20261218013000 +0000" stop="20261218020000 +0000" channel="TVJ JM">
+    <title>Centrally Speaking</title>
+  </programme>
+  <programme start="20261218020000 +0000" stop="20261218023000 +0000" channel="TVJ JM">
+    <title>THE FOOTBALL FIX</title>
+  </programme>
+  <programme start="20261218023000 +0000" stop="20261218030000 +0000" channel="TVJ JM">
+    <title>Centre Circle</title>
+  </programme>
+  <programme start="20261218030000 +0000" stop="20261218033000 +0000" channel="TVJ JM">
+    <title>Comedy</title>
+  </programme>
+  <programme start="20261218033000 +0000" stop="20261218040000 +0000" channel="TVJ JM">
+    <title>Nightly News</title>
+  </programme>
+  <programme start="20261218040000 +0000" stop="20261218043000 +0000" channel="TVJ JM">
+    <title>The Alrick Show</title>
+  </programme>
+  <programme start="20261218043000 +0000" stop="20261218062500 +0000" channel="TVJ JM">
+    <title>ALL MANNING VS ALL DACOSTA MATCH 2026</title>
   </programme>
   <programme start="20261216010000 +0000" stop="20261216050000 +0000" channel="TVN PA">
     <title>TVN 2</title>
@@ -2827,30 +3049,6 @@
   </programme>
   <programme start="20261218050000 +0000" stop="20261218090000 +0000" channel="TVN PA">
     <title>TVN 2</title>
-  </programme>
-  <programme start="20261216000000 +0000" stop="20261216003000 +0000" channel="Cubavision Internacional">
-    <title>Vitrales</title>
-  </programme>
-  <programme start="20261216003000 +0000" stop="20261216010000 +0000" channel="Cubavision Internacional">
-    <title>Entrevista: Brasil, Tempo Presente!</title>
-  </programme>
-  <programme start="20261216020000 +0000" stop="20261216023000 +0000" channel="Cubavision Internacional">
-    <title>Cubanoticias 1</title>
-  </programme>
-  <programme start="20261216023000 +0000" stop="20261216030000 +0000" channel="Cubavision Internacional">
-    <title>Bola viva</title>
-  </programme>
-  <programme start="20261216030000 +0000" stop="20261216040000 +0000" channel="Cubavision Internacional">
-    <title>Mesa redonda</title>
-  </programme>
-  <programme start="20261216040000 +0000" stop="20261216040300 +0000" channel="Cubavision Internacional">
-    <title>Conoce nuestra historia</title>
-  </programme>
-  <programme start="20261216040300 +0000" stop="20261216043000 +0000" channel="Cubavision Internacional">
-    <title>En buen cubano</title>
-  </programme>
-  <programme start="20261216043000 +0000" stop="20261216050000 +0000" channel="Cubavision Internacional">
-    <title>La majomía</title>
   </programme>
   <programme start="20261216050000 +0000" stop="20261216060000 +0000" channel="Cubavision Internacional">
     <title>75 Grados Oeste</title>
