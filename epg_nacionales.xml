@@ -1,13 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
 <tv generator_info_name="EPG - Nacionales">
-  <channel id="CNN en espanol OpB">
-    <display-name>CNN en espanol OpB</display-name>
-    <icon src="https://images.open-epg.com/x942.png" />
-  </channel>
-  <channel id="RT en espanol">
-    <display-name>RT en espanol</display-name>
-    <icon src="https://images.open-epg.com/16782373.png" />
-  </channel>
   <channel id="Canal Parlamento">
     <display-name>Canal Parlamento</display-name>
     <icon src="https://images.open-epg.com/17504.png" />
@@ -32,15 +24,14 @@
     <display-name>La 2 OpB</display-name>
     <icon src="https://images.open-epg.com/5038.png" />
   </channel>
-  <programme start="20261223000000 +0000" stop="20261223010000 +0000" channel="CNN en espanol OpB">
-    <title>Directo USA</title>
-  </programme>
-  <programme start="20261223010000 +0000" stop="20261223020000 +0000" channel="CNN en espanol OpB">
-    <title>CNN negocios</title>
-  </programme>
-  <programme start="20261223020000 +0000" stop="20261223030000 +0000" channel="CNN en espanol OpB">
-    <title>Conclusiones</title>
-  </programme>
+  <channel id="CNN en espanol OpB">
+    <display-name>CNN en espanol OpB</display-name>
+    <icon src="https://images.open-epg.com/x942.png" />
+  </channel>
+  <channel id="RT en espanol">
+    <display-name>RT en espanol</display-name>
+    <icon src="https://images.open-epg.com/16782373.png" />
+  </channel>
   <programme start="20261223030000 +0000" stop="20261223040000 +0000" channel="CNN en espanol OpB">
     <title>Deportes CNN</title>
   </programme>
@@ -196,24 +187,6 @@
   </programme>
   <programme start="20261225050000 +0000" stop="20261225060000 +0000" channel="CNN en espanol OpB">
     <title>Directo USA</title>
-  </programme>
-  <programme start="20261223000000 +0000" stop="20261223003000 +0000" channel="RT en espanol">
-    <title>Noticias</title>
-  </programme>
-  <programme start="20261223003000 +0000" stop="20261223010000 +0000" channel="RT en espanol">
-    <title>Cartas sobre la mesa</title>
-  </programme>
-  <programme start="20261223010000 +0000" stop="20261223013000 +0000" channel="RT en espanol">
-    <title>Noticias</title>
-  </programme>
-  <programme start="20261223013000 +0000" stop="20261223020000 +0000" channel="RT en espanol">
-    <title>RT reporta</title>
-  </programme>
-  <programme start="20261223020000 +0000" stop="20261223023000 +0000" channel="RT en espanol">
-    <title>Noticias</title>
-  </programme>
-  <programme start="20261223023000 +0000" stop="20261223030000 +0000" channel="RT en espanol">
-    <title>Entrevista</title>
   </programme>
   <programme start="20261223030000 +0000" stop="20261223033000 +0000" channel="RT en espanol">
     <title>Noticias</title>
@@ -503,32 +476,206 @@
   <programme start="20261225023000 +0000" stop="20261225030000 +0000" channel="RT en espanol">
     <title>El África de Lumumba</title>
   </programme>
-  <programme start="20261223000000 +0000" stop="20261223003000 +0000" channel="CGTN Espanol OpB">
-    <title>Documental</title>
+  <programme start="20261225030000 +0000" stop="20261225033000 +0000" channel="RT en espanol">
+    <title>Brasil baila en puntas</title>
   </programme>
-  <programme start="20261223003000 +0000" stop="20261223010000 +0000" channel="CGTN Espanol OpB">
-    <title>Así es China</title>
+  <programme start="20261225033000 +0000" stop="20261225040000 +0000" channel="RT en espanol">
+    <title>Brasil baila en puntas</title>
   </programme>
-  <programme start="20261223010000 +0000" stop="20261223013000 +0000" channel="CGTN Espanol OpB">
-    <title>CGTN noticias</title>
+  <programme start="20261225040000 +0000" stop="20261225043000 +0000" channel="RT en espanol">
+    <title>Entrevista</title>
   </programme>
-  <programme start="20261223013000 +0000" stop="20261223014500 +0000" channel="CGTN Espanol OpB">
+  <programme start="20261225043000 +0000" stop="20261225050000 +0000" channel="RT en espanol">
+    <title>El África de Lumumba</title>
+  </programme>
+  <programme start="20261225050000 +0000" stop="20261225053000 +0000" channel="RT en espanol">
+    <title>Vólogda: una puerta al pasado</title>
+  </programme>
+  <programme start="20261225053000 +0000" stop="20261225060000 +0000" channel="RT en espanol">
+    <title>RT reporta</title>
+  </programme>
+  <programme start="20261223040000 +0000" stop="20261223044500 +0000" channel="CGTN Espanol OpB">
+    <title>El proyector</title>
+  </programme>
+  <programme start="20261223044500 +0000" stop="20261223053000 +0000" channel="CGTN Espanol OpB">
+    <title>El proyector</title>
+  </programme>
+  <programme start="20261223053000 +0000" stop="20261223054500 +0000" channel="CGTN Espanol OpB">
     <title>Saboreando china</title>
   </programme>
-  <programme start="20261223014500 +0000" stop="20261223020000 +0000" channel="CGTN Espanol OpB">
+  <programme start="20261223054500 +0000" stop="20261223060000 +0000" channel="CGTN Espanol OpB">
     <title>Nihao china</title>
   </programme>
-  <programme start="20261223020000 +0000" stop="20261223023000 +0000" channel="CGTN Espanol OpB">
+  <programme start="20261223060000 +0000" stop="20261223063000 +0000" channel="CGTN Espanol OpB">
+    <title>Documental</title>
+  </programme>
+  <programme start="20261223063000 +0000" stop="20261223070000 +0000" channel="CGTN Espanol OpB">
+    <title>Así es China</title>
+  </programme>
+  <programme start="20261223070000 +0000" stop="20261223073000 +0000" channel="CGTN Espanol OpB">
+    <title>CGTN noticias</title>
+  </programme>
+  <programme start="20261223073000 +0000" stop="20261223080000 +0000" channel="CGTN Espanol OpB">
     <title>Ronda Artística</title>
   </programme>
-  <programme start="20261223023000 +0000" stop="20261223030000 +0000" channel="CGTN Espanol OpB">
+  <programme start="20261223080000 +0000" stop="20261223083000 +0000" channel="CGTN Espanol OpB">
+    <title>CGTN noticias</title>
+  </programme>
+  <programme start="20261223083000 +0000" stop="20261223090000 +0000" channel="CGTN Espanol OpB">
     <title>Diarios de viaje</title>
   </programme>
-  <programme start="20261223030000 +0000" stop="20261223033000 +0000" channel="CGTN Espanol OpB">
+  <programme start="20261223090000 +0000" stop="20261223093000 +0000" channel="CGTN Espanol OpB">
     <title>Diálogo</title>
   </programme>
-  <programme start="20261223033000 +0000" stop="20261223225900 +0000" channel="CGTN Espanol OpB">
+  <programme start="20261223093000 +0000" stop="20261223101500 +0000" channel="CGTN Espanol OpB">
+    <title>El proyector</title>
+  </programme>
+  <programme start="20261223101500 +0000" stop="20261223110000 +0000" channel="CGTN Espanol OpB">
+    <title>El proyector</title>
+  </programme>
+  <programme start="20261223110000 +0000" stop="20261223113000 +0000" channel="CGTN Espanol OpB">
+    <title>CGTN noticias</title>
+  </programme>
+  <programme start="20261223113000 +0000" stop="20261223114500 +0000" channel="CGTN Espanol OpB">
+    <title>Saboreando china</title>
+  </programme>
+  <programme start="20261223114500 +0000" stop="20261223120000 +0000" channel="CGTN Espanol OpB">
+    <title>Nihao china</title>
+  </programme>
+  <programme start="20261223120000 +0000" stop="20261223123000 +0000" channel="CGTN Espanol OpB">
     <title>Documental</title>
+  </programme>
+  <programme start="20261223123000 +0000" stop="20261223130000 +0000" channel="CGTN Espanol OpB">
+    <title>Así es China</title>
+  </programme>
+  <programme start="20261223130000 +0000" stop="20261223133000 +0000" channel="CGTN Espanol OpB">
+    <title>Diarios de viaje</title>
+  </programme>
+  <programme start="20261223133000 +0000" stop="20261223140000 +0000" channel="CGTN Espanol OpB">
+    <title>Ronda Artística</title>
+  </programme>
+  <programme start="20261223140000 +0000" stop="20261223143000 +0000" channel="CGTN Espanol OpB">
+    <title>CGTN noticias</title>
+  </programme>
+  <programme start="20261223143000 +0000" stop="20261223150000 +0000" channel="CGTN Espanol OpB">
+    <title>Diálogo</title>
+  </programme>
+  <programme start="20261223150000 +0000" stop="20261223153000 +0000" channel="CGTN Espanol OpB">
+    <title>CGTN noticias</title>
+  </programme>
+  <programme start="20261223153000 +0000" stop="20261223160000 +0000" channel="CGTN Espanol OpB">
+    <title>Documental</title>
+  </programme>
+  <programme start="20261223160000 +0000" stop="20261223164500 +0000" channel="CGTN Espanol OpB">
+    <title>El proyector</title>
+  </programme>
+  <programme start="20261223164500 +0000" stop="20261223173000 +0000" channel="CGTN Espanol OpB">
+    <title>El proyector</title>
+  </programme>
+  <programme start="20261223173000 +0000" stop="20261223174500 +0000" channel="CGTN Espanol OpB">
+    <title>Saboreando china</title>
+  </programme>
+  <programme start="20261223174500 +0000" stop="20261223180000 +0000" channel="CGTN Espanol OpB">
+    <title>Nihao china</title>
+  </programme>
+  <programme start="20261223180000 +0000" stop="20261223183000 +0000" channel="CGTN Espanol OpB">
+    <title>Documental</title>
+  </programme>
+  <programme start="20261223183000 +0000" stop="20261223190000 +0000" channel="CGTN Espanol OpB">
+    <title>Así es China</title>
+  </programme>
+  <programme start="20261223190000 +0000" stop="20261223193000 +0000" channel="CGTN Espanol OpB">
+    <title>CGTN noticias</title>
+  </programme>
+  <programme start="20261223193000 +0000" stop="20261223200000 +0000" channel="CGTN Espanol OpB">
+    <title>Documental</title>
+  </programme>
+  <programme start="20261223200000 +0000" stop="20261223203000 +0000" channel="CGTN Espanol OpB">
+    <title>Ronda Artística</title>
+  </programme>
+  <programme start="20261223203000 +0000" stop="20261223210000 +0000" channel="CGTN Espanol OpB">
+    <title>Diarios de viaje</title>
+  </programme>
+  <programme start="20261223210000 +0000" stop="20261223213000 +0000" channel="CGTN Espanol OpB">
+    <title>Diálogo</title>
+  </programme>
+  <programme start="20261223213000 +0000" stop="20261223220000 +0000" channel="CGTN Espanol OpB">
+    <title>Documental</title>
+  </programme>
+  <programme start="20261223220000 +0000" stop="20261223224500 +0000" channel="CGTN Espanol OpB">
+    <title>El proyector</title>
+  </programme>
+  <programme start="20261223224500 +0000" stop="20261223233000 +0000" channel="CGTN Espanol OpB">
+    <title>El proyector</title>
+  </programme>
+  <programme start="20261223233000 +0000" stop="20261223234500 +0000" channel="CGTN Espanol OpB">
+    <title>Saboreando china</title>
+  </programme>
+  <programme start="20261223234500 +0000" stop="20261224000000 +0000" channel="CGTN Espanol OpB">
+    <title>Nihao china</title>
+  </programme>
+  <programme start="20261224000000 +0000" stop="20261224003000 +0000" channel="CGTN Espanol OpB">
+    <title>Documental</title>
+  </programme>
+  <programme start="20261224003000 +0000" stop="20261224010000 +0000" channel="CGTN Espanol OpB">
+    <title>Así es China</title>
+  </programme>
+  <programme start="20261224010000 +0000" stop="20261224013000 +0000" channel="CGTN Espanol OpB">
+    <title>CGTN noticias</title>
+  </programme>
+  <programme start="20261224013000 +0000" stop="20261224014500 +0000" channel="CGTN Espanol OpB">
+    <title>Saboreando china</title>
+  </programme>
+  <programme start="20261224014500 +0000" stop="20261224020000 +0000" channel="CGTN Espanol OpB">
+    <title>Nihao china</title>
+  </programme>
+  <programme start="20261224020000 +0000" stop="20261224023000 +0000" channel="CGTN Espanol OpB">
+    <title>Ronda Artística</title>
+  </programme>
+  <programme start="20261224023000 +0000" stop="20261224030000 +0000" channel="CGTN Espanol OpB">
+    <title>América ahora</title>
+  </programme>
+  <programme start="20261224030000 +0000" stop="20261224033000 +0000" channel="CGTN Espanol OpB">
+    <title>Diálogo</title>
+  </programme>
+  <programme start="20261224033000 +0000" stop="20261224225900 +0000" channel="CGTN Espanol OpB">
+    <title>Documental</title>
+  </programme>
+  <programme start="20261223011500 +0000" stop="20261223021500 +0000" channel="DW en espanol">
+    <title>ZonaDocu</title>
+  </programme>
+  <programme start="20261223021500 +0000" stop="20261223023000 +0000" channel="DW en espanol">
+    <title>DW</title>
+  </programme>
+  <programme start="20261223023000 +0000" stop="20261223030000 +0000" channel="DW en espanol">
+    <title>Global Es</title>
+  </programme>
+  <programme start="20261223030000 +0000" stop="20261223033000 +0000" channel="DW en espanol">
+    <title>DW</title>
+  </programme>
+  <programme start="20261223033000 +0000" stop="20261223041500 +0000" channel="DW en espanol">
+    <title>ZonaDocu</title>
+  </programme>
+  <programme start="20261223041500 +0000" stop="20261223043000 +0000" channel="DW en espanol">
+    <title>Todo deporte</title>
+  </programme>
+  <programme start="20261223043000 +0000" stop="20261223050000 +0000" channel="DW en espanol">
+    <title>DW</title>
+  </programme>
+  <programme start="20261223050000 +0000" stop="20261223060000 +0000" channel="DW en espanol">
+    <title>ZonaDocu</title>
+  </programme>
+  <programme start="20261223060000 +0000" stop="20261223063000 +0000" channel="DW en espanol">
+    <title>DW</title>
+  </programme>
+  <programme start="20261223063000 +0000" stop="20261223070000 +0000" channel="DW en espanol">
+    <title>Primer plano</title>
+  </programme>
+  <programme start="20261223070000 +0000" stop="20261223071500 +0000" channel="DW en espanol">
+    <title>DW</title>
+  </programme>
+  <programme start="20261223071500 +0000" stop="20261223080000 +0000" channel="DW en espanol">
+    <title>ZonaDocu</title>
   </programme>
   <programme start="20261223000000 +0000" stop="20261223001000 +0000" channel="France24 en espanol">
     <title>L'édition de nuit : le journal</title>
@@ -1163,40 +1310,49 @@
   <programme start="20261225054500 +0000" stop="20261225055000 +0000" channel="France24 en espanol">
     <title>Focus</title>
   </programme>
-  <programme start="20261223024500 +0000" stop="20261223040000 +0000" channel="La 1 OpB">
+  <programme start="20261225055000 +0000" stop="20261225060000 +0000" channel="France24 en espanol">
+    <title>Sports</title>
+  </programme>
+  <programme start="20261223000000 +0000" stop="20261223025500 +0000" channel="La 1 OpB">
+    <title>La noche en 24 horas</title>
+  </programme>
+  <programme start="20261223025500 +0000" stop="20261223050000 +0000" channel="La 1 OpB">
     <title>Noticias 24 h</title>
   </programme>
-  <programme start="20261223040000 +0000" stop="20261223055000 +0000" channel="La 1 OpB">
+  <programme start="20261223050000 +0000" stop="20261223063000 +0000" channel="La 1 OpB">
     <title>Telediario matinal</title>
   </programme>
-  <programme start="20261223055000 +0000" stop="20261223083500 +0000" channel="La 1 OpB">
+  <programme start="20261223063000 +0000" stop="20261223075500 +0000" channel="La 1 OpB">
     <title>La hora de la 1</title>
   </programme>
-  <programme start="20261223083500 +0000" stop="20261223125500 +0000" channel="La 1 OpB">
+  <programme start="20261223075500 +0000" stop="20261223110000 +0000" channel="La 1 OpB">
+    <title>Especial informativo</title>
+  </programme>
+  <programme start="20261223110000 +0000" stop="20261223125500 +0000" channel="La 1 OpB">
     <title>Mañaneros 360</title>
   </programme>
-  <programme start="20261223125500 +0000" stop="20261223133500 +0000" channel="La 1 OpB">
+  <programme start="20261223125500 +0000" stop="20261223133000 +0000" channel="La 1 OpB">
     <title>Telediario 1</title>
   </programme>
-  <programme start="20261223133500 +0000" stop="20261223134000 +0000" channel="La 1 OpB">
+  <programme start="20261223133000 +0000" stop="20261223133500 +0000" channel="La 1 OpB">
     <title>Deportes 1</title>
   </programme>
-  <programme start="20261223134000 +0000" stop="20261223134500 +0000" channel="La 1 OpB">
+  <programme start="20261223133500 +0000" stop="20261223134000 +0000" channel="La 1 OpB">
     <title>El tiempo</title>
   </programme>
-  <programme start="20261223134500 +0000" stop="20261223135500 +0000" channel="La 1 OpB">
+  <programme start="20261223134000 +0000" stop="20261223135000 +0000" channel="La 1 OpB">
     <title>Redifusión La1</title>
   </programme>
-  <programme start="20261223135500 +0000" stop="20261223153500 +0000" channel="La 1 OpB">
-    <title>Directo Al Grano</title>
+  <programme start="20261223135000 +0000" stop="20261223155000 +0000" channel="La 1 OpB">
+    <title>Directo al grano</title>
   </programme>
-  <programme start="20261223153500 +0000" stop="20261223163500 +0000" channel="La 1 OpB">
+  <programme start="20261223155000 +0000" stop="20261223164000 +0000" channel="La 1 OpB">
     <title>Valle salvaje</title>
   </programme>
-  <programme start="20261223163500 +0000" stop="20261223173500 +0000" channel="La 1 OpB">
+  <programme start="20261223164000 +0000" stop="20261223174500 +0000" channel="La 1 OpB">
     <title>La Promesa</title>
   </programme>
-  <programme start="20261223173500 +0000" stop="20261223182500 +0000" channel="La 1 OpB">
+  <programme start="20261223174500 +0000" stop="20261223182500 +0000" channel="La 1 OpB">
     <title>Malas lenguas</title>
   </programme>
   <programme start="20261223182500 +0000" stop="20261223185500 +0000" channel="La 1 OpB">
@@ -1211,10 +1367,16 @@
   <programme start="20261223195500 +0000" stop="20261223211500 +0000" channel="La 1 OpB">
     <title>La Revuelta</title>
   </programme>
-  <programme start="20261223211500 +0000" stop="20261224024500 +0000" channel="La 1 OpB">
-    <title>Cine</title>
+  <programme start="20261223211500 +0000" stop="20261223224000 +0000" channel="La 1 OpB">
+    <title>Hitster: El juego de los grandes éxitos</title>
   </programme>
-  <programme start="20261224024500 +0000" stop="20261224040000 +0000" channel="La 1 OpB">
+  <programme start="20261223224000 +0000" stop="20261224001500 +0000" channel="La 1 OpB">
+    <title>Hitster: El juego de los grandes éxitos</title>
+  </programme>
+  <programme start="20261224001500 +0000" stop="20261224031000 +0000" channel="La 1 OpB">
+    <title>La noche en 24 horas</title>
+  </programme>
+  <programme start="20261224031000 +0000" stop="20261224040000 +0000" channel="La 1 OpB">
     <title>Noticias 24 h</title>
   </programme>
   <programme start="20261224040000 +0000" stop="20261224055000 +0000" channel="La 1 OpB">
@@ -1271,110 +1433,113 @@
   <programme start="20261225040000 +0000" stop="20261225055000 +0000" channel="La 1 OpB">
     <title>Telediario matinal</title>
   </programme>
-  <programme start="20261223004000 +0000" stop="20261223011000 +0000" channel="La 2 OpB">
-    <title>Los conciertos de radio 3</title>
+  <programme start="20261225055000 +0000" stop="20261225083500 +0000" channel="La 1 OpB">
+    <title>La hora de la 1</title>
   </programme>
   <programme start="20261223011000 +0000" stop="20261223024000 +0000" channel="La 2 OpB">
-    <title>Últimas Voluntades</title>
+    <title>Últimas voluntades</title>
   </programme>
   <programme start="20261223024000 +0000" stop="20261223032500 +0000" channel="La 2 OpB">
     <title>Un país para comérselo</title>
   </programme>
-  <programme start="20261223032500 +0000" stop="20261223040000 +0000" channel="La 2 OpB">
+  <programme start="20261223032500 +0000" stop="20261223033000 +0000" channel="La 2 OpB">
     <title>La 2 express</title>
+  </programme>
+  <programme start="20261223033000 +0000" stop="20261223040000 +0000" channel="La 2 OpB">
+    <title>La aventura del saber</title>
   </programme>
   <programme start="20261223040000 +0000" stop="20261223043000 +0000" channel="La 2 OpB">
     <title>La aventura del saber</title>
   </programme>
-  <programme start="20261223043000 +0000" stop="20261223044500 +0000" channel="La 2 OpB">
-    <title>That's english</title>
+  <programme start="20261223043000 +0000" stop="20261223050000 +0000" channel="La 2 OpB">
+    <title>Raíces de la tumba a la cuna</title>
   </programme>
-  <programme start="20261223044500 +0000" stop="20261223051500 +0000" channel="La 2 OpB">
-    <title>Pueblo de Dios</title>
+  <programme start="20261223050000 +0000" stop="20261223053000 +0000" channel="La 2 OpB">
+    <title>Flash Moda</title>
   </programme>
-  <programme start="20261223051500 +0000" stop="20261223053500 +0000" channel="La 2 OpB">
-    <title>Arqueomanía</title>
+  <programme start="20261223053000 +0000" stop="20261223053500 +0000" channel="La 2 OpB">
+    <title>La 2 express</title>
   </programme>
   <programme start="20261223053500 +0000" stop="20261223060000 +0000" channel="La 2 OpB">
-    <title>Documental</title>
+    <title>Arqueomanía</title>
   </programme>
-  <programme start="20261223060000 +0000" stop="20261223070000 +0000" channel="La 2 OpB">
-    <title>Documental</title>
+  <programme start="20261223060000 +0000" stop="20261223065000 +0000" channel="La 2 OpB">
+    <title>De parque en parque</title>
   </programme>
-  <programme start="20261223070000 +0000" stop="20261223073000 +0000" channel="La 2 OpB">
+  <programme start="20261223065000 +0000" stop="20261223072000 +0000" channel="La 2 OpB">
     <title>Página Dos</title>
   </programme>
-  <programme start="20261223073000 +0000" stop="20261223075500 +0000" channel="La 2 OpB">
-    <title>Aquí hay trabajo</title>
+  <programme start="20261223072000 +0000" stop="20261223075000 +0000" channel="La 2 OpB">
+    <title>Rescate</title>
   </programme>
-  <programme start="20261223075500 +0000" stop="20261223085500 +0000" channel="La 2 OpB">
-    <title>La aventura del saber</title>
+  <programme start="20261223075000 +0000" stop="20261223082000 +0000" channel="La 2 OpB">
+    <title>Asesinos salvajes</title>
   </programme>
-  <programme start="20261223085500 +0000" stop="20261223100000 +0000" channel="La 2 OpB">
-    <title>Baserri Gourmet</title>
+  <programme start="20261223082000 +0000" stop="20261223085500 +0000" channel="La 2 OpB">
+    <title>Caminos de Sefarad: Diario de una ciclista II</title>
   </programme>
-  <programme start="20261223100000 +0000" stop="20261223113000 +0000" channel="La 2 OpB">
-    <title>Cine</title>
+  <programme start="20261223100500 +0000" stop="20261223113000 +0000" channel="La 2 OpB">
+    <title>El clan de los ahorcados</title>
   </programme>
-  <programme start="20261223113000 +0000" stop="20261223123000 +0000" channel="La 2 OpB">
+  <programme start="20261223113000 +0000" stop="20261223123500 +0000" channel="La 2 OpB">
     <title>El cazador</title>
   </programme>
-  <programme start="20261223123000 +0000" stop="20261223133000 +0000" channel="La 2 OpB">
+  <programme start="20261223123500 +0000" stop="20261223133500 +0000" channel="La 2 OpB">
     <title>El cazador</title>
   </programme>
-  <programme start="20261223133000 +0000" stop="20261223142000 +0000" channel="La 2 OpB">
+  <programme start="20261223133500 +0000" stop="20261223142500 +0000" channel="La 2 OpB">
     <title>Saber y ganar</title>
   </programme>
-  <programme start="20261223142000 +0000" stop="20261223151500 +0000" channel="La 2 OpB">
-    <title>Documental</title>
+  <programme start="20261223142500 +0000" stop="20261223152000 +0000" channel="La 2 OpB">
+    <title>Planeta helado II</title>
   </programme>
-  <programme start="20261223151500 +0000" stop="20261223154500 +0000" channel="La 2 OpB">
-    <title>Tecnología animal</title>
+  <programme start="20261223152000 +0000" stop="20261223155000 +0000" channel="La 2 OpB">
+    <title>Asesinos salvajes</title>
   </programme>
-  <programme start="20261223154500 +0000" stop="20261223173500 +0000" channel="La 2 OpB">
+  <programme start="20261223155000 +0000" stop="20261223174500 +0000" channel="La 2 OpB">
     <title>Malas lenguas</title>
   </programme>
-  <programme start="20261223173500 +0000" stop="20261223183000 +0000" channel="La 2 OpB">
+  <programme start="20261223174500 +0000" stop="20261223182000 +0000" channel="La 2 OpB">
     <title>Sukha</title>
   </programme>
-  <programme start="20261223183000 +0000" stop="20261223191000 +0000" channel="La 2 OpB">
+  <programme start="20261223182000 +0000" stop="20261223185500 +0000" channel="La 2 OpB">
     <title>Trivial Pursuit</title>
   </programme>
-  <programme start="20261223191000 +0000" stop="20261223194000 +0000" channel="La 2 OpB">
+  <programme start="20261223185500 +0000" stop="20261223193000 +0000" channel="La 2 OpB">
+    <title>Trivial Pursuit</title>
+  </programme>
+  <programme start="20261223193000 +0000" stop="20261223200000 +0000" channel="La 2 OpB">
     <title>Cifras y letras</title>
   </programme>
-  <programme start="20261223194000 +0000" stop="20261223201500 +0000" channel="La 2 OpB">
+  <programme start="20261223200000 +0000" stop="20261223203500 +0000" channel="La 2 OpB">
     <title>Cifras y letras</title>
   </programme>
-  <programme start="20261223201500 +0000" stop="20261223210500 +0000" channel="La 2 OpB">
-    <title>El juicio</title>
+  <programme start="20261223203500 +0000" stop="20261223212500 +0000" channel="La 2 OpB">
+    <title>Planeta Tierra III</title>
   </programme>
-  <programme start="20261223210500 +0000" stop="20261223211000 +0000" channel="La 2 OpB">
-    <title>Captcha - Videoconsejos</title>
+  <programme start="20261223212500 +0000" stop="20261223222000 +0000" channel="La 2 OpB">
+    <title>Planeta Tierra III</title>
   </programme>
-  <programme start="20261223211000 +0000" stop="20261223231500 +0000" channel="La 2 OpB">
-    <title>El comisario Montalbano</title>
+  <programme start="20261223222000 +0000" stop="20261223230500 +0000" channel="La 2 OpB">
+    <title>Planeta Tierra III</title>
   </programme>
-  <programme start="20261223231500 +0000" stop="20261224000000 +0000" channel="La 2 OpB">
-    <title>Documental</title>
+  <programme start="20261223230500 +0000" stop="20261224000000 +0000" channel="La 2 OpB">
+    <title>Documentos TV</title>
   </programme>
   <programme start="20261224000000 +0000" stop="20261224003000 +0000" channel="La 2 OpB">
+    <title>Metrópolis</title>
+  </programme>
+  <programme start="20261224003000 +0000" stop="20261224010000 +0000" channel="La 2 OpB">
     <title>Los conciertos de radio 3</title>
   </programme>
-  <programme start="20261224003000 +0000" stop="20261224005000 +0000" channel="La 2 OpB">
-    <title>Sin equipaje</title>
+  <programme start="20261224010000 +0000" stop="20261224023000 +0000" channel="La 2 OpB">
+    <title>El aspirante</title>
   </programme>
-  <programme start="20261224005000 +0000" stop="20261224012000 +0000" channel="La 2 OpB">
-    <title>Sin equipaje</title>
+  <programme start="20261224023000 +0000" stop="20261224031500 +0000" channel="La 2 OpB">
+    <title>Un país para comérselo</title>
   </programme>
-  <programme start="20261224012000 +0000" stop="20261224020000 +0000" channel="La 2 OpB">
-    <title>Limpia y ordena</title>
-  </programme>
-  <programme start="20261224020000 +0000" stop="20261224032500 +0000" channel="La 2 OpB">
-    <title>Documental</title>
-  </programme>
-  <programme start="20261224032500 +0000" stop="20261224040000 +0000" channel="La 2 OpB">
-    <title>La 2 express</title>
+  <programme start="20261224031500 +0000" stop="20261224040000 +0000" channel="La 2 OpB">
+    <title>¡Qué animal!</title>
   </programme>
   <programme start="20261224040000 +0000" stop="20261224043000 +0000" channel="La 2 OpB">
     <title>La aventura del saber</title>
@@ -1488,78 +1653,6 @@
     <display-name>Actualidad 360</display-name>
     <icon src="https://images.pluto.tv/channels/67517fae5534bb0008187997/colorLogoPNG.png" />
   </channel>
-  <programme channel="Actualidad 360" start="20261223030000 +0000" stop="20261223033000 +0000">
-    <title>Actualidad 360</title>
-  </programme>
-  <programme channel="Actualidad 360" start="20261223033000 +0000" stop="20261223040000 +0000">
-    <title>Actualidad 360</title>
-  </programme>
-  <programme channel="Actualidad 360" start="20261223040000 +0000" stop="20261223043000 +0000">
-    <title>Actualidad 360</title>
-  </programme>
-  <programme channel="Actualidad 360" start="20261223043000 +0000" stop="20261223050000 +0000">
-    <title>Actualidad 360</title>
-  </programme>
-  <programme channel="Actualidad 360" start="20261223050000 +0000" stop="20261223053000 +0000">
-    <title>Actualidad 360</title>
-  </programme>
-  <programme channel="Actualidad 360" start="20261223053000 +0000" stop="20261223060000 +0000">
-    <title>Actualidad 360</title>
-  </programme>
-  <programme channel="Actualidad 360" start="20261223060000 +0000" stop="20261223063000 +0000">
-    <title>Actualidad 360</title>
-  </programme>
-  <programme channel="Actualidad 360" start="20261223063000 +0000" stop="20261223070000 +0000">
-    <title>Actualidad 360</title>
-  </programme>
-  <programme channel="Actualidad 360" start="20261223070000 +0000" stop="20261223073000 +0000">
-    <title>Actualidad 360</title>
-  </programme>
-  <programme channel="Actualidad 360" start="20261223073000 +0000" stop="20261223080000 +0000">
-    <title>Actualidad 360</title>
-  </programme>
-  <programme channel="Actualidad 360" start="20261223080000 +0000" stop="20261223083000 +0000">
-    <title>Actualidad 360</title>
-  </programme>
-  <programme channel="Actualidad 360" start="20261223083000 +0000" stop="20261223090000 +0000">
-    <title>Actualidad 360</title>
-  </programme>
-  <programme channel="Actualidad 360" start="20261223090000 +0000" stop="20261223093000 +0000">
-    <title>Actualidad 360</title>
-  </programme>
-  <programme channel="Actualidad 360" start="20261223093000 +0000" stop="20261223100000 +0000">
-    <title>Actualidad 360</title>
-  </programme>
-  <programme channel="Actualidad 360" start="20261223100000 +0000" stop="20261223103000 +0000">
-    <title>Actualidad 360</title>
-  </programme>
-  <programme channel="Actualidad 360" start="20261223103000 +0000" stop="20261223110000 +0000">
-    <title>Actualidad 360</title>
-  </programme>
-  <programme channel="Actualidad 360" start="20261223110000 +0000" stop="20261223113000 +0000">
-    <title>Actualidad 360</title>
-  </programme>
-  <programme channel="Actualidad 360" start="20261223113000 +0000" stop="20261223120000 +0000">
-    <title>Actualidad 360</title>
-  </programme>
-  <programme channel="Actualidad 360" start="20261223120000 +0000" stop="20261223123000 +0000">
-    <title>Actualidad 360</title>
-  </programme>
-  <programme channel="Actualidad 360" start="20261223123000 +0000" stop="20261223130000 +0000">
-    <title>Actualidad 360</title>
-  </programme>
-  <programme channel="Actualidad 360" start="20261223130000 +0000" stop="20261223133000 +0000">
-    <title>Actualidad 360</title>
-  </programme>
-  <programme channel="Actualidad 360" start="20261223133000 +0000" stop="20261223140000 +0000">
-    <title>Actualidad 360</title>
-  </programme>
-  <programme channel="Actualidad 360" start="20261223140000 +0000" stop="20261223143000 +0000">
-    <title>Actualidad 360</title>
-  </programme>
-  <programme channel="Actualidad 360" start="20261223143000 +0000" stop="20261223150000 +0000">
-    <title>Actualidad 360</title>
-  </programme>
   <programme channel="Actualidad 360" start="20261223150000 +0000" stop="20261223153000 +0000">
     <title>Actualidad 360</title>
   </programme>
@@ -1587,6 +1680,78 @@
   <programme channel="Actualidad 360" start="20261223190000 +0000" stop="20261223193000 +0000">
     <title>Actualidad 360</title>
   </programme>
+  <programme channel="Actualidad 360" start="20261223193000 +0000" stop="20261223200000 +0000">
+    <title>Actualidad 360</title>
+  </programme>
+  <programme channel="Actualidad 360" start="20261223200000 +0000" stop="20261223203000 +0000">
+    <title>Actualidad 360</title>
+  </programme>
+  <programme channel="Actualidad 360" start="20261223203000 +0000" stop="20261223210000 +0000">
+    <title>Actualidad 360</title>
+  </programme>
+  <programme channel="Actualidad 360" start="20261223210000 +0000" stop="20261223213000 +0000">
+    <title>Actualidad 360</title>
+  </programme>
+  <programme channel="Actualidad 360" start="20261223213000 +0000" stop="20261223220000 +0000">
+    <title>Actualidad 360</title>
+  </programme>
+  <programme channel="Actualidad 360" start="20261223220000 +0000" stop="20261223223000 +0000">
+    <title>Actualidad 360</title>
+  </programme>
+  <programme channel="Actualidad 360" start="20261223223000 +0000" stop="20261223230000 +0000">
+    <title>Actualidad 360</title>
+  </programme>
+  <programme channel="Actualidad 360" start="20261223230000 +0000" stop="20261223233000 +0000">
+    <title>Actualidad 360</title>
+  </programme>
+  <programme channel="Actualidad 360" start="20261223233000 +0000" stop="20261224000000 +0000">
+    <title>Actualidad 360</title>
+  </programme>
+  <programme channel="Actualidad 360" start="20261224000000 +0000" stop="20261224003000 +0000">
+    <title>Actualidad 360</title>
+  </programme>
+  <programme channel="Actualidad 360" start="20261224003000 +0000" stop="20261224010000 +0000">
+    <title>Actualidad 360</title>
+  </programme>
+  <programme channel="Actualidad 360" start="20261224010000 +0000" stop="20261224013000 +0000">
+    <title>Actualidad 360</title>
+  </programme>
+  <programme channel="Actualidad 360" start="20261224013000 +0000" stop="20261224020000 +0000">
+    <title>Actualidad 360</title>
+  </programme>
+  <programme channel="Actualidad 360" start="20261224020000 +0000" stop="20261224023000 +0000">
+    <title>Actualidad 360</title>
+  </programme>
+  <programme channel="Actualidad 360" start="20261224023000 +0000" stop="20261224030000 +0000">
+    <title>Actualidad 360</title>
+  </programme>
+  <programme channel="Actualidad 360" start="20261224030000 +0000" stop="20261224033000 +0000">
+    <title>Actualidad 360</title>
+  </programme>
+  <programme channel="Actualidad 360" start="20261224033000 +0000" stop="20261224040000 +0000">
+    <title>Actualidad 360</title>
+  </programme>
+  <programme channel="Actualidad 360" start="20261224040000 +0000" stop="20261224043000 +0000">
+    <title>Actualidad 360</title>
+  </programme>
+  <programme channel="Actualidad 360" start="20261224043000 +0000" stop="20261224050000 +0000">
+    <title>Actualidad 360</title>
+  </programme>
+  <programme channel="Actualidad 360" start="20261224050000 +0000" stop="20261224053000 +0000">
+    <title>Actualidad 360</title>
+  </programme>
+  <programme channel="Actualidad 360" start="20261224053000 +0000" stop="20261224060000 +0000">
+    <title>Actualidad 360</title>
+  </programme>
+  <programme channel="Actualidad 360" start="20261224060000 +0000" stop="20261224063000 +0000">
+    <title>Actualidad 360</title>
+  </programme>
+  <programme channel="Actualidad 360" start="20261224063000 +0000" stop="20261224070000 +0000">
+    <title>Actualidad 360</title>
+  </programme>
+  <programme channel="Actualidad 360" start="20261224070000 +0000" stop="20261224073000 +0000">
+    <title>Actualidad 360</title>
+  </programme>
   <channel id="El Pais TV">
     <display-name>El Pais TV</display-name>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC39000033J_20241106T142306SQUARE.png" />
@@ -1595,83 +1760,56 @@
     <display-name>El Confidencial</display-name>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC1400001L8_20241022T050529SQUARE.png" />
   </channel>
-  <programme channel="El Pais TV" start="20261223035008 +0000" stop="20261223042704 +0000">
-    <title>El País</title>
-  </programme>
-  <programme channel="El Pais TV" start="20261223042704 +0000" stop="20261223044332 +0000">
-    <title>Tres años viviendo en guerra: “Yo no sabía el verdadero significado del odio”</title>
-  </programme>
-  <programme channel="El Pais TV" start="20261223044332 +0000" stop="20261223045923 +0000">
-    <title>Ciencia y tecnología</title>
-  </programme>
-  <programme channel="El Pais TV" start="20261223045923 +0000" stop="20261223052933 +0000">
-    <title>Inmortales del ajedrez</title>
-  </programme>
-  <programme channel="El Pais TV" start="20261223052933 +0000" stop="20261223054617 +0000">
-    <title>Gente que importa</title>
-  </programme>
-  <programme channel="El Pais TV" start="20261223054617 +0000" stop="20261223055554 +0000">
-    <title>El País</title>
-  </programme>
-  <programme channel="El Pais TV" start="20261223055554 +0000" stop="20261223061132 +0000">
-    <title>Inmortales del ajedrez</title>
-  </programme>
-  <programme channel="El Pais TV" start="20261223061132 +0000" stop="20261223062816 +0000">
-    <title>La astronauta española Sara García y su entrenamiento para la Agencia Espacial Europea</title>
-  </programme>
-  <programme channel="El Pais TV" start="20261223062816 +0000" stop="20261223063753 +0000">
-    <title>CACOCRACIA | Por el escritor Martín Caparrós y el dibujante Miguel Rep</title>
-  </programme>
-  <programme channel="El Pais TV" start="20261223063753 +0000" stop="20261223065448 +0000">
-    <title>La constitución del Congreso de los Diputados de la XVI legislatura</title>
-  </programme>
-  <programme channel="El Pais TV" start="20261223065448 +0000" stop="20261223065810 +0000">
-    <title>El País</title>
-  </programme>
-  <programme channel="El Pais TV" start="20261223065810 +0000" stop="20261223074654 +0000">
-    <title>Cuestionario acelerado</title>
-  </programme>
-  <programme channel="El Pais TV" start="20261223074654 +0000" stop="20261223075016 +0000">
-    <title>EL REAL MADRID QUIERE HACER LOS DEBERES EN ÁVILA Y BAKERO CARA A CARA | EL BAR 257</title>
-  </programme>
-  <programme channel="El Pais TV" start="20261223075016 +0000" stop="20261223080117 +0000">
-    <title>La astronauta española Sara García y su entrenamiento para la Agencia Espacial Europea</title>
-  </programme>
-  <programme channel="El Pais TV" start="20261223080117 +0000" stop="20261223084420 +0000">
-    <title>CACOCRACIA | Por el escritor Martín Caparrós y el dibujante Miguel Rep</title>
-  </programme>
-  <programme channel="El Pais TV" start="20261223084420 +0000" stop="20261223084910 +0000">
-    <title>La constitución del Congreso de los Diputados de la XVI legislatura</title>
-  </programme>
-  <programme channel="El Pais TV" start="20261223084910 +0000" stop="20261223094406 +0000">
-    <title>MANUEL TURIZO: Apambichao, La reina del flow, Nicky Jam o Alejandro Sanz | CARA C en LOS40 Podcast</title>
-  </programme>
-  <programme channel="El Pais TV" start="20261223094406 +0000" stop="20261223111720 +0000">
+  <programme channel="El Pais TV" start="20261223163803 +0000" stop="20261223172813 +0000">
     <title>TERCER ACTO | Manuel Vilas: “La vida es siempre grande. Bebiendo fue grande  dejando de beber también es grande”</title>
   </programme>
-  <programme channel="El Confidencial" start="20261223040924 +0000" stop="20261223045910 +0000">
-    <title>José Luis Corcuera: "Yo firmé acuerdos con Marruecos para devolver ilegales"</title>
+  <programme channel="El Pais TV" start="20261223172813 +0000" stop="20261223175859 +0000">
+    <title>¿Y tú qué miras? Con Henar Álvarez: "Para llegar a la tele lineal hay que dar pasos, pero a nosotras no nos ponen escaleras"</title>
   </programme>
-  <programme channel="El Confidencial" start="20261223045910 +0000" stop="20261223055144 +0000">
-    <title>Cristina Cifuentes: "Su objetivo era que terminara en tratamiento psiquiátrico"</title>
+  <programme channel="El Pais TV" start="20261223175859 +0000" stop="20261223185922 +0000">
+    <title>Ni tan bien 3x13 | María de Nati</title>
   </programme>
-  <programme channel="El Confidencial" start="20261223055144 +0000" stop="20261223064616 +0000">
-    <title>Javi Hoyos: "Lo máximo que he llegado a cobrar por un vídeo son..."</title>
+  <programme channel="El Pais TV" start="20261223185922 +0000" stop="20261223192702 +0000">
+    <title>El País</title>
   </programme>
-  <programme channel="El Confidencial" start="20261223064616 +0000" stop="20261223072402 +0000">
-    <title>La transformación de Desirée Vila desde el dolor al humor que la salvó: "Tengo un pie en la tumba, literalmente"</title>
+  <programme channel="El Pais TV" start="20261223192702 +0000" stop="20261223194120 +0000">
+    <title>AS | Los Cuatro de Mbappé: una personalidad indomable</title>
   </programme>
-  <programme channel="El Confidencial" start="20261223072402 +0000" stop="20261223081210 +0000">
-    <title>Rodrigo Cortés, sin rodeos sobre el cine español: "No existe la industria, cada película es una empresa"</title>
+  <programme channel="El Pais TV" start="20261223194120 +0000" stop="20261223211622 +0000">
+    <title>La cena de los idiotés 3x37 | La última cena</title>
   </programme>
-  <programme channel="El Confidencial" start="20261223081210 +0000" stop="20261223090322 +0000">
-    <title>“A SÁNCHEZ le viene bien que el GENOCIDIO dure HASTA 2027” | Soto Ivars y Olmos | Lo Más Odiado 4x04</title>
+  <programme channel="El Pais TV" start="20261223211622 +0000" stop="20261223221916 +0000">
+    <title>A solas con...</title>
   </programme>
-  <programme channel="El Confidencial" start="20261223090322 +0000" stop="20261223101102 +0000">
-    <title>El PP prefiere a SÁNCHEZ antes que pactar con VOX | Soto Ivars y Olmos | Lo Más Odiado 4x05</title>
+  <programme channel="El Pais TV" start="20261223221916 +0000" stop="20261223225741 +0000">
+    <title>EL FARO | Leiva: "No había podido escuchar a Robe hasta ahora"</title>
   </programme>
-  <programme channel="El Confidencial" start="20261223101102 +0000" stop="20261223104011 +0000">
-    <title>Amancio López, Grupo Hotusa: De la aldea a liderar el turismo mundial</title>
+  <programme channel="El Pais TV" start="20261223225741 +0000" stop="20261223235738 +0000">
+    <title>Inmortales del ajedrez</title>
+  </programme>
+  <programme channel="El Confidencial" start="20261223170803 +0000" stop="20261223175941 +0000">
+    <title>Willy Bárcenas sobre ser considerado pijo y facha: "Nací cayendo mal, no tengo nada que perder"</title>
+  </programme>
+  <programme channel="El Confidencial" start="20261223175941 +0000" stop="20261223185917 +0000">
+    <title>Óscar Casas sobre Ana Mena, ser el hermano de Mario y rechazar taquillazos</title>
+  </programme>
+  <programme channel="El Confidencial" start="20261223185917 +0000" stop="20261223191036 +0000">
+    <title>Muchas razones por las que Canadá no se uniría nunca a Estados Unidos (y unas pocas por las que si)</title>
+  </programme>
+  <programme channel="El Confidencial" start="20261223191036 +0000" stop="20261223200725 +0000">
+    <title>¿Por qué a nadie le importa que los jóvenes sean pobres? Lo cuenta el economista Javier Jorrín</title>
+  </programme>
+  <programme channel="El Confidencial" start="20261223200725 +0000" stop="20261223210112 +0000">
+    <title>El Confidencial</title>
+  </programme>
+  <programme channel="El Confidencial" start="20261223210112 +0000" stop="20261223215227 +0000">
+    <title>"El pueblo no salva al pueblo" | Análisis de dos expertos sobre la gestión de crisis</title>
+  </programme>
+  <programme channel="El Confidencial" start="20261223215227 +0000" stop="20261223225758 +0000">
+    <title>"Tenemos una economía boyante pero no llega a la población"</title>
+  </programme>
+  <programme channel="El Confidencial" start="20261223225758 +0000" stop="20261224002133 +0000">
+    <title>Inés Hernand: “Piensan que soy las rodilleras de Sánchez y no he votado al PSOE en mi vida”</title>
   </programme>
   <channel id="La 1">
     <display-name>La 1</display-name>
@@ -1882,23 +2020,17 @@
     <display-name>CNN en Español 1080</display-name>
     <icon src="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/CNN%20en%20Espa%C3%B1ol.png" />
   </channel>
-  <programme start="20261223002500 +0100" stop="20261223014500 +0100" channel="La 1">
-    <title>La cena de los idiotas T1</title>
-  </programme>
-  <programme start="20261223014500 +0100" stop="20261223044500 +0100" channel="La 1">
-    <title>La noche en 24 horas</title>
-  </programme>
-  <programme start="20261223044500 +0100" stop="20261223060000 +0100" channel="La 1">
-    <title>Noticias 24H</title>
-  </programme>
-  <programme start="20261223060000 +0100" stop="20261223075000 +0100" channel="La 1">
+  <programme start="20261223070000 +0100" stop="20261223082900 +0100" channel="La 1">
     <title>Telediario Matinal</title>
   </programme>
-  <programme start="20261223075000 +0100" stop="20261223103500 +0100" channel="La 1">
-    <title>La hora de La 1: La hora de la actualidad T10</title>
+  <programme start="20261223082900 +0100" stop="20261223095400 +0100" channel="La 1">
+    <title>La hora de La 1: La hora de la actualidad T10 E253</title>
   </programme>
-  <programme start="20261223103500 +0100" stop="20261223145500 +0100" channel="La 1">
-    <title>Mañaneros 360 T3</title>
+  <programme start="20261223095400 +0100" stop="20261223130000 +0100" channel="La 1">
+    <title>Especial informativo Constitución de las Cortes</title>
+  </programme>
+  <programme start="20261223130000 +0100" stop="20261223145500 +0100" channel="La 1">
+    <title>Mañaneros 360 T3 E88</title>
   </programme>
   <programme start="20261223145500 +0100" stop="20261223153000 +0100" channel="La 1">
     <title>Telediario 1</title>
@@ -1912,20 +2044,20 @@
   <programme start="20261223154000 +0100" stop="20261223155000 +0100" channel="La 1">
     <title>Informativo territorial 2</title>
   </programme>
-  <programme start="20261223155000 +0100" stop="20261223174500 +0100" channel="La 1">
-    <title>Directo al grano T3</title>
+  <programme start="20261223155000 +0100" stop="20261223175000 +0100" channel="La 1">
+    <title>Directo al grano T3 E253</title>
   </programme>
-  <programme start="20261223174500 +0100" stop="20261223183500 +0100" channel="La 1">
-    <title>Valle Salvaje T4</title>
+  <programme start="20261223175000 +0100" stop="20261223184000 +0100" channel="La 1">
+    <title>Valle Salvaje T4 E131</title>
   </programme>
-  <programme start="20261223183500 +0100" stop="20261223193500 +0100" channel="La 1">
-    <title>La Promesa T1</title>
+  <programme start="20261223184000 +0100" stop="20261223194500 +0100" channel="La 1">
+    <title>La Promesa T1 E975</title>
   </programme>
-  <programme start="20261223193500 +0100" stop="20261223202500 +0100" channel="La 1">
-    <title>Malas lenguas T3</title>
+  <programme start="20261223194500 +0100" stop="20261223202500 +0100" channel="La 1">
+    <title>Malas lenguas T3 E527</title>
   </programme>
   <programme start="20261223202500 +0100" stop="20261223205500 +0100" channel="La 1">
-    <title>Aquí la Tierra</title>
+    <title>Aquí la Tierra T15 E913</title>
   </programme>
   <programme start="20261223205500 +0100" stop="20261223215000 +0100" channel="La 1">
     <title>Telediario 2</title>
@@ -1934,151 +2066,268 @@
     <title>Deportes 2</title>
   </programme>
   <programme start="20261223215500 +0100" stop="20261223231500 +0100" channel="La 1">
-    <title>La revuelta T3</title>
+    <title>La revuelta T3 · Javier Fesser y DJ Barret</title>
   </programme>
-  <programme start="20261223231500 +0100" stop="20261224005000 +0100" channel="La 1">
-    <title>El perro andaluz T2</title>
+  <programme start="20261223231500 +0100" stop="20261224004000 +0100" channel="La 1">
+    <title>Hitster: el juego de los grandes éxitos T1 E4</title>
   </programme>
-  <programme start="20261224005000 +0100" stop="20261224023000 +0100" channel="La 1">
-    <title>El perro andaluz T2</title>
+  <programme start="20261224004000 +0100" stop="20261224021500 +0100" channel="La 1">
+    <title>Hitster: el juego de los grandes éxitos T1 E8</title>
   </programme>
-  <programme start="20261223002500 +0100" stop="20261223020500 +0100" channel="La 2">
-    <title>Cine</title>
+  <programme start="20261224021500 +0100" stop="20261224051000 +0100" channel="La 1">
+    <title>La noche en 24 horas</title>
   </programme>
-  <programme start="20261223020500 +0100" stop="20261223023500 +0100" channel="La 2">
-    <title>Conciertos de Radio-3</title>
+  <programme start="20261224051000 +0100" stop="20261224060000 +0100" channel="La 1">
+    <title>Noticias 24H</title>
   </programme>
-  <programme start="20261223023500 +0100" stop="20261223033000 +0100" channel="La 2">
-    <title>Las rutas de</title>
+  <programme start="20261224060000 +0100" stop="20261224070000 +0100" channel="La 1">
+    <title>Noticias 24H</title>
   </programme>
-  <programme start="20261223033000 +0100" stop="20261223042500 +0100" channel="La 2">
-    <title>Las revoluciones que cambiaron la historia</title>
+  <programme start="20261224070000 +0100" stop="20261224083000 +0100" channel="La 1">
+    <title>Telediario Matinal</title>
   </programme>
-  <programme start="20261223042500 +0100" stop="20261223051500 +0100" channel="La 2">
-    <title>Gladiadores</title>
+  <programme start="20261224083000 +0100" stop="20261224103500 +0100" channel="La 1">
+    <title>La hora de La 1: La hora de la actualidad T10</title>
   </programme>
-  <programme start="20261223051500 +0100" stop="20261223053000 +0100" channel="La 2">
-    <title>¡Qué animal!</title>
+  <programme start="20261224103500 +0100" stop="20261224145500 +0100" channel="La 1">
+    <title>Mañaneros 360 T3</title>
   </programme>
-  <programme start="20261223053000 +0100" stop="20261223063000 +0100" channel="La 2">
-    <title>La aventura del saber</title>
+  <programme start="20261224145500 +0100" stop="20261224153500 +0100" channel="La 1">
+    <title>Telediario 1</title>
   </programme>
-  <programme start="20261223063000 +0100" stop="20261223064500 +0100" channel="La 2">
-    <title>That's English</title>
+  <programme start="20261224153500 +0100" stop="20261224154000 +0100" channel="La 1">
+    <title>Deportes 1</title>
   </programme>
-  <programme start="20261223064500 +0100" stop="20261223065500 +0100" channel="La 2">
-    <title>That's English</title>
+  <programme start="20261224154000 +0100" stop="20261224154500 +0100" channel="La 1">
+    <title>El tiempo</title>
   </programme>
-  <programme start="20261223065500 +0100" stop="20261223072000 +0100" channel="La 2">
-    <title>La 2 express</title>
+  <programme start="20261224154500 +0100" stop="20261224155500 +0100" channel="La 1">
+    <title>Informativo territorial 2</title>
   </programme>
-  <programme start="20261223072000 +0100" stop="20261223075000 +0100" channel="La 2">
-    <title>Caravana educativa</title>
+  <programme start="20261224155500 +0100" stop="20261224175500 +0100" channel="La 1">
+    <title>Tú a Boston y yo a California</title>
   </programme>
-  <programme start="20261223075000 +0100" stop="20261223081500 +0100" channel="La 2">
+  <programme start="20261224175500 +0100" stop="20261224184000 +0100" channel="La 1">
+    <title>Valle Salvaje T4</title>
+  </programme>
+  <programme start="20261224184000 +0100" stop="20261224193500 +0100" channel="La 1">
+    <title>La Promesa T1</title>
+  </programme>
+  <programme start="20261224193500 +0100" stop="20261224203000 +0100" channel="La 1">
+    <title>La Promesa T1</title>
+  </programme>
+  <programme start="20261224203000 +0100" stop="20261224205500 +0100" channel="La 1">
+    <title>Telediario 2</title>
+  </programme>
+  <programme start="20261224205500 +0100" stop="20261224210000 +0100" channel="La 1">
+    <title>Deportes 2</title>
+  </programme>
+  <programme start="20261224210000 +0100" stop="20261224211500 +0100" channel="La 1">
+    <title>Mensaje de Navidad de S.M. el Rey</title>
+  </programme>
+  <programme start="20261224211500 +0100" stop="20261224221500 +0100" channel="La 1">
+    <title>Telepasión 2026: Todo por Telepasión</title>
+  </programme>
+  <programme start="20261224221500 +0100" stop="20261224232000 +0100" channel="La 1">
+    <title>Raphael: yo sigo siendo aquél</title>
+  </programme>
+  <programme start="20261224232000 +0100" stop="20261225003000 +0100" channel="La 1">
+    <title>Noche de cuentos</title>
+  </programme>
+  <programme start="20261225003000 +0100" stop="20261225025000 +0100" channel="La 1">
+    <title>Viaje al centro de la tele T15 · 70 superestrellas</title>
+  </programme>
+  <programme start="20261225025000 +0100" stop="20261225051500 +0100" channel="La 1">
+    <title>Viaje al centro de la tele T14 · Noche ochentera</title>
+  </programme>
+  <programme start="20261225051500 +0100" stop="20261225060000 +0100" channel="La 1">
+    <title>Noticias 24H</title>
+  </programme>
+  <programme start="20261223063000 +0100" stop="20261223065900 +0100" channel="La 2">
+    <title>Raíces, de la tumba a la cuna · Alfoz De Lloredo. El Paraiso</title>
+  </programme>
+  <programme start="20261223065900 +0100" stop="20261223072900 +0100" channel="La 2">
     <title>Flash Moda</title>
   </programme>
-  <programme start="20261223081500 +0100" stop="20261223090000 +0100" channel="La 2">
-    <title>Grandes diseños de Suecia</title>
-  </programme>
-  <programme start="20261223090000 +0100" stop="20261223093000 +0100" channel="La 2">
-    <title>Página 2</title>
-  </programme>
-  <programme start="20261223093000 +0100" stop="20261223095500 +0100" channel="La 2">
-    <title>Aquí hay trabajo</title>
-  </programme>
-  <programme start="20261223095500 +0100" stop="20261223105500 +0100" channel="La 2">
-    <title>La aventura del saber</title>
-  </programme>
-  <programme start="20261223105500 +0100" stop="20261223115000 +0100" channel="La 2">
-    <title>Las rutas de</title>
-  </programme>
-  <programme start="20261223115000 +0100" stop="20261223133000 +0100" channel="La 2">
-    <title>Cine</title>
-  </programme>
-  <programme start="20261223133000 +0100" stop="20261223143000 +0100" channel="La 2">
-    <title>El cazador</title>
-  </programme>
-  <programme start="20261223143000 +0100" stop="20261223153500 +0100" channel="La 2">
-    <title>El cazador</title>
-  </programme>
-  <programme start="20261223153500 +0100" stop="20261223162500 +0100" channel="La 2">
-    <title>Saber y ganar</title>
-  </programme>
-  <programme start="20261223162500 +0100" stop="20261223172000 +0100" channel="La 2">
-    <title>Documental</title>
-  </programme>
-  <programme start="20261223172000 +0100" stop="20261223175000 +0100" channel="La 2">
-    <title>Tecnología animal</title>
-  </programme>
-  <programme start="20261223175000 +0100" stop="20261223194500 +0100" channel="La 2">
-    <title>Malas lenguas T3</title>
-  </programme>
-  <programme start="20261223194500 +0100" stop="20261223204000 +0100" channel="La 2">
-    <title>Sukha T2</title>
-  </programme>
-  <programme start="20261223204000 +0100" stop="20261223212500 +0100" channel="La 2">
-    <title>Trivial Pursuit T1</title>
-  </programme>
-  <programme start="20261223212500 +0100" stop="20261223220000 +0100" channel="La 2">
-    <title>Cifras y letras T3</title>
-  </programme>
-  <programme start="20261223220000 +0100" stop="20261223223000 +0100" channel="La 2">
-    <title>Cifras y letras T3</title>
-  </programme>
-  <programme start="20261223223000 +0100" stop="20261223233000 +0100" channel="La 2">
-    <title>Documental</title>
-  </programme>
-  <programme start="20261223233000 +0100" stop="20261224001000 +0100" channel="La 2">
-    <title>En portada</title>
-  </programme>
-  <programme start="20261224001000 +0100" stop="20261224010500 +0100" channel="La 2">
-    <title>Documentos TV</title>
-  </programme>
-  <programme start="20261224010500 +0100" stop="20261224020000 +0100" channel="La 2">
-    <title>Documental</title>
-  </programme>
-  <programme start="20261224020000 +0100" stop="20261224023000 +0100" channel="La 2">
-    <title>Conciertos de Radio-3</title>
-  </programme>
-  <programme start="20261224023000 +0100" stop="20261224032500 +0100" channel="La 2">
-    <title>Las rutas de Ambrosio</title>
-  </programme>
-  <programme start="20261224032500 +0100" stop="20261224041000 +0100" channel="La 2">
-    <title>Grandes diseños de Suecia</title>
-  </programme>
-  <programme start="20261224041000 +0100" stop="20261224050000 +0100" channel="La 2">
-    <title>Gladiadores</title>
-  </programme>
-  <programme start="20261224050000 +0100" stop="20261224052500 +0100" channel="La 2">
-    <title>¡Qué animal!</title>
-  </programme>
-  <programme start="20261224052500 +0100" stop="20261224053000 +0100" channel="La 2">
+  <programme start="20261223072900 +0100" stop="20261223073500 +0100" channel="La 2">
     <title>La 2 express</title>
   </programme>
-  <programme start="20261223014700 +0100" stop="20261223025900 +0100" channel="Clan">
-    <title>Cuéntame cómo pasó T11 E10 · El vuelo de Ícaro</title>
+  <programme start="20261223073500 +0100" stop="20261223075800 +0100" channel="La 2">
+    <title>Arqueomanía: Homo Hispanicus (parte 2)</title>
   </programme>
-  <programme start="20261223025900 +0100" stop="20261223041600 +0100" channel="Clan">
-    <title>Cuéntame cómo pasó T11 E11 · Donde las dan, las toman</title>
+  <programme start="20261223075800 +0100" stop="20261223084800 +0100" channel="La 2">
+    <title>De parque en parque: Parque Marítimo Terrestre Archipiélago de Cabrera</title>
   </programme>
-  <programme start="20261223041600 +0100" stop="20261223053600 +0100" channel="Clan">
-    <title>Cuéntame cómo pasó T11 E12 · Orgullo manchego</title>
+  <programme start="20261223084800 +0100" stop="20261223091700 +0100" channel="La 2">
+    <title>Página 2 T20 · Ander Inzagirre</title>
   </programme>
-  <programme start="20261223053600 +0100" stop="20261223054200 +0100" channel="Clan">
-    <title>Mya Go T1 E85 · y el zoo húmedo</title>
+  <programme start="20261223091700 +0100" stop="20261223094500 +0100" channel="La 2">
+    <title>Rescate: A contrarreloj</title>
   </programme>
-  <programme start="20261223054200 +0100" stop="20261223054800 +0100" channel="Clan">
-    <title>Mya Go T1 E86 · y las patatas</title>
+  <programme start="20261223094500 +0100" stop="20261223101400 +0100" channel="La 2">
+    <title>Asesinos salvajes E3</title>
   </programme>
-  <programme start="20261223054800 +0100" stop="20261223055400 +0100" channel="Clan">
-    <title>Mya Go T1 E87 · y el apagón</title>
+  <programme start="20261223101400 +0100" stop="20261223105400 +0100" channel="La 2">
+    <title>Caminos de Sefarad, diario de una ciclista · En busca de la Extremadura judía</title>
   </programme>
-  <programme start="20261223055400 +0100" stop="20261223060000 +0100" channel="Clan">
-    <title>Mya Go T1 E88 · y el día de Sammy</title>
+  <programme start="20261223105400 +0100" stop="20261223112400 +0100" channel="La 2">
+    <title>España pueblo a pueblo T1 · Cantavieja, Ricote, Jumilla</title>
   </programme>
-  <programme start="20261223060000 +0100" stop="20261223060500 +0100" channel="Clan">
-    <title>Peppa Pig T2 E66 · Reciclaje</title>
+  <programme start="20261223112400 +0100" stop="20261223120500 +0100" channel="La 2">
+    <title>Un país para comérselo: Vivir es viajar</title>
+  </programme>
+  <programme start="20261223120500 +0100" stop="20261223133700 +0100" channel="La 2">
+    <title>El clan de los ahorcados</title>
+  </programme>
+  <programme start="20261223133700 +0100" stop="20261223143800 +0100" channel="La 2">
+    <title>El cazador T8 E175</title>
+  </programme>
+  <programme start="20261223143800 +0100" stop="20261223153500 +0100" channel="La 2">
+    <title>El cazador T8 E176</title>
+  </programme>
+  <programme start="20261223153500 +0100" stop="20261223162500 +0100" channel="La 2">
+    <title>Saber y ganar T30 E689</title>
+  </programme>
+  <programme start="20261223162500 +0100" stop="20261223172000 +0100" channel="La 2">
+    <title>Planeta helado II: Nuestro planeta helado</title>
+  </programme>
+  <programme start="20261223172000 +0100" stop="20261223175000 +0100" channel="La 2">
+    <title>Asesinos salvajes: Camuflaje</title>
+  </programme>
+  <programme start="20261223175000 +0100" stop="20261223195000 +0100" channel="La 2">
+    <title>Malas lenguas T3 E527</title>
+  </programme>
+  <programme start="20261223195000 +0100" stop="20261223202500 +0100" channel="La 2">
+    <title>Sukha T2 E173</title>
+  </programme>
+  <programme start="20261223202500 +0100" stop="20261223205500 +0100" channel="La 2">
+    <title>Trivial Pursuit T1 E3</title>
+  </programme>
+  <programme start="20261223205500 +0100" stop="20261223213000 +0100" channel="La 2">
+    <title>Trivial Pursuit T1 E12</title>
+  </programme>
+  <programme start="20261223213000 +0100" stop="20261223220000 +0100" channel="La 2">
+    <title>Cifras y letras T3 E165</title>
+  </programme>
+  <programme start="20261223220000 +0100" stop="20261223223500 +0100" channel="La 2">
+    <title>Cifras y letras T4 E581</title>
+  </programme>
+  <programme start="20261223223500 +0100" stop="20261223232500 +0100" channel="La 2">
+    <title>Planeta Tierra III: Costas</title>
+  </programme>
+  <programme start="20261223232500 +0100" stop="20261224002000 +0100" channel="La 2">
+    <title>Planeta Tierra III: Océanos</title>
+  </programme>
+  <programme start="20261224002000 +0100" stop="20261224010500 +0100" channel="La 2">
+    <title>Planeta Tierra III: Desiertos y praderas</title>
+  </programme>
+  <programme start="20261224010500 +0100" stop="20261224020000 +0100" channel="La 2">
+    <title>Documentos TV: El caso del billón de dólares</title>
+  </programme>
+  <programme start="20261224020000 +0100" stop="20261224023000 +0100" channel="La 2">
+    <title>Metrópolis T41 · Tendencias 7: Arte y espiritualidad</title>
+  </programme>
+  <programme start="20261224023000 +0100" stop="20261224030000 +0100" channel="La 2">
+    <title>Conciertos de Radio-3 T28 · Estrellas del rap nacional</title>
+  </programme>
+  <programme start="20261224030000 +0100" stop="20261224043000 +0100" channel="La 2">
+    <title>El aspirante</title>
+  </programme>
+  <programme start="20261224043000 +0100" stop="20261224051000 +0100" channel="La 2">
+    <title>Un país para comérselo: Cáceres. De pata negra</title>
+  </programme>
+  <programme start="20261224051000 +0100" stop="20261224053000 +0100" channel="La 2">
+    <title>¡Qué animal! T6 · Vulnerables</title>
+  </programme>
+  <programme start="20261224053000 +0100" stop="20261224063000 +0100" channel="La 2">
+    <title>La aventura del saber</title>
+  </programme>
+  <programme start="20261224063000 +0100" stop="20261224064500 +0100" channel="La 2">
+    <title>That's English</title>
+  </programme>
+  <programme start="20261224064500 +0100" stop="20261224065500 +0100" channel="La 2">
+    <title>That's English</title>
+  </programme>
+  <programme start="20261224065500 +0100" stop="20261224074500 +0100" channel="La 2">
+    <title>Gladiadores</title>
+  </programme>
+  <programme start="20261224074500 +0100" stop="20261224081500 +0100" channel="La 2">
+    <title>Beatus Ille T3</title>
+  </programme>
+  <programme start="20261224081500 +0100" stop="20261224090000 +0100" channel="La 2">
+    <title>Grandes diseños de Suecia</title>
+  </programme>
+  <programme start="20261224090000 +0100" stop="20261224093000 +0100" channel="La 2">
+    <title>Castillos de leyenda</title>
+  </programme>
+  <programme start="20261224093000 +0100" stop="20261224095500 +0100" channel="La 2">
+    <title>Aquí hay trabajo</title>
+  </programme>
+  <programme start="20261224095500 +0100" stop="20261224105500 +0100" channel="La 2">
+    <title>La aventura del saber</title>
+  </programme>
+  <programme start="20261224105500 +0100" stop="20261224110500 +0100" channel="La 2">
+    <title>La 2 express</title>
+  </programme>
+  <programme start="20261224110500 +0100" stop="20261224120000 +0100" channel="La 2">
+    <title>Las rutas de Ambrosio</title>
+  </programme>
+  <programme start="20261224120000 +0100" stop="20261224133000 +0100" channel="La 2">
+    <title>Cine</title>
+  </programme>
+  <programme start="20261224133000 +0100" stop="20261224143500 +0100" channel="La 2">
+    <title>El cazador</title>
+  </programme>
+  <programme start="20261224143500 +0100" stop="20261224153500 +0100" channel="La 2">
+    <title>El cazador</title>
+  </programme>
+  <programme start="20261224153500 +0100" stop="20261224162500 +0100" channel="La 2">
+    <title>Saber y ganar</title>
+  </programme>
+  <programme start="20261224162500 +0100" stop="20261224172000 +0100" channel="La 2">
+    <title>La vida secreta de los koalas</title>
+  </programme>
+  <programme start="20261224172000 +0100" stop="20261224175000 +0100" channel="La 2">
+    <title>Tecnología animal</title>
+  </programme>
+  <programme start="20261224175000 +0100" stop="20261224194500 +0100" channel="La 2">
+    <title>Malas lenguas T3</title>
+  </programme>
+  <programme start="20261224194500 +0100" stop="20261224204000 +0100" channel="La 2">
+    <title>Sukha T2</title>
+  </programme>
+  <programme start="20261224204000 +0100" stop="20261224212500 +0100" channel="La 2">
+    <title>Trivial Pursuit T1</title>
+  </programme>
+  <programme start="20261224212500 +0100" stop="20261224220000 +0100" channel="La 2">
+    <title>Cifras y letras T3</title>
+  </programme>
+  <programme start="20261224220000 +0100" stop="20261224223000 +0100" channel="La 2">
+    <title>Cifras y letras T3</title>
+  </programme>
+  <programme start="20261224223000 +0100" stop="20261225010000 +0100" channel="La 2">
+    <title>Cine</title>
+  </programme>
+  <programme start="20261225010000 +0100" stop="20261225015500 +0100" channel="La 2">
+    <title>La barraca T1</title>
+  </programme>
+  <programme start="20261225015500 +0100" stop="20261225025000 +0100" channel="La 2">
+    <title>La barraca T1</title>
+  </programme>
+  <programme start="20261225025000 +0100" stop="20261225033500 +0100" channel="La 2">
+    <title>La barraca T1</title>
+  </programme>
+  <programme start="20261225033500 +0100" stop="20261225040500 +0100" channel="La 2">
+    <title>Conciertos de Radio-3</title>
+  </programme>
+  <programme start="20261225040500 +0100" stop="20261225050000 +0100" channel="La 2">
+    <title>Las rutas de Ambrosio</title>
+  </programme>
+  <programme start="20261225050000 +0100" stop="20261225054500 +0100" channel="La 2">
+    <title>Documental</title>
+  </programme>
+  <programme start="20261225054500 +0100" stop="20261225060000 +0100" channel="La 2">
+    <title>La 2 express</title>
   </programme>
   <programme start="20261223060500 +0100" stop="20261223061000 +0100" channel="Clan">
     <title>Peppa Pig T2 E63 · Barcos en el estanque</title>
@@ -2383,49 +2632,19 @@
   <programme start="20261225055500 +0100" stop="20261225060000 +0100" channel="Clan">
     <title>Mya Go T1 E96 · navega</title>
   </programme>
-  <programme start="20261223003000 +0100" stop="20261223010000 +0100" channel="Canal 24 Horas">
-    <title>Noticias 24H</title>
-  </programme>
-  <programme start="20261223010000 +0100" stop="20261223013000 +0100" channel="Canal 24 Horas">
-    <title>Noticias 24H</title>
-  </programme>
-  <programme start="20261223013000 +0100" stop="20261223020000 +0100" channel="Canal 24 Horas">
-    <title>Noticias 24H</title>
-  </programme>
-  <programme start="20261223020000 +0100" stop="20261223023000 +0100" channel="Canal 24 Horas">
+  <programme start="20261223063000 +0100" stop="20261223070000 +0100" channel="Canal 24 Horas">
     <title>Telediario Internacional</title>
   </programme>
-  <programme start="20261223023000 +0100" stop="20261223030000 +0100" channel="Canal 24 Horas">
-    <title>Telediario Internacional</title>
-  </programme>
-  <programme start="20261223030000 +0100" stop="20261223033000 +0100" channel="Canal 24 Horas">
-    <title>Telediario Internacional</title>
-  </programme>
-  <programme start="20261223033000 +0100" stop="20261223040000 +0100" channel="Canal 24 Horas">
-    <title>Telediario Internacional</title>
-  </programme>
-  <programme start="20261223040000 +0100" stop="20261223043000 +0100" channel="Canal 24 Horas">
-    <title>Telediario Internacional</title>
-  </programme>
-  <programme start="20261223043000 +0100" stop="20261223050000 +0100" channel="Canal 24 Horas">
-    <title>Telediario Internacional</title>
-  </programme>
-  <programme start="20261223050000 +0100" stop="20261223053000 +0100" channel="Canal 24 Horas">
-    <title>Telediario Internacional</title>
-  </programme>
-  <programme start="20261223053000 +0100" stop="20261223060000 +0100" channel="Canal 24 Horas">
-    <title>Telediario Internacional</title>
-  </programme>
-  <programme start="20261223060000 +0100" stop="20261223075000 +0100" channel="Canal 24 Horas">
+  <programme start="20261223070000 +0100" stop="20261223083000 +0100" channel="Canal 24 Horas">
     <title>Telediario Matinal</title>
   </programme>
-  <programme start="20261223075000 +0100" stop="20261223103500 +0100" channel="Canal 24 Horas">
-    <title>La hora de La 1: La hora de la actualidad</title>
+  <programme start="20261223083000 +0100" stop="20261223095500 +0100" channel="Canal 24 Horas">
+    <title>La hora de La 1: La hora de la actualidad T10 E253</title>
   </programme>
-  <programme start="20261223103500 +0100" stop="20261223110000 +0100" channel="Canal 24 Horas">
-    <title>Diario 24</title>
+  <programme start="20261223095500 +0100" stop="20261223130000 +0100" channel="Canal 24 Horas">
+    <title>Especiales informativos</title>
   </programme>
-  <programme start="20261223110000 +0100" stop="20261223140000 +0100" channel="Canal 24 Horas">
+  <programme start="20261223130000 +0100" stop="20261223140000 +0100" channel="Canal 24 Horas">
     <title>Diario 24</title>
   </programme>
   <programme start="20261223140000 +0100" stop="20261223145500 +0100" channel="Canal 24 Horas">
@@ -2435,12 +2654,15 @@
     <title>Telediario 1</title>
   </programme>
   <programme start="20261223153200 +0100" stop="20261223153800 +0100" channel="Canal 24 Horas">
-    <title>Deportes 1</title>
+    <title>Teledeporte</title>
   </programme>
   <programme start="20261223153800 +0100" stop="20261223154100 +0100" channel="Canal 24 Horas">
     <title>El tiempo 1</title>
   </programme>
-  <programme start="20261223154100 +0100" stop="20261223160000 +0100" channel="Canal 24 Horas">
+  <programme start="20261223154100 +0100" stop="20261223154500 +0100" channel="Canal 24 Horas">
+    <title>Historias inspiradoras</title>
+  </programme>
+  <programme start="20261223154500 +0100" stop="20261223160000 +0100" channel="Canal 24 Horas">
     <title>Noticias 24H</title>
   </programme>
   <programme start="20261223160000 +0100" stop="20261223163000 +0100" channel="Canal 24 Horas">
@@ -2458,16 +2680,13 @@
   <programme start="20261223202700 +0100" stop="20261223205800 +0100" channel="Canal 24 Horas">
     <title>Noticias 24H</title>
   </programme>
-  <programme start="20261223205800 +0100" stop="20261223213800 +0100" channel="Canal 24 Horas">
+  <programme start="20261223205800 +0100" stop="20261223215000 +0100" channel="Canal 24 Horas">
     <title>Telediario 2</title>
   </programme>
-  <programme start="20261223213800 +0100" stop="20261223214400 +0100" channel="Canal 24 Horas">
+  <programme start="20261223215000 +0100" stop="20261223215500 +0100" channel="Canal 24 Horas">
     <title>Deportes 2</title>
   </programme>
-  <programme start="20261223214400 +0100" stop="20261223220000 +0100" channel="Canal 24 Horas">
-    <title>Noticias 24H</title>
-  </programme>
-  <programme start="20261223220000 +0100" stop="20261224003000 +0100" channel="Canal 24 Horas">
+  <programme start="20261223215500 +0100" stop="20261224003000 +0100" channel="Canal 24 Horas">
     <title>La noche en 24 horas</title>
   </programme>
   <programme start="20261224003000 +0100" stop="20261224010000 +0100" channel="Canal 24 Horas">
@@ -2489,7 +2708,7 @@
     <title>Telediario Internacional</title>
   </programme>
   <programme start="20261224033000 +0100" stop="20261224040000 +0100" channel="Canal 24 Horas">
-    <title>Metrópolis</title>
+    <title>Metrópolis T41 · Tendencias 7: Arte y espiritualidad</title>
   </programme>
   <programme start="20261224040000 +0100" stop="20261224043000 +0100" channel="Canal 24 Horas">
     <title>Telediario Internacional</title>
@@ -2589,12 +2808,6 @@
   </programme>
   <programme start="20261225053000 +0100" stop="20261225060000 +0100" channel="Canal 24 Horas">
     <title>Telediario Internacional</title>
-  </programme>
-  <programme start="20261223003000 +0100" stop="20261223020000 +0100" channel="TRECE">
-    <title>El Partidazo de COPE</title>
-  </programme>
-  <programme start="20261223020000 +0100" stop="20261223080000 +0100" channel="TRECE">
-    <title>De compras</title>
   </programme>
   <programme start="20261223080000 +0100" stop="20261223095500 +0100" channel="TRECE">
     <title>De compras</title>
@@ -2700,81 +2913,6 @@
   </programme>
   <programme start="20261225051500 +0100" stop="20261225064000 +0100" channel="TRECE">
     <title>El sheriff de Dodge City</title>
-  </programme>
-  <programme start="20261223000000 +0100" stop="20261223001200 +0100" channel="Euronews en espanol">
-    <title>Euronews Hoy</title>
-  </programme>
-  <programme start="20261223001200 +0100" stop="20261223003000 +0100" channel="Euronews en espanol">
-    <title>News</title>
-  </programme>
-  <programme start="20261223003000 +0100" stop="20261223004200 +0100" channel="Euronews en espanol">
-    <title>Euronews Hoy</title>
-  </programme>
-  <programme start="20261223004200 +0100" stop="20261223010000 +0100" channel="Euronews en espanol">
-    <title>News</title>
-  </programme>
-  <programme start="20261223010000 +0100" stop="20261223011200 +0100" channel="Euronews en espanol">
-    <title>Euronews Hoy</title>
-  </programme>
-  <programme start="20261223011200 +0100" stop="20261223013000 +0100" channel="Euronews en espanol">
-    <title>News</title>
-  </programme>
-  <programme start="20261223013000 +0100" stop="20261223014200 +0100" channel="Euronews en espanol">
-    <title>Euronews Hoy</title>
-  </programme>
-  <programme start="20261223014200 +0100" stop="20261223020000 +0100" channel="Euronews en espanol">
-    <title>News</title>
-  </programme>
-  <programme start="20261223020000 +0100" stop="20261223021200 +0100" channel="Euronews en espanol">
-    <title>Euronews Hoy</title>
-  </programme>
-  <programme start="20261223021200 +0100" stop="20261223023000 +0100" channel="Euronews en espanol">
-    <title>News</title>
-  </programme>
-  <programme start="20261223023000 +0100" stop="20261223024200 +0100" channel="Euronews en espanol">
-    <title>Euronews Hoy</title>
-  </programme>
-  <programme start="20261223024200 +0100" stop="20261223030000 +0100" channel="Euronews en espanol">
-    <title>News</title>
-  </programme>
-  <programme start="20261223030000 +0100" stop="20261223031200 +0100" channel="Euronews en espanol">
-    <title>Euronews Hoy</title>
-  </programme>
-  <programme start="20261223031200 +0100" stop="20261223033000 +0100" channel="Euronews en espanol">
-    <title>News</title>
-  </programme>
-  <programme start="20261223033000 +0100" stop="20261223034200 +0100" channel="Euronews en espanol">
-    <title>Euronews Hoy</title>
-  </programme>
-  <programme start="20261223034200 +0100" stop="20261223040000 +0100" channel="Euronews en espanol">
-    <title>News</title>
-  </programme>
-  <programme start="20261223040000 +0100" stop="20261223041200 +0100" channel="Euronews en espanol">
-    <title>Euronews Hoy</title>
-  </programme>
-  <programme start="20261223041200 +0100" stop="20261223043000 +0100" channel="Euronews en espanol">
-    <title>News</title>
-  </programme>
-  <programme start="20261223043000 +0100" stop="20261223044200 +0100" channel="Euronews en espanol">
-    <title>Euronews Hoy</title>
-  </programme>
-  <programme start="20261223044200 +0100" stop="20261223050000 +0100" channel="Euronews en espanol">
-    <title>News</title>
-  </programme>
-  <programme start="20261223050000 +0100" stop="20261223051200 +0100" channel="Euronews en espanol">
-    <title>Euronews Hoy</title>
-  </programme>
-  <programme start="20261223051200 +0100" stop="20261223053000 +0100" channel="Euronews en espanol">
-    <title>News</title>
-  </programme>
-  <programme start="20261223053000 +0100" stop="20261223054200 +0100" channel="Euronews en espanol">
-    <title>Euronews Hoy</title>
-  </programme>
-  <programme start="20261223054200 +0100" stop="20261223060000 +0100" channel="Euronews en espanol">
-    <title>News</title>
-  </programme>
-  <programme start="20261223060000 +0100" stop="20261223061200 +0100" channel="Euronews en espanol">
-    <title>Al despertar Europa</title>
   </programme>
   <programme start="20261223061200 +0100" stop="20261223063000 +0100" channel="Euronews en espanol">
     <title>News</title>
@@ -3301,27 +3439,6 @@
   <programme start="20261225054200 +0100" stop="20261225060000 +0100" channel="Euronews en espanol">
     <title>News</title>
   </programme>
-  <programme start="20261223000000 +0100" stop="20261223010100 +0100" channel="El Toro TV">
-    <title>Goles con Parrado</title>
-  </programme>
-  <programme start="20261223010100 +0100" stop="20261223025500 +0100" channel="El Toro TV">
-    <title>Dando caña</title>
-  </programme>
-  <programme start="20261223025500 +0100" stop="20261223050000 +0100" channel="El Toro TV">
-    <title>Las Noches De El Toro TV</title>
-  </programme>
-  <programme start="20261223050000 +0100" stop="20261223051500 +0100" channel="El Toro TV">
-    <title>El toro by car T1 E130</title>
-  </programme>
-  <programme start="20261223051500 +0100" stop="20261223053100 +0100" channel="El Toro TV">
-    <title>El toro by car T1 E131</title>
-  </programme>
-  <programme start="20261223053100 +0100" stop="20261223054600 +0100" channel="El Toro TV">
-    <title>La Lupa T3 E52</title>
-  </programme>
-  <programme start="20261223054600 +0100" stop="20261223060200 +0100" channel="El Toro TV">
-    <title>La Lupa T3 E53</title>
-  </programme>
   <programme start="20261223060200 +0100" stop="20261223070000 +0100" channel="El Toro TV">
     <title>A primer plano T4 E5</title>
   </programme>
@@ -3505,12 +3622,6 @@
   <programme start="20261225054600 +0100" stop="20261225060500 +0100" channel="El Toro TV">
     <title>La Lupa T3 E58</title>
   </programme>
-  <programme start="20261223000000 +0100" stop="20261223033000 +0100" channel="Negocios TV">
-    <title>Lo mejor de Negocios TV</title>
-  </programme>
-  <programme start="20261223033000 +0100" stop="20261223070000 +0100" channel="Negocios TV">
-    <title>Lo mejor de Negocios TV</title>
-  </programme>
   <programme start="20261223070000 +0100" stop="20261223103000 +0100" channel="Negocios TV">
     <title>Business Connection</title>
   </programme>
@@ -3597,48 +3708,6 @@
   </programme>
   <programme start="20261225033000 +0100" stop="20261225070000 +0100" channel="Negocios TV">
     <title>Lo mejor de Negocios TV</title>
-  </programme>
-  <programme start="20261223000000 +0100" stop="20261223004500 +0100" channel="CGTN Espanol">
-    <title>El proyector</title>
-  </programme>
-  <programme start="20261223004500 +0100" stop="20261223013000 +0100" channel="CGTN Espanol">
-    <title>El proyector</title>
-  </programme>
-  <programme start="20261223013000 +0100" stop="20261223014500 +0100" channel="CGTN Espanol">
-    <title>Saboreando china</title>
-  </programme>
-  <programme start="20261223014500 +0100" stop="20261223020000 +0100" channel="CGTN Espanol">
-    <title>Nihao china</title>
-  </programme>
-  <programme start="20261223020000 +0100" stop="20261223023000 +0100" channel="CGTN Espanol">
-    <title>Documental</title>
-  </programme>
-  <programme start="20261223023000 +0100" stop="20261223030000 +0100" channel="CGTN Espanol">
-    <title>Así es China</title>
-  </programme>
-  <programme start="20261223030000 +0100" stop="20261223033000 +0100" channel="CGTN Espanol">
-    <title>CGTN noticias</title>
-  </programme>
-  <programme start="20261223033000 +0100" stop="20261223034500 +0100" channel="CGTN Espanol">
-    <title>Saboreando china</title>
-  </programme>
-  <programme start="20261223034500 +0100" stop="20261223040000 +0100" channel="CGTN Espanol">
-    <title>Nihao china</title>
-  </programme>
-  <programme start="20261223040000 +0100" stop="20261223043000 +0100" channel="CGTN Espanol">
-    <title>Ronda Artística</title>
-  </programme>
-  <programme start="20261223043000 +0100" stop="20261223050000 +0100" channel="CGTN Espanol">
-    <title>Diarios de viaje</title>
-  </programme>
-  <programme start="20261223050000 +0100" stop="20261223053000 +0100" channel="CGTN Espanol">
-    <title>Diálogo</title>
-  </programme>
-  <programme start="20261223053000 +0100" stop="20261223060000 +0100" channel="CGTN Espanol">
-    <title>Documental</title>
-  </programme>
-  <programme start="20261223060000 +0100" stop="20261223064500 +0100" channel="CGTN Espanol">
-    <title>El proyector</title>
   </programme>
   <programme start="20261223064500 +0100" stop="20261223073000 +0100" channel="CGTN Espanol">
     <title>El proyector</title>
@@ -3931,18 +4000,6 @@
   <programme start="20261225053000 +0100" stop="20261225060000 +0100" channel="CGTN Espanol">
     <title>Documental</title>
   </programme>
-  <programme start="20261223003000 +0100" stop="20261223022500 +0100" channel="Teledeporte">
-    <title>Eurocopa de fútbol sala M T2026 · Final: Portugal - España</title>
-  </programme>
-  <programme start="20261223022500 +0100" stop="20261223035500 +0100" channel="Teledeporte">
-    <title>Mundial femenino de hockey patines T2026 · España - Argentina</title>
-  </programme>
-  <programme start="20261223035500 +0100" stop="20261223051000 +0100" channel="Teledeporte">
-    <title>Copa del mundo de ciclocross - Benidorm T25/26 · Carrera M</title>
-  </programme>
-  <programme start="20261223051000 +0100" stop="20261223064000 +0100" channel="Teledeporte">
-    <title>Hockey Pro League M T26/27 · España - Bélgica</title>
-  </programme>
   <programme start="20261223064000 +0100" stop="20261223073000 +0100" channel="Teledeporte">
     <title>El pebetero T2026 · Lunes 21 diciembre</title>
   </programme>
@@ -4112,13 +4169,13 @@
     <title>Deportes 2</title>
   </programme>
   <programme start="20261225000500 +0100" stop="20261225030000 +0100" channel="Teledeporte">
-    <title>Retransmisión deportiva</title>
+    <title>Patinaje artístico - JJ OO Cortina Milán 2026 T2026 · Equipos - Danza sobre hielo - Danza rítmica</title>
   </programme>
   <programme start="20261225030000 +0100" stop="20261225040000 +0100" channel="Teledeporte">
-    <title>Retransmisión deportiva</title>
+    <title>Esquí de fondo - JJ OO Cortina Milán 2026 T2026 · Esquiatlón 10km + 10km F</title>
   </programme>
   <programme start="20261225040000 +0100" stop="20261225060000 +0100" channel="Teledeporte">
-    <title>Retransmisión deportiva</title>
+    <title>Curling F - JJ OO Cortina Milán 2026 T2026 · Finales: Suiza - Suecia</title>
   </programme>
   <programme start="20261223000000 +0100" stop="20261223001500 +0100" channel="NHK World Espanol">
     <title>NHK Newsline</title>
@@ -4729,118 +4786,115 @@
   <programme start="20261225053000 +0100" stop="20261225060000 +0100" channel="NHK World Espanol">
     <title>Japan Railway Journal</title>
   </programme>
-  <programme start="20261223000800 +0100" stop="20261223014700 +0100" channel="Distrito TV">
+  <programme start="20261223000800 +0100" stop="20261223025700 +0100" channel="Distrito TV">
     <title>La huella del crimen</title>
   </programme>
-  <programme start="20261223014700 +0100" stop="20261223031800 +0100" channel="Distrito TV">
-    <title>Instinto asesino</title>
-  </programme>
-  <programme start="20261223031800 +0100" stop="20261223053100 +0100" channel="Distrito TV">
+  <programme start="20261223025700 +0100" stop="20261223051100 +0100" channel="Distrito TV">
     <title>El mundo al Rojo</title>
   </programme>
-  <programme start="20261223053100 +0100" stop="20261223070200 +0100" channel="Distrito TV">
+  <programme start="20261223051100 +0100" stop="20261223064200 +0100" channel="Distrito TV">
     <title>Una cita para Jane</title>
   </programme>
-  <programme start="20261223070200 +0100" stop="20261223091600 +0100" channel="Distrito TV">
+  <programme start="20261223064200 +0100" stop="20261223085500 +0100" channel="Distrito TV">
     <title>El mundo al Rojo</title>
   </programme>
-  <programme start="20261223091600 +0100" stop="20261223100900 +0100" channel="Distrito TV">
+  <programme start="20261223085500 +0100" stop="20261223094900 +0100" channel="Distrito TV">
     <title>Miscelanea</title>
   </programme>
-  <programme start="20261223100900 +0100" stop="20261223103000 +0100" channel="Distrito TV">
+  <programme start="20261223094900 +0100" stop="20261223101000 +0100" channel="Distrito TV">
     <title>Mansa Musa el hombre más rico de la historia El Imperio de Malí y el oro que cambió la Edad Media</title>
   </programme>
-  <programme start="20261223103000 +0100" stop="20261223120200 +0100" channel="Distrito TV">
+  <programme start="20261223101000 +0100" stop="20261223114100 +0100" channel="Distrito TV">
     <title>La huella del crimen</title>
   </programme>
-  <programme start="20261223120200 +0100" stop="20261223141500 +0100" channel="Distrito TV">
+  <programme start="20261223114100 +0100" stop="20261223135500 +0100" channel="Distrito TV">
     <title>El mundo al Rojo</title>
   </programme>
-  <programme start="20261223141500 +0100" stop="20261223144100 +0100" channel="Distrito TV">
+  <programme start="20261223135500 +0100" stop="20261223142100 +0100" channel="Distrito TV">
     <title>Cocina familiar · Cocina familiar con Javier Romero</title>
   </programme>
-  <programme start="20261223144100 +0100" stop="20261223151100 +0100" channel="Distrito TV">
+  <programme start="20261223142100 +0100" stop="20261223145000 +0100" channel="Distrito TV">
     <title>Cocina familiar · Cocina familiar con Javier Romero</title>
   </programme>
-  <programme start="20261223151100 +0100" stop="20261223165000 +0100" channel="Distrito TV">
+  <programme start="20261223145000 +0100" stop="20261223162900 +0100" channel="Distrito TV">
     <title>Al sur de 8</title>
   </programme>
-  <programme start="20261223165000 +0100" stop="20261223182700 +0100" channel="Distrito TV">
+  <programme start="20261223162900 +0100" stop="20261223180700 +0100" channel="Distrito TV">
     <title>La mente de Menno</title>
   </programme>
-  <programme start="20261223182700 +0100" stop="20261223185700 +0100" channel="Distrito TV">
+  <programme start="20261223180700 +0100" stop="20261223183600 +0100" channel="Distrito TV">
     <title>Origen</title>
   </programme>
-  <programme start="20261223185700 +0100" stop="20261223193000 +0100" channel="Distrito TV">
+  <programme start="20261223183600 +0100" stop="20261223191000 +0100" channel="Distrito TV">
     <title>Origen</title>
   </programme>
-  <programme start="20261223193000 +0100" stop="20261223220000 +0100" channel="Distrito TV">
+  <programme start="20261223191000 +0100" stop="20261223214000 +0100" channel="Distrito TV">
     <title>La huella del crimen</title>
   </programme>
-  <programme start="20261223220000 +0100" stop="20261224000900 +0100" channel="Distrito TV">
+  <programme start="20261223214000 +0100" stop="20261223234900 +0100" channel="Distrito TV">
     <title>El mundo al Rojo</title>
   </programme>
-  <programme start="20261224000900 +0100" stop="20261224014400 +0100" channel="Distrito TV">
+  <programme start="20261223234900 +0100" stop="20261224012400 +0100" channel="Distrito TV">
     <title>La huella del crimen</title>
   </programme>
-  <programme start="20261224014400 +0100" stop="20261224031500 +0100" channel="Distrito TV">
+  <programme start="20261224012400 +0100" stop="20261224025500 +0100" channel="Distrito TV">
     <title>Su última oportunidad</title>
   </programme>
-  <programme start="20261224031500 +0100" stop="20261224052900 +0100" channel="Distrito TV">
+  <programme start="20261224025500 +0100" stop="20261224050800 +0100" channel="Distrito TV">
     <title>El mundo al Rojo</title>
   </programme>
-  <programme start="20261224052900 +0100" stop="20261224070400 +0100" channel="Distrito TV">
+  <programme start="20261224050800 +0100" stop="20261224064400 +0100" channel="Distrito TV">
     <title>Tragedia en Vinegar Hill</title>
   </programme>
-  <programme start="20261224070400 +0100" stop="20261224091800 +0100" channel="Distrito TV">
+  <programme start="20261224064400 +0100" stop="20261224085700 +0100" channel="Distrito TV">
     <title>El mundo al Rojo</title>
   </programme>
-  <programme start="20261224091800 +0100" stop="20261224101700 +0100" channel="Distrito TV">
+  <programme start="20261224085700 +0100" stop="20261224095700 +0100" channel="Distrito TV">
     <title>Jazz · Historia del Jazz</title>
   </programme>
-  <programme start="20261224101700 +0100" stop="20261224103100 +0100" channel="Distrito TV">
+  <programme start="20261224095700 +0100" stop="20261224101000 +0100" channel="Distrito TV">
     <title>Ana María de Soto: La primera mujer infante de marina de la historia</title>
   </programme>
-  <programme start="20261224103100 +0100" stop="20261224120200 +0100" channel="Distrito TV">
+  <programme start="20261224101000 +0100" stop="20261224114100 +0100" channel="Distrito TV">
     <title>La huella del crimen</title>
   </programme>
-  <programme start="20261224120200 +0100" stop="20261224141500 +0100" channel="Distrito TV">
+  <programme start="20261224114100 +0100" stop="20261224135500 +0100" channel="Distrito TV">
     <title>El mundo al Rojo</title>
   </programme>
-  <programme start="20261224141500 +0100" stop="20261224144100 +0100" channel="Distrito TV">
+  <programme start="20261224135500 +0100" stop="20261224142100 +0100" channel="Distrito TV">
     <title>Cocina familiar · Cocina familiar con Javier Romero</title>
   </programme>
-  <programme start="20261224144100 +0100" stop="20261224151100 +0100" channel="Distrito TV">
+  <programme start="20261224142100 +0100" stop="20261224145000 +0100" channel="Distrito TV">
     <title>Cocina familiar · Cocina familiar con Javier Romero</title>
   </programme>
-  <programme start="20261224151100 +0100" stop="20261224165300 +0100" channel="Distrito TV">
+  <programme start="20261224145000 +0100" stop="20261224163200 +0100" channel="Distrito TV">
     <title>Corrupción policial</title>
   </programme>
-  <programme start="20261224165300 +0100" stop="20261224183800 +0100" channel="Distrito TV">
+  <programme start="20261224163200 +0100" stop="20261224181800 +0100" channel="Distrito TV">
     <title>Regreso al hogar</title>
   </programme>
-  <programme start="20261224183800 +0100" stop="20261224192900 +0100" channel="Distrito TV">
+  <programme start="20261224181800 +0100" stop="20261224190900 +0100" channel="Distrito TV">
     <title>Un registro fáctico de la persecución tiránica de los cristianos por parte del PCCh T1 E1 · Parte 1</title>
   </programme>
-  <programme start="20261224192900 +0100" stop="20261224210600 +0100" channel="Distrito TV">
+  <programme start="20261224190900 +0100" stop="20261224204500 +0100" channel="Distrito TV">
     <title>La huella del crimen</title>
   </programme>
-  <programme start="20261224210600 +0100" stop="20261224220000 +0100" channel="Distrito TV">
+  <programme start="20261224204500 +0100" stop="20261224214000 +0100" channel="Distrito TV">
     <title>Autopista hacia el cielo</title>
   </programme>
-  <programme start="20261224220000 +0100" stop="20261225001000 +0100" channel="Distrito TV">
+  <programme start="20261224214000 +0100" stop="20261224235000 +0100" channel="Distrito TV">
     <title>El mundo al Rojo</title>
   </programme>
-  <programme start="20261225001000 +0100" stop="20261225014500 +0100" channel="Distrito TV">
+  <programme start="20261224235000 +0100" stop="20261225012400 +0100" channel="Distrito TV">
     <title>La huella del crimen</title>
   </programme>
-  <programme start="20261225014500 +0100" stop="20261225031700 +0100" channel="Distrito TV">
+  <programme start="20261225012400 +0100" stop="20261225025700 +0100" channel="Distrito TV">
     <title>Reemplazando a papá</title>
   </programme>
-  <programme start="20261225031700 +0100" stop="20261225053100 +0100" channel="Distrito TV">
+  <programme start="20261225025700 +0100" stop="20261225051100 +0100" channel="Distrito TV">
     <title>El mundo al Rojo</title>
   </programme>
-  <programme start="20261225053100 +0100" stop="20261225070500 +0100" channel="Distrito TV">
+  <programme start="20261225051100 +0100" stop="20261225064500 +0100" channel="Distrito TV">
     <title>Paz en la guerra</title>
   </programme>
   <programme start="20261223004000 +0100" stop="20261223020000 +0100" channel="La 1 Catalunya">
@@ -4915,58 +4969,64 @@
   <programme start="20261224051000 +0100" stop="20261224060000 +0100" channel="La 1 Catalunya">
     <title>Noticias 24H</title>
   </programme>
-  <programme start="20261224060000 +0100" stop="20261224075000 +0100" channel="La 1 Catalunya">
+  <programme start="20261224060000 +0100" stop="20261224070000 +0100" channel="La 1 Catalunya">
+    <title>Noticias 24H</title>
+  </programme>
+  <programme start="20261224070000 +0100" stop="20261224083000 +0100" channel="La 1 Catalunya">
     <title>Telediario Matinal</title>
   </programme>
-  <programme start="20261224075000 +0100" stop="20261224103500 +0100" channel="La 1 Catalunya">
+  <programme start="20261224083000 +0100" stop="20261224103500 +0100" channel="La 1 Catalunya">
     <title>La hora de La 1: La hora de la actualidad</title>
   </programme>
   <programme start="20261224103500 +0100" stop="20261224145500 +0100" channel="La 1 Catalunya">
     <title>Mañaneros 360</title>
   </programme>
-  <programme start="20261224145500 +0100" stop="20261224153000 +0100" channel="La 1 Catalunya">
+  <programme start="20261224145500 +0100" stop="20261224153500 +0100" channel="La 1 Catalunya">
     <title>Telediario 1</title>
   </programme>
-  <programme start="20261224153000 +0100" stop="20261224153500 +0100" channel="La 1 Catalunya">
+  <programme start="20261224153500 +0100" stop="20261224154000 +0100" channel="La 1 Catalunya">
     <title>Deportes 1</title>
   </programme>
-  <programme start="20261224153500 +0100" stop="20261224154000 +0100" channel="La 1 Catalunya">
-    <title>El tiempo</title>
-  </programme>
-  <programme start="20261224154000 +0100" stop="20261224155000 +0100" channel="La 1 Catalunya">
+  <programme start="20261224154000 +0100" stop="20261224155500 +0100" channel="La 1 Catalunya">
     <title>L'Informatiu 2</title>
   </programme>
-  <programme start="20261224155000 +0100" stop="20261224174500 +0100" channel="La 1 Catalunya">
-    <title>Directo al grano</title>
+  <programme start="20261224155500 +0100" stop="20261224175500 +0100" channel="La 1 Catalunya">
+    <title>Tú a Boston y yo a California</title>
   </programme>
-  <programme start="20261224174500 +0100" stop="20261224183500 +0100" channel="La 1 Catalunya">
+  <programme start="20261224175500 +0100" stop="20261224184000 +0100" channel="La 1 Catalunya">
     <title>Valle Salvaje</title>
   </programme>
-  <programme start="20261224183500 +0100" stop="20261224193500 +0100" channel="La 1 Catalunya">
+  <programme start="20261224184000 +0100" stop="20261224193500 +0100" channel="La 1 Catalunya">
     <title>La Promesa</title>
   </programme>
-  <programme start="20261224193500 +0100" stop="20261224202500 +0100" channel="La 1 Catalunya">
-    <title>Malas lenguas</title>
+  <programme start="20261224193500 +0100" stop="20261224203000 +0100" channel="La 1 Catalunya">
+    <title>La promesa</title>
   </programme>
-  <programme start="20261224202500 +0100" stop="20261224205500 +0100" channel="La 1 Catalunya">
-    <title>Aquí la terra · Aquí la Tierra</title>
-  </programme>
-  <programme start="20261224205500 +0100" stop="20261224215000 +0100" channel="La 1 Catalunya">
+  <programme start="20261224203000 +0100" stop="20261224205500 +0100" channel="La 1 Catalunya">
     <title>Telediario 2</title>
   </programme>
-  <programme start="20261224215000 +0100" stop="20261224215500 +0100" channel="La 1 Catalunya">
+  <programme start="20261224205500 +0100" stop="20261224210000 +0100" channel="La 1 Catalunya">
     <title>Deportes 2</title>
   </programme>
-  <programme start="20261224215500 +0100" stop="20261224230000 +0100" channel="La 1 Catalunya">
-    <title>La revuelta</title>
+  <programme start="20261224210000 +0100" stop="20261224211500 +0100" channel="La 1 Catalunya">
+    <title>Missatge de Nadal de Sa Majestat el Rei 2026</title>
   </programme>
-  <programme start="20261224230000 +0100" stop="20261225005000 +0100" channel="La 1 Catalunya">
-    <title>El perro andaluz by Manu Sánchez · El perro andaluz</title>
+  <programme start="20261224211500 +0100" stop="20261224221500 +0100" channel="La 1 Catalunya">
+    <title>Telepasión 2026: Todo por Telepasión</title>
   </programme>
-  <programme start="20261225005000 +0100" stop="20261225020000 +0100" channel="La 1 Catalunya">
-    <title>El perro andaluz by Manu Sánchez · El perro andaluz</title>
+  <programme start="20261224221500 +0100" stop="20261224232000 +0100" channel="La 1 Catalunya">
+    <title>Raphael: yo sigo siendo aquél</title>
   </programme>
-  <programme start="20261225020000 +0100" stop="20261225060000 +0100" channel="La 1 Catalunya">
+  <programme start="20261224232000 +0100" stop="20261225003000 +0100" channel="La 1 Catalunya">
+    <title>Noche de cuentos</title>
+  </programme>
+  <programme start="20261225003000 +0100" stop="20261225025000 +0100" channel="La 1 Catalunya">
+    <title>Viaje al centro de la tele</title>
+  </programme>
+  <programme start="20261225025000 +0100" stop="20261225051500 +0100" channel="La 1 Catalunya">
+    <title>Viaje al centro de la tele</title>
+  </programme>
+  <programme start="20261225051500 +0100" stop="20261225060000 +0100" channel="La 1 Catalunya">
     <title>Noticias 24H</title>
   </programme>
   <programme start="20261223001500 +0100" stop="20261223004000 +0100" channel="La 2 Cat">
@@ -4996,104 +5056,95 @@
   <programme start="20261223052500 +0100" stop="20261223053000 +0100" channel="La 2 Cat">
     <title>La 2 Express</title>
   </programme>
-  <programme start="20261223053000 +0100" stop="20261223063000 +0100" channel="La 2 Cat">
+  <programme start="20261223053000 +0100" stop="20261223060000 +0100" channel="La 2 Cat">
     <title>La aventura del saber</title>
   </programme>
-  <programme start="20261223063000 +0100" stop="20261223064500 +0100" channel="La 2 Cat">
-    <title>That's English</title>
+  <programme start="20261223060000 +0100" stop="20261223080000 +0100" channel="La 2 Cat">
+    <title>Bon dia i bona sort</title>
   </programme>
-  <programme start="20261223064500 +0100" stop="20261223065500 +0100" channel="La 2 Cat">
-    <title>That's English</title>
+  <programme start="20261223080000 +0100" stop="20261223110000 +0100" channel="La 2 Cat">
+    <title>Cafè d'idees · Cafè d’idees</title>
   </programme>
-  <programme start="20261223065500 +0100" stop="20261223072000 +0100" channel="La 2 Cat">
-    <title>La 2 Express</title>
+  <programme start="20261223110000 +0100" stop="20261223112500 +0100" channel="La 2 Cat">
+    <title>5 dies a...</title>
   </programme>
-  <programme start="20261223072000 +0100" stop="20261223075000 +0100" channel="La 2 Cat">
-    <title>Caravana educativa</title>
+  <programme start="20261223112500 +0100" stop="20261223113000 +0100" channel="La 2 Cat">
+    <title>L'altaveu</title>
   </programme>
-  <programme start="20261223075000 +0100" stop="20261223081500 +0100" channel="La 2 Cat">
-    <title>Flash Moda</title>
+  <programme start="20261223113000 +0100" stop="20261223120000 +0100" channel="La 2 Cat">
+    <title>Helvètica</title>
   </programme>
-  <programme start="20261223081500 +0100" stop="20261223090000 +0100" channel="La 2 Cat">
-    <title>Grandes diseños · Grandes diseños de Suecia</title>
+  <programme start="20261223120000 +0100" stop="20261223123000 +0100" channel="La 2 Cat">
+    <title>El caçador de veritats</title>
   </programme>
-  <programme start="20261223090000 +0100" stop="20261223093000 +0100" channel="La 2 Cat">
-    <title>Página 2</title>
+  <programme start="20261223123000 +0100" stop="20261223130000 +0100" channel="La 2 Cat">
+    <title>Cuina brutal</title>
   </programme>
-  <programme start="20261223093000 +0100" stop="20261223095500 +0100" channel="La 2 Cat">
-    <title>Aquí hay trabajo</title>
+  <programme start="20261223130000 +0100" stop="20261223135500 +0100" channel="La 2 Cat">
+    <title>L'altaveu</title>
   </programme>
-  <programme start="20261223095500 +0100" stop="20261223105500 +0100" channel="La 2 Cat">
-    <title>La aventura del saber</title>
+  <programme start="20261223135500 +0100" stop="20261223142000 +0100" channel="La 2 Cat">
+    <title>L'Informatiu</title>
   </programme>
-  <programme start="20261223105500 +0100" stop="20261223115000 +0100" channel="La 2 Cat">
-    <title>Las Rutas de... · Las rutas de Verónica</title>
+  <programme start="20261223142000 +0100" stop="20261223150000 +0100" channel="La 2 Cat">
+    <title>Turisme rural al món · Turismo rural en el mundo</title>
   </programme>
-  <programme start="20261223115000 +0100" stop="20261223133000 +0100" channel="La 2 Cat">
-    <title>Cine</title>
-  </programme>
-  <programme start="20261223133000 +0100" stop="20261223143000 +0100" channel="La 2 Cat">
-    <title>El cazador</title>
-  </programme>
-  <programme start="20261223143000 +0100" stop="20261223153500 +0100" channel="La 2 Cat">
-    <title>El cazador</title>
+  <programme start="20261223150000 +0100" stop="20261223153500 +0100" channel="La 2 Cat">
+    <title>Rescat · El rescat</title>
   </programme>
   <programme start="20261223153500 +0100" stop="20261223162500 +0100" channel="La 2 Cat">
     <title>Saber y ganar</title>
   </programme>
-  <programme start="20261223162500 +0100" stop="20261223172000 +0100" channel="La 2 Cat">
-    <title>Documental</title>
+  <programme start="20261223162500 +0100" stop="20261223175500 +0100" channel="La 2 Cat">
+    <title>L'altaveu</title>
   </programme>
-  <programme start="20261223172000 +0100" stop="20261223175000 +0100" channel="La 2 Cat">
-    <title>Tecnología animal</title>
-  </programme>
-  <programme start="20261223175000 +0100" stop="20261223194500 +0100" channel="La 2 Cat">
+  <programme start="20261223175500 +0100" stop="20261223195000 +0100" channel="La 2 Cat">
     <title>Malas lenguas</title>
   </programme>
-  <programme start="20261223194500 +0100" stop="20261223204000 +0100" channel="La 2 Cat">
-    <title>Sukha</title>
+  <programme start="20261223195000 +0100" stop="20261223200000 +0100" channel="La 2 Cat">
+    <title>Aquí la Terra</title>
   </programme>
-  <programme start="20261223204000 +0100" stop="20261223212500 +0100" channel="La 2 Cat">
-    <title>Trivial Pursuit</title>
+  <programme start="20261223200000 +0100" stop="20261223203000 +0100" channel="La 2 Cat">
+    <title>Cuina brutal</title>
   </programme>
-  <programme start="20261223212500 +0100" stop="20261223220000 +0100" channel="La 2 Cat">
+  <programme start="20261223203000 +0100" stop="20261223210000 +0100" channel="La 2 Cat">
+    <title>El Vespre</title>
+  </programme>
+  <programme start="20261223210000 +0100" stop="20261223213000 +0100" channel="La 2 Cat">
+    <title>Rescat · El rescat</title>
+  </programme>
+  <programme start="20261223213000 +0100" stop="20261223223500 +0100" channel="La 2 Cat">
     <title>Cifras y letras</title>
   </programme>
-  <programme start="20261223220000 +0100" stop="20261223223000 +0100" channel="La 2 Cat">
-    <title>Cifras y letras</title>
+  <programme start="20261223223500 +0100" stop="20261224000500 +0100" channel="La 2 Cat">
+    <title>Cervells mínims</title>
   </programme>
-  <programme start="20261223223000 +0100" stop="20261223233000 +0100" channel="La 2 Cat">
-    <title>Documental</title>
+  <programme start="20261224000500 +0100" stop="20261224005500 +0100" channel="La 2 Cat">
+    <title>La ruïna</title>
   </programme>
-  <programme start="20261223233000 +0100" stop="20261224001000 +0100" channel="La 2 Cat">
-    <title>En portada</title>
+  <programme start="20261224005500 +0100" stop="20261224015000 +0100" channel="La 2 Cat">
+    <title>La ruïna</title>
   </programme>
-  <programme start="20261224001000 +0100" stop="20261224010500 +0100" channel="La 2 Cat">
-    <title>Documentos TV</title>
+  <programme start="20261224015000 +0100" stop="20261224021000 +0100" channel="La 2 Cat">
+    <title>Aquí la Terra</title>
   </programme>
-  <programme start="20261224010500 +0100" stop="20261224020000 +0100" channel="La 2 Cat">
-    <title>Documental</title>
+  <programme start="20261224021000 +0100" stop="20261224031000 +0100" channel="La 2 Cat">
+    <title>Cuina brutal</title>
   </programme>
-  <programme start="20261224020000 +0100" stop="20261224023000 +0100" channel="La 2 Cat">
-    <title>Los conciertos de Radio 3 · Conciertos de Radio-3</title>
+  <programme start="20261224031000 +0100" stop="20261224034500 +0100" channel="La 2 Cat">
+    <title>Rescat · El rescat</title>
   </programme>
-  <programme start="20261224023000 +0100" stop="20261224032500 +0100" channel="La 2 Cat">
-    <title>Las Rutas de... · Las rutas de Verónica</title>
+  <programme start="20261224034500 +0100" stop="20261224041000 +0100" channel="La 2 Cat">
+    <title>5 dies a...</title>
   </programme>
-  <programme start="20261224032500 +0100" stop="20261224041000 +0100" channel="La 2 Cat">
-    <title>Grandes diseños de Suecia</title>
+  <programme start="20261224041000 +0100" stop="20261224044000 +0100" channel="La 2 Cat">
+    <title>Helvètica</title>
   </programme>
-  <programme start="20261224041000 +0100" stop="20261224050000 +0100" channel="La 2 Cat">
-    <title>Gladiadors</title>
+  <programme start="20261224044000 +0100" stop="20261224050500 +0100" channel="La 2 Cat">
+    <title>El caçador de veritats</title>
   </programme>
-  <programme start="20261224050000 +0100" stop="20261224052500 +0100" channel="La 2 Cat">
-    <title>¡Qué animal!</title>
-  </programme>
-  <programme start="20261224052500 +0100" stop="20261224053000 +0100" channel="La 2 Cat">
-    <title>La 2 Express</title>
-  </programme>
-  <programme start="20261224053000 +0100" stop="20261224063000 +0100" channel="La 2 Cat">
-    <title>La aventura del saber</title>
+  <programme start="20261224050500 +0100" stop="20261224063000 +0100" channel="La 2 Cat">
+    <title>Turisme rural al món · Turismo rural en el mundo</title>
   </programme>
   <programme start="20261224063000 +0100" stop="20261224064500 +0100" channel="La 2 Cat">
     <title>That's English</title>
@@ -5206,29 +5257,23 @@
   <programme start="20261223053000 +0100" stop="20261223060000 +0100" channel="Canal 24 Horas Catalunya">
     <title>Telediario Internacional</title>
   </programme>
-  <programme start="20261223060000 +0100" stop="20261223075000 +0100" channel="Canal 24 Horas Catalunya">
-    <title>Telediario Matinal</title>
+  <programme start="20261223060000 +0100" stop="20261223063000 +0100" channel="Canal 24 Horas Catalunya">
+    <title>Telediario Internacional</title>
   </programme>
-  <programme start="20261223075000 +0100" stop="20261223103500 +0100" channel="Canal 24 Horas Catalunya">
+  <programme start="20261223063000 +0100" stop="20261223083000 +0100" channel="Canal 24 Horas Catalunya">
+    <title>Telediario Internacional</title>
+  </programme>
+  <programme start="20261223083000 +0100" stop="20261223095500 +0100" channel="Canal 24 Horas Catalunya">
     <title>La hora de La 1: La hora de la actualidad</title>
   </programme>
-  <programme start="20261223103500 +0100" stop="20261223110000 +0100" channel="Canal 24 Horas Catalunya">
-    <title>Diario 24 · Diario 24 Horas</title>
+  <programme start="20261223095500 +0100" stop="20261223135500 +0100" channel="Canal 24 Horas Catalunya">
+    <title>Especiales informativos</title>
   </programme>
-  <programme start="20261223110000 +0100" stop="20261223135500 +0100" channel="Canal 24 Horas Catalunya">
-    <title>Diario 24 · Diario 24 Horas</title>
-  </programme>
-  <programme start="20261223135500 +0100" stop="20261223145500 +0100" channel="Canal 24 Horas Catalunya">
+  <programme start="20261223135500 +0100" stop="20261223153200 +0100" channel="Canal 24 Horas Catalunya">
     <title>Noticias 24H</title>
   </programme>
-  <programme start="20261223145500 +0100" stop="20261223153200 +0100" channel="Canal 24 Horas Catalunya">
-    <title>Telediario 1</title>
-  </programme>
-  <programme start="20261223153200 +0100" stop="20261223153800 +0100" channel="Canal 24 Horas Catalunya">
-    <title>Deportes 1</title>
-  </programme>
-  <programme start="20261223153800 +0100" stop="20261223154000 +0100" channel="Canal 24 Horas Catalunya">
-    <title>El tiempo</title>
+  <programme start="20261223153200 +0100" stop="20261223154000 +0100" channel="Canal 24 Horas Catalunya">
+    <title>Teledeporte, directo al Mundial</title>
   </programme>
   <programme start="20261223154000 +0100" stop="20261223160000 +0100" channel="Canal 24 Horas Catalunya">
     <title>Noticias 24H</title>
@@ -5248,29 +5293,14 @@
   <programme start="20261223202700 +0100" stop="20261223203000 +0100" channel="Canal 24 Horas Catalunya">
     <title>Noticias 24H</title>
   </programme>
-  <programme start="20261223203000 +0100" stop="20261223205800 +0100" channel="Canal 24 Horas Catalunya">
-    <title>El vespre</title>
+  <programme start="20261223203000 +0100" stop="20261223215000 +0100" channel="Canal 24 Horas Catalunya">
+    <title>El Vespre</title>
   </programme>
-  <programme start="20261223205800 +0100" stop="20261223213800 +0100" channel="Canal 24 Horas Catalunya">
-    <title>Telediario 2</title>
-  </programme>
-  <programme start="20261223213800 +0100" stop="20261223214400 +0100" channel="Canal 24 Horas Catalunya">
+  <programme start="20261223215000 +0100" stop="20261223215500 +0100" channel="Canal 24 Horas Catalunya">
     <title>Deportes 2</title>
   </programme>
-  <programme start="20261223214400 +0100" stop="20261223220000 +0100" channel="Canal 24 Horas Catalunya">
-    <title>Noticias 24H</title>
-  </programme>
-  <programme start="20261223220000 +0100" stop="20261224003000 +0100" channel="Canal 24 Horas Catalunya">
+  <programme start="20261223215500 +0100" stop="20261224020000 +0100" channel="Canal 24 Horas Catalunya">
     <title>La noche en 24 horas</title>
-  </programme>
-  <programme start="20261224003000 +0100" stop="20261224010000 +0100" channel="Canal 24 Horas Catalunya">
-    <title>Noticias 24H</title>
-  </programme>
-  <programme start="20261224010000 +0100" stop="20261224013000 +0100" channel="Canal 24 Horas Catalunya">
-    <title>Noticias 24H</title>
-  </programme>
-  <programme start="20261224013000 +0100" stop="20261224020000 +0100" channel="Canal 24 Horas Catalunya">
-    <title>Noticias 24H</title>
   </programme>
   <programme start="20261224020000 +0100" stop="20261224023000 +0100" channel="Canal 24 Horas Catalunya">
     <title>Telediario Internacional</title>
@@ -5284,11 +5314,8 @@
   <programme start="20261224033000 +0100" stop="20261224040000 +0100" channel="Canal 24 Horas Catalunya">
     <title>Metrópolis</title>
   </programme>
-  <programme start="20261224040000 +0100" stop="20261224043000 +0100" channel="Canal 24 Horas Catalunya">
+  <programme start="20261224040000 +0100" stop="20261224050000 +0100" channel="Canal 24 Horas Catalunya">
     <title>Telediario Internacional</title>
-  </programme>
-  <programme start="20261224043000 +0100" stop="20261224050000 +0100" channel="Canal 24 Horas Catalunya">
-    <title>Conversatorios en Casa de América</title>
   </programme>
   <programme start="20261224050000 +0100" stop="20261224053000 +0100" channel="Canal 24 Horas Catalunya">
     <title>Telediario Internacional</title>
@@ -5404,10 +5431,10 @@
   <programme start="20261223095500 +0100" stop="20261223130000 +0100" channel="La 1 Canarias">
     <title>Especial informativo Constitución de las Cortes</title>
   </programme>
-  <programme start="20261223130000 +0100" stop="20261223143000 +0100" channel="La 1 Canarias">
+  <programme start="20261223130000 +0100" stop="20261223143500 +0100" channel="La 1 Canarias">
     <title>Mañaneros 360</title>
   </programme>
-  <programme start="20261223143000 +0100" stop="20261223145500 +0100" channel="La 1 Canarias">
+  <programme start="20261223143500 +0100" stop="20261223145500 +0100" channel="La 1 Canarias">
     <title>Telecanarias 1</title>
   </programme>
   <programme start="20261223145500 +0100" stop="20261223153000 +0100" channel="La 1 Canarias">
@@ -5458,64 +5485,70 @@
   <programme start="20261224051000 +0100" stop="20261224060000 +0100" channel="La 1 Canarias">
     <title>Noticias 24H</title>
   </programme>
-  <programme start="20261224060000 +0100" stop="20261224075000 +0100" channel="La 1 Canarias">
+  <programme start="20261224060000 +0100" stop="20261224070000 +0100" channel="La 1 Canarias">
+    <title>Noticias 24H</title>
+  </programme>
+  <programme start="20261224070000 +0100" stop="20261224083000 +0100" channel="La 1 Canarias">
     <title>Telediario Matinal</title>
   </programme>
-  <programme start="20261224075000 +0100" stop="20261224103500 +0100" channel="La 1 Canarias">
+  <programme start="20261224083000 +0100" stop="20261224103500 +0100" channel="La 1 Canarias">
     <title>La hora de La 1: La hora de la actualidad</title>
   </programme>
-  <programme start="20261224103500 +0100" stop="20261224142000 +0100" channel="La 1 Canarias">
+  <programme start="20261224103500 +0100" stop="20261224143500 +0100" channel="La 1 Canarias">
     <title>Mañaneros 360</title>
   </programme>
-  <programme start="20261224142000 +0100" stop="20261224143000 +0100" channel="La 1 Canarias">
-    <title>Espacios Electorales Gratuitos</title>
-  </programme>
-  <programme start="20261224143000 +0100" stop="20261224145500 +0100" channel="La 1 Canarias">
+  <programme start="20261224143500 +0100" stop="20261224145500 +0100" channel="La 1 Canarias">
     <title>Telecanarias 1</title>
   </programme>
-  <programme start="20261224145500 +0100" stop="20261224153000 +0100" channel="La 1 Canarias">
+  <programme start="20261224145500 +0100" stop="20261224153500 +0100" channel="La 1 Canarias">
     <title>Telediario 1</title>
   </programme>
-  <programme start="20261224153000 +0100" stop="20261224153500 +0100" channel="La 1 Canarias">
+  <programme start="20261224153500 +0100" stop="20261224154000 +0100" channel="La 1 Canarias">
     <title>Deportes 1</title>
   </programme>
-  <programme start="20261224153500 +0100" stop="20261224154000 +0100" channel="La 1 Canarias">
+  <programme start="20261224154000 +0100" stop="20261224154500 +0100" channel="La 1 Canarias">
     <title>El tiempo</title>
   </programme>
-  <programme start="20261224154000 +0100" stop="20261224155000 +0100" channel="La 1 Canarias">
+  <programme start="20261224154500 +0100" stop="20261224155500 +0100" channel="La 1 Canarias">
     <title>Telecanarias 2</title>
   </programme>
-  <programme start="20261224155000 +0100" stop="20261224174500 +0100" channel="La 1 Canarias">
-    <title>Directo al grano</title>
+  <programme start="20261224155500 +0100" stop="20261224175500 +0100" channel="La 1 Canarias">
+    <title>Tú a Boston y yo a California</title>
   </programme>
-  <programme start="20261224174500 +0100" stop="20261224183500 +0100" channel="La 1 Canarias">
+  <programme start="20261224175500 +0100" stop="20261224184000 +0100" channel="La 1 Canarias">
     <title>Valle Salvaje</title>
   </programme>
-  <programme start="20261224183500 +0100" stop="20261224193500 +0100" channel="La 1 Canarias">
+  <programme start="20261224184000 +0100" stop="20261224193500 +0100" channel="La 1 Canarias">
     <title>La Promesa</title>
   </programme>
-  <programme start="20261224193500 +0100" stop="20261224202500 +0100" channel="La 1 Canarias">
-    <title>Malas lenguas</title>
+  <programme start="20261224193500 +0100" stop="20261224203000 +0100" channel="La 1 Canarias">
+    <title>La Promesa</title>
   </programme>
-  <programme start="20261224202500 +0100" stop="20261224205500 +0100" channel="La 1 Canarias">
-    <title>Aquí la Tierra</title>
-  </programme>
-  <programme start="20261224205500 +0100" stop="20261224215000 +0100" channel="La 1 Canarias">
+  <programme start="20261224203000 +0100" stop="20261224205500 +0100" channel="La 1 Canarias">
     <title>Telediario 2</title>
   </programme>
-  <programme start="20261224215000 +0100" stop="20261224215500 +0100" channel="La 1 Canarias">
+  <programme start="20261224205500 +0100" stop="20261224210000 +0100" channel="La 1 Canarias">
     <title>Deportes 2</title>
   </programme>
-  <programme start="20261224215500 +0100" stop="20261224230000 +0100" channel="La 1 Canarias">
-    <title>La revuelta</title>
+  <programme start="20261224210000 +0100" stop="20261224211500 +0100" channel="La 1 Canarias">
+    <title>Mensaje de Navidad de S.M. el Rey</title>
   </programme>
-  <programme start="20261224230000 +0100" stop="20261225005000 +0100" channel="La 1 Canarias">
-    <title>El perro andaluz by Manu Sánchez · El perro andaluz</title>
+  <programme start="20261224211500 +0100" stop="20261224221500 +0100" channel="La 1 Canarias">
+    <title>Telepasión 2026: Todo por Telepasión</title>
   </programme>
-  <programme start="20261225005000 +0100" stop="20261225020000 +0100" channel="La 1 Canarias">
-    <title>El perro andaluz by Manu Sánchez · El perro andaluz</title>
+  <programme start="20261224221500 +0100" stop="20261224232000 +0100" channel="La 1 Canarias">
+    <title>Raphael: yo sigo siendo aquél</title>
   </programme>
-  <programme start="20261225020000 +0100" stop="20261225060000 +0100" channel="La 1 Canarias">
+  <programme start="20261224232000 +0100" stop="20261225003000 +0100" channel="La 1 Canarias">
+    <title>Noche de cuentos</title>
+  </programme>
+  <programme start="20261225003000 +0100" stop="20261225025000 +0100" channel="La 1 Canarias">
+    <title>Viaje al centro de la tele</title>
+  </programme>
+  <programme start="20261225025000 +0100" stop="20261225051500 +0100" channel="La 1 Canarias">
+    <title>Viaje al centro de la tele</title>
+  </programme>
+  <programme start="20261225051500 +0100" stop="20261225060000 +0100" channel="La 1 Canarias">
     <title>Noticias 24H</title>
   </programme>
   <programme start="20261223005000 +0100" stop="20261223024000 +0100" channel="La 2 Canarias">
@@ -5536,104 +5569,101 @@
   <programme start="20261223053000 +0100" stop="20261223063000 +0100" channel="La 2 Canarias">
     <title>La aventura del saber</title>
   </programme>
-  <programme start="20261223063000 +0100" stop="20261223064500 +0100" channel="La 2 Canarias">
-    <title>That's English</title>
+  <programme start="20261223063000 +0100" stop="20261223070000 +0100" channel="La 2 Canarias">
+    <title>Raíces, de la tumba a la cuna T1 E3 · Alfoz De Lloredo. El Paraiso</title>
   </programme>
-  <programme start="20261223064500 +0100" stop="20261223065500 +0100" channel="La 2 Canarias">
-    <title>That's English</title>
-  </programme>
-  <programme start="20261223065500 +0100" stop="20261223072000 +0100" channel="La 2 Canarias">
-    <title>La 2 Express</title>
-  </programme>
-  <programme start="20261223072000 +0100" stop="20261223075000 +0100" channel="La 2 Canarias">
-    <title>Caravana educativa</title>
-  </programme>
-  <programme start="20261223075000 +0100" stop="20261223081500 +0100" channel="La 2 Canarias">
+  <programme start="20261223070000 +0100" stop="20261223073000 +0100" channel="La 2 Canarias">
     <title>Flash Moda</title>
   </programme>
-  <programme start="20261223081500 +0100" stop="20261223090000 +0100" channel="La 2 Canarias">
-    <title>Grandes diseños · Grandes diseños de Suecia</title>
+  <programme start="20261223073000 +0100" stop="20261223073500 +0100" channel="La 2 Canarias">
+    <title>La 2 Express</title>
   </programme>
-  <programme start="20261223090000 +0100" stop="20261223093000 +0100" channel="La 2 Canarias">
+  <programme start="20261223073500 +0100" stop="20261223080000 +0100" channel="La 2 Canarias">
+    <title>Arqueomanía</title>
+  </programme>
+  <programme start="20261223080000 +0100" stop="20261223085000 +0100" channel="La 2 Canarias">
+    <title>De parque en parque T1 E11 · Parque Marítimo Terrestre Archipiélago de Cabrera</title>
+  </programme>
+  <programme start="20261223085000 +0100" stop="20261223092000 +0100" channel="La 2 Canarias">
     <title>Página 2</title>
   </programme>
-  <programme start="20261223093000 +0100" stop="20261223095500 +0100" channel="La 2 Canarias">
-    <title>Aquí hay trabajo</title>
+  <programme start="20261223092000 +0100" stop="20261223095000 +0100" channel="La 2 Canarias">
+    <title>Rescate T3 E3 · A contrarreloj</title>
   </programme>
-  <programme start="20261223095500 +0100" stop="20261223105500 +0100" channel="La 2 Canarias">
-    <title>La aventura del saber</title>
+  <programme start="20261223095000 +0100" stop="20261223102000 +0100" channel="La 2 Canarias">
+    <title>Asesinos salvajes T1 E3 · Sigilo</title>
   </programme>
-  <programme start="20261223105500 +0100" stop="20261223115000 +0100" channel="La 2 Canarias">
-    <title>Las Rutas de... · Las rutas de Verónica</title>
+  <programme start="20261223102000 +0100" stop="20261223105500 +0100" channel="La 2 Canarias">
+    <title>Caminos de Sefarad: Diario de una ciclista T1 E5 · En busca de la Extremadura judía</title>
   </programme>
-  <programme start="20261223115000 +0100" stop="20261223133000 +0100" channel="La 2 Canarias">
-    <title>Cine</title>
+  <programme start="20261223105500 +0100" stop="20261223112500 +0100" channel="La 2 Canarias">
+    <title>España pueblo a pueblo T1 E3 · Cantavieja, Ricote, Jumilla</title>
   </programme>
-  <programme start="20261223133000 +0100" stop="20261223143000 +0100" channel="La 2 Canarias">
+  <programme start="20261223112500 +0100" stop="20261223120500 +0100" channel="La 2 Canarias">
+    <title>Un país para comérselo T3 E11 · Vivir es viajar</title>
+  </programme>
+  <programme start="20261223120500 +0100" stop="20261223133000 +0100" channel="La 2 Canarias">
+    <title>El clan de los ahorcados</title>
+  </programme>
+  <programme start="20261223133000 +0100" stop="20261223143500 +0100" channel="La 2 Canarias">
     <title>El cazador</title>
   </programme>
-  <programme start="20261223143000 +0100" stop="20261223153500 +0100" channel="La 2 Canarias">
+  <programme start="20261223143500 +0100" stop="20261223153500 +0100" channel="La 2 Canarias">
     <title>El cazador</title>
   </programme>
   <programme start="20261223153500 +0100" stop="20261223162500 +0100" channel="La 2 Canarias">
     <title>Saber y ganar</title>
   </programme>
-  <programme start="20261223162500 +0100" stop="20261223165000 +0100" channel="La 2 Canarias">
-    <title>Somos 8</title>
-  </programme>
-  <programme start="20261223165000 +0100" stop="20261223172000 +0100" channel="La 2 Canarias">
-    <title>80 cm</title>
+  <programme start="20261223162500 +0100" stop="20261223172000 +0100" channel="La 2 Canarias">
+    <title>Planeta helado II T2 E6 · Nuestro planeta helado</title>
   </programme>
   <programme start="20261223172000 +0100" stop="20261223175000 +0100" channel="La 2 Canarias">
-    <title>Tecnología animal</title>
+    <title>Asesinos salvajes T1 E7 · Camuflaje</title>
   </programme>
-  <programme start="20261223175000 +0100" stop="20261223194500 +0100" channel="La 2 Canarias">
+  <programme start="20261223175000 +0100" stop="20261223195000 +0100" channel="La 2 Canarias">
     <title>Malas lenguas</title>
   </programme>
-  <programme start="20261223194500 +0100" stop="20261223204000 +0100" channel="La 2 Canarias">
+  <programme start="20261223195000 +0100" stop="20261223202500 +0100" channel="La 2 Canarias">
     <title>Sukha</title>
   </programme>
-  <programme start="20261223204000 +0100" stop="20261223210000 +0100" channel="La 2 Canarias">
-    <title>Informativo Canarias tarde</title>
+  <programme start="20261223202500 +0100" stop="20261223204500 +0100" channel="La 2 Canarias">
+    <title>Festival Sonora</title>
   </programme>
-  <programme start="20261223210000 +0100" stop="20261223212500 +0100" channel="La 2 Canarias">
-    <title>Turismo rural en el mundo</title>
+  <programme start="20261223204500 +0100" stop="20261223214500 +0100" channel="La 2 Canarias">
+    <title>Tenderete</title>
   </programme>
-  <programme start="20261223212500 +0100" stop="20261223220000 +0100" channel="La 2 Canarias">
-    <title>Cifras y letras</title>
+  <programme start="20261223214500 +0100" stop="20261223220000 +0100" channel="La 2 Canarias">
+    <title>La 2 Express</title>
   </programme>
-  <programme start="20261223220000 +0100" stop="20261223223000 +0100" channel="La 2 Canarias">
-    <title>Cifras y letras</title>
+  <programme start="20261223220000 +0100" stop="20261223223500 +0100" channel="La 2 Canarias">
+    <title>Cifras y letras T4</title>
   </programme>
-  <programme start="20261223223000 +0100" stop="20261223233000 +0100" channel="La 2 Canarias">
-    <title>Documental</title>
+  <programme start="20261223223500 +0100" stop="20261223232500 +0100" channel="La 2 Canarias">
+    <title>Planeta Tierra III T1 E1 · Costas</title>
   </programme>
-  <programme start="20261223233000 +0100" stop="20261224001000 +0100" channel="La 2 Canarias">
-    <title>En portada</title>
+  <programme start="20261223232500 +0100" stop="20261224002000 +0100" channel="La 2 Canarias">
+    <title>Planeta Tierra III T2023 · Océanos</title>
   </programme>
-  <programme start="20261224001000 +0100" stop="20261224010500 +0100" channel="La 2 Canarias">
-    <title>Documentos TV</title>
+  <programme start="20261224002000 +0100" stop="20261224010500 +0100" channel="La 2 Canarias">
+    <title>Planeta Tierra III T1 E3 · Desiertos y praderas</title>
   </programme>
   <programme start="20261224010500 +0100" stop="20261224020000 +0100" channel="La 2 Canarias">
-    <title>Documental</title>
+    <title>Documentos TV T41 · El caso del billón de dólares</title>
   </programme>
   <programme start="20261224020000 +0100" stop="20261224023000 +0100" channel="La 2 Canarias">
-    <title>Los conciertos de Radio 3 · Conciertos de Radio-3</title>
+    <title>Metrópolis T41 · Tendencias 7: Arte y espiritualidad</title>
   </programme>
-  <programme start="20261224023000 +0100" stop="20261224032500 +0100" channel="La 2 Canarias">
-    <title>Las Rutas de... · Las rutas de Verónica</title>
+  <programme start="20261224023000 +0100" stop="20261224030000 +0100" channel="La 2 Canarias">
+    <title>Los conciertos de Radio 3 T2025 · Estrellas del rap nacional</title>
   </programme>
-  <programme start="20261224032500 +0100" stop="20261224041000 +0100" channel="La 2 Canarias">
-    <title>Grandes diseños de Suecia</title>
+  <programme start="20261224030000 +0100" stop="20261224043000 +0100" channel="La 2 Canarias">
+    <title>El aspirante</title>
   </programme>
-  <programme start="20261224041000 +0100" stop="20261224050000 +0100" channel="La 2 Canarias">
-    <title>Gladiadores · Gladiadors</title>
+  <programme start="20261224043000 +0100" stop="20261224051000 +0100" channel="La 2 Canarias">
+    <title>Un país para comérselo T3 E10 · Cáceres, de pata negra</title>
   </programme>
-  <programme start="20261224050000 +0100" stop="20261224052500 +0100" channel="La 2 Canarias">
-    <title>¡Qué animal!</title>
-  </programme>
-  <programme start="20261224052500 +0100" stop="20261224053000 +0100" channel="La 2 Canarias">
-    <title>La 2 Express</title>
+  <programme start="20261224051000 +0100" stop="20261224053000 +0100" channel="La 2 Canarias">
+    <title>¡Qué animal! T2021 · Vulnerables</title>
   </programme>
   <programme start="20261224053000 +0100" stop="20261224063000 +0100" channel="La 2 Canarias">
     <title>La aventura del saber</title>

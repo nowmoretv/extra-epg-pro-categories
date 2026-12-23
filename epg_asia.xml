@@ -1,9 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
 <tv generator_info_name="EPG - Asia">
-  <channel id="CCTV13">
-    <display-name>CCTV13</display-name>
-    <icon src="https://images.open-epg.com/30943.png" />
-  </channel>
   <channel id="Arirang TV">
     <display-name>Arirang TV</display-name>
     <icon src="https://images.open-epg.com/x2203.png" />
@@ -16,9 +12,17 @@
     <display-name>Al Jazeera arabic</display-name>
     <icon src="https://images.open-epg.com/12947.png" />
   </channel>
-  <channel id="Al Arabiya">
-    <display-name>Al Arabiya</display-name>
-    <icon src="https://images.open-epg.com/1299648.png" />
+  <channel id="CCTV13">
+    <display-name>CCTV13</display-name>
+    <icon src="https://images.open-epg.com/30943.png" />
+  </channel>
+  <channel id="Metro TV ID">
+    <display-name>Metro TV ID</display-name>
+    <icon src="https://images.open-epg.com/x1303.png" />
+  </channel>
+  <channel id="NDTV 24x7">
+    <display-name>NDTV 24x7</display-name>
+    <icon src="https://images.open-epg.com/16466271.png" />
   </channel>
   <channel id="Al Jazeera english">
     <display-name>Al Jazeera english</display-name>
@@ -27,10 +31,6 @@
   <channel id="Sky News Arabia">
     <display-name>Sky News Arabia</display-name>
     <icon src="https://images.open-epg.com/1300090.png" />
-  </channel>
-  <channel id="Metro TV ID">
-    <display-name>Metro TV ID</display-name>
-    <icon src="https://images.open-epg.com/x1303.png" />
   </channel>
   <channel id="ABS CBN News Channel">
     <display-name>ABS CBN News Channel</display-name>
@@ -44,229 +44,288 @@
     <display-name>CNA Mediacorp</display-name>
     <icon src="https://images.open-epg.com/6766.png" />
   </channel>
-  <channel id="NDTV 24x7">
-    <display-name>NDTV 24x7</display-name>
-    <icon src="https://images.open-epg.com/16466271.png" />
-  </channel>
   <channel id="NHK World Japan">
     <display-name>NHK World Japan</display-name>
     <icon src="https://images.open-epg.com/19984695.png" />
   </channel>
-  <programme start="20261223010000 +0000" stop="20261223020000 +0000" channel="CCTV13">
-    <title>新闻直播间</title>
+  <programme start="20261223000000 +0000" stop="20261223005500 +0000" channel="CCTV13">
+    <title> 朝闻天下</title>
   </programme>
-  <programme start="20261223020000 +0000" stop="20261223030000 +0000" channel="CCTV13">
-    <title>新闻直播间</title>
+  <programme start="20261223005500 +0000" stop="20261223010000 +0000" channel="CCTV13">
+    <title> 天气预报</title>
+  </programme>
+  <programme start="20261223010000 +0000" stop="20261223020000 +0000" channel="CCTV13">
+    <title> 新闻直播间</title>
+  </programme>
+  <programme start="20261223020000 +0000" stop="20261223025800 +0000" channel="CCTV13">
+    <title> 新闻直播间</title>
+  </programme>
+  <programme start="20261223025800 +0000" stop="20261223030000 +0000" channel="CCTV13">
+    <title> 全国主要城市天气预报</title>
   </programme>
   <programme start="20261223030000 +0000" stop="20261223040000 +0000" channel="CCTV13">
-    <title>新闻直播间</title>
+    <title> 新闻直播间</title>
   </programme>
-  <programme start="20261223040000 +0000" stop="20261223043300 +0000" channel="CCTV13">
-    <title>新闻30分</title>
+  <programme start="20261223040000 +0000" stop="20261223043400 +0000" channel="CCTV13">
+    <title> 新闻30分</title>
   </programme>
-  <programme start="20261223043300 +0000" stop="20261223050000 +0000" channel="CCTV13">
-    <title>法治在线</title>
+  <programme start="20261223043400 +0000" stop="20261223050000 +0000" channel="CCTV13">
+    <title> 法治在线</title>
   </programme>
   <programme start="20261223050000 +0000" stop="20261223060000 +0000" channel="CCTV13">
-    <title>新闻直播间</title>
+    <title> 新闻直播间</title>
   </programme>
-  <programme start="20261223060000 +0000" stop="20261223070000 +0000" channel="CCTV13">
-    <title>新闻直播间</title>
+  <programme start="20261223060000 +0000" stop="20261223065800 +0000" channel="CCTV13">
+    <title> 新闻直播间</title>
+  </programme>
+  <programme start="20261223065800 +0000" stop="20261223070000 +0000" channel="CCTV13">
+    <title> 全国主要城市天气预报</title>
   </programme>
   <programme start="20261223070000 +0000" stop="20261223080000 +0000" channel="CCTV13">
-    <title>新闻直播间</title>
+    <title> 新闻直播间</title>
   </programme>
-  <programme start="20261223080000 +0000" stop="20261223090000 +0000" channel="CCTV13">
-    <title>新闻直播间</title>
+  <programme start="20261223080000 +0000" stop="20261223085800 +0000" channel="CCTV13">
+    <title> 新闻直播间</title>
+  </programme>
+  <programme start="20261223085800 +0000" stop="20261223090000 +0000" channel="CCTV13">
+    <title> 全国主要城市天气预报</title>
   </programme>
   <programme start="20261223090000 +0000" stop="20261223100000 +0000" channel="CCTV13">
-    <title>新闻直播间</title>
+    <title> 新闻直播间</title>
   </programme>
   <programme start="20261223100000 +0000" stop="20261223110000 +0000" channel="CCTV13">
-    <title>共同关注</title>
+    <title> 共同关注</title>
   </programme>
-  <programme start="20261223110000 +0000" stop="20261223114030 +0000" channel="CCTV13">
-    <title>新闻联播</title>
+  <programme start="20261223110000 +0000" stop="20261223113200 +0000" channel="CCTV13">
+    <title> 新闻联播</title>
   </programme>
-  <programme start="20261223114030 +0000" stop="20261223120000 +0000" channel="CCTV13">
-    <title>焦点访谈</title>
+  <programme start="20261223113200 +0000" stop="20261223113900 +0000" channel="CCTV13">
+    <title> 天气预报</title>
+  </programme>
+  <programme start="20261223113900 +0000" stop="20261223120000 +0000" channel="CCTV13">
+    <title> 焦点访谈</title>
   </programme>
   <programme start="20261223120000 +0000" stop="20261223130000 +0000" channel="CCTV13">
-    <title>东方时空</title>
+    <title> 东方时空</title>
   </programme>
-  <programme start="20261223130000 +0000" stop="20261223133700 +0000" channel="CCTV13">
-    <title>新闻联播</title>
+  <programme start="20261223130000 +0000" stop="20261223133000 +0000" channel="CCTV13">
+    <title> 新闻联播</title>
   </programme>
-  <programme start="20261223133700 +0000" stop="20261223140700 +0000" channel="CCTV13">
-    <title>新闻1+1</title>
+  <programme start="20261223133000 +0000" stop="20261223140000 +0000" channel="CCTV13">
+    <title> 新闻1+1</title>
   </programme>
-  <programme start="20261223140700 +0000" stop="20261223143000 +0000" channel="CCTV13">
-    <title>国际时讯</title>
+  <programme start="20261223140000 +0000" stop="20261223143000 +0000" channel="CCTV13">
+    <title> 国际时讯</title>
   </programme>
   <programme start="20261223143000 +0000" stop="20261223150000 +0000" channel="CCTV13">
-    <title>环球视线</title>
+    <title> 环球视线</title>
   </programme>
   <programme start="20261223150000 +0000" stop="20261223160000 +0000" channel="CCTV13">
-    <title>24小时</title>
+    <title> 24小时</title>
   </programme>
-  <programme start="20261223160000 +0000" stop="20261223170000 +0000" channel="CCTV13">
-    <title>午夜新闻</title>
+  <programme start="20261223160000 +0000" stop="20261223165800 +0000" channel="CCTV13">
+    <title> 午夜新闻</title>
   </programme>
-  <programme start="20261223170000 +0000" stop="20261223172000 +0000" channel="CCTV13">
-    <title>新闻直播间</title>
+  <programme start="20261223165800 +0000" stop="20261223170000 +0000" channel="CCTV13">
+    <title> 全国主要城市天气预报</title>
   </programme>
-  <programme start="20261223172000 +0000" stop="20261223173600 +0000" channel="CCTV13">
-    <title>焦点访谈</title>
+  <programme start="20261223170000 +0000" stop="20261223172100 +0000" channel="CCTV13">
+    <title> 新闻直播间</title>
   </programme>
-  <programme start="20261223173600 +0000" stop="20261223180000 +0000" channel="CCTV13">
-    <title>法治在线</title>
+  <programme start="20261223172100 +0000" stop="20261223173700 +0000" channel="CCTV13">
+    <title> 焦点访谈</title>
+  </programme>
+  <programme start="20261223173700 +0000" stop="20261223180000 +0000" channel="CCTV13">
+    <title> 法治在线</title>
   </programme>
   <programme start="20261223180000 +0000" stop="20261223183300 +0000" channel="CCTV13">
-    <title>新闻直播间</title>
+    <title> 新闻直播间</title>
   </programme>
   <programme start="20261223183300 +0000" stop="20261223190000 +0000" channel="CCTV13">
-    <title>新闻1+1</title>
+    <title> 新闻1+1</title>
   </programme>
   <programme start="20261223190000 +0000" stop="20261223194400 +0000" channel="CCTV13">
-    <title>新闻直播间</title>
+    <title> 新闻直播间</title>
   </programme>
   <programme start="20261223194400 +0000" stop="20261223200000 +0000" channel="CCTV13">
-    <title>焦点访谈</title>
+    <title> 焦点访谈</title>
   </programme>
   <programme start="20261223200000 +0000" stop="20261223203300 +0000" channel="CCTV13">
-    <title>新闻直播间</title>
+    <title> 新闻直播间</title>
   </programme>
   <programme start="20261223203300 +0000" stop="20261223210000 +0000" channel="CCTV13">
-    <title>新闻1+1</title>
+    <title> 新闻1+1</title>
   </programme>
-  <programme start="20261223210000 +0000" stop="20261223211700 +0000" channel="CCTV13">
-    <title>新闻直播间</title>
+  <programme start="20261223210000 +0000" stop="20261223211800 +0000" channel="CCTV13">
+    <title> 新闻直播间</title>
   </programme>
-  <programme start="20261223211700 +0000" stop="20261223213300 +0000" channel="CCTV13">
-    <title>焦点访谈</title>
+  <programme start="20261223211800 +0000" stop="20261223213400 +0000" channel="CCTV13">
+    <title> 焦点访谈</title>
   </programme>
-  <programme start="20261223213300 +0000" stop="20261223220000 +0000" channel="CCTV13">
-    <title>法治在线</title>
+  <programme start="20261223213400 +0000" stop="20261223220000 +0000" channel="CCTV13">
+    <title> 法治在线</title>
   </programme>
-  <programme start="20261223220000 +0000" stop="20261224010000 +0000" channel="CCTV13">
-    <title>朝闻天下</title>
+  <programme start="20261223220000 +0000" stop="20261223225500 +0000" channel="CCTV13">
+    <title> 朝闻天下</title>
+  </programme>
+  <programme start="20261223225500 +0000" stop="20261223230000 +0000" channel="CCTV13">
+    <title> 早间天气预报</title>
+  </programme>
+  <programme start="20261223230000 +0000" stop="20261224000000 +0000" channel="CCTV13">
+    <title> 朝闻天下</title>
+  </programme>
+  <programme start="20261224000000 +0000" stop="20261224005500 +0000" channel="CCTV13">
+    <title> 朝闻天下</title>
+  </programme>
+  <programme start="20261224005500 +0000" stop="20261224010000 +0000" channel="CCTV13">
+    <title> 天气预报</title>
   </programme>
   <programme start="20261224010000 +0000" stop="20261224020000 +0000" channel="CCTV13">
-    <title>新闻直播间</title>
+    <title> 新闻直播间</title>
   </programme>
-  <programme start="20261224020000 +0000" stop="20261224030000 +0000" channel="CCTV13">
-    <title>新闻直播间</title>
+  <programme start="20261224020000 +0000" stop="20261224025800 +0000" channel="CCTV13">
+    <title> 新闻直播间</title>
+  </programme>
+  <programme start="20261224025800 +0000" stop="20261224030000 +0000" channel="CCTV13">
+    <title> 全国主要城市天气预报</title>
   </programme>
   <programme start="20261224030000 +0000" stop="20261224040000 +0000" channel="CCTV13">
-    <title>新闻直播间</title>
+    <title> 新闻直播间</title>
   </programme>
-  <programme start="20261224040000 +0000" stop="20261224043300 +0000" channel="CCTV13">
-    <title>新闻30分</title>
+  <programme start="20261224040000 +0000" stop="20261224043400 +0000" channel="CCTV13">
+    <title> 新闻30分</title>
   </programme>
-  <programme start="20261224043300 +0000" stop="20261224050000 +0000" channel="CCTV13">
-    <title>法治在线</title>
+  <programme start="20261224043400 +0000" stop="20261224050000 +0000" channel="CCTV13">
+    <title> 法治在线</title>
   </programme>
   <programme start="20261224050000 +0000" stop="20261224060000 +0000" channel="CCTV13">
-    <title>新闻直播间</title>
+    <title> 新闻直播间</title>
   </programme>
-  <programme start="20261224060000 +0000" stop="20261224070000 +0000" channel="CCTV13">
-    <title>新闻直播间</title>
+  <programme start="20261224060000 +0000" stop="20261224065800 +0000" channel="CCTV13">
+    <title> 新闻直播间</title>
+  </programme>
+  <programme start="20261224065800 +0000" stop="20261224070000 +0000" channel="CCTV13">
+    <title> 全国主要城市天气预报</title>
   </programme>
   <programme start="20261224070000 +0000" stop="20261224080000 +0000" channel="CCTV13">
-    <title>新闻直播间</title>
+    <title> 新闻直播间</title>
   </programme>
-  <programme start="20261224080000 +0000" stop="20261224090000 +0000" channel="CCTV13">
-    <title>新闻直播间</title>
+  <programme start="20261224080000 +0000" stop="20261224085800 +0000" channel="CCTV13">
+    <title> 新闻直播间</title>
+  </programme>
+  <programme start="20261224085800 +0000" stop="20261224090000 +0000" channel="CCTV13">
+    <title> 全国主要城市天气预报</title>
   </programme>
   <programme start="20261224090000 +0000" stop="20261224100000 +0000" channel="CCTV13">
-    <title>新闻直播间</title>
+    <title> 新闻直播间</title>
   </programme>
   <programme start="20261224100000 +0000" stop="20261224110000 +0000" channel="CCTV13">
-    <title>共同关注</title>
+    <title> 共同关注</title>
   </programme>
-  <programme start="20261224110000 +0000" stop="20261224114030 +0000" channel="CCTV13">
-    <title>新闻联播</title>
+  <programme start="20261224110000 +0000" stop="20261224113200 +0000" channel="CCTV13">
+    <title> 新闻联播</title>
   </programme>
-  <programme start="20261224114030 +0000" stop="20261224120000 +0000" channel="CCTV13">
-    <title>焦点访谈</title>
+  <programme start="20261224113200 +0000" stop="20261224113900 +0000" channel="CCTV13">
+    <title> 天气预报</title>
+  </programme>
+  <programme start="20261224113900 +0000" stop="20261224120000 +0000" channel="CCTV13">
+    <title> 焦点访谈</title>
   </programme>
   <programme start="20261224120000 +0000" stop="20261224130000 +0000" channel="CCTV13">
-    <title>东方时空</title>
+    <title> 东方时空</title>
   </programme>
-  <programme start="20261224130000 +0000" stop="20261224133700 +0000" channel="CCTV13">
-    <title>新闻联播</title>
+  <programme start="20261224130000 +0000" stop="20261224133000 +0000" channel="CCTV13">
+    <title> 新闻联播</title>
   </programme>
-  <programme start="20261224133700 +0000" stop="20261224140700 +0000" channel="CCTV13">
-    <title>新闻1+1</title>
+  <programme start="20261224133000 +0000" stop="20261224140000 +0000" channel="CCTV13">
+    <title> 新闻1+1</title>
   </programme>
-  <programme start="20261224140700 +0000" stop="20261224143000 +0000" channel="CCTV13">
-    <title>国际时讯</title>
+  <programme start="20261224140000 +0000" stop="20261224143000 +0000" channel="CCTV13">
+    <title> 国际时讯</title>
   </programme>
   <programme start="20261224143000 +0000" stop="20261224150000 +0000" channel="CCTV13">
-    <title>环球视线</title>
+    <title> 环球视线</title>
   </programme>
   <programme start="20261224150000 +0000" stop="20261224160000 +0000" channel="CCTV13">
-    <title>24小时</title>
+    <title> 24小时</title>
   </programme>
-  <programme start="20261224160000 +0000" stop="20261224170000 +0000" channel="CCTV13">
-    <title>午夜新闻</title>
+  <programme start="20261224160000 +0000" stop="20261224165800 +0000" channel="CCTV13">
+    <title> 午夜新闻</title>
   </programme>
-  <programme start="20261224170000 +0000" stop="20261224172000 +0000" channel="CCTV13">
-    <title>新闻直播间</title>
+  <programme start="20261224165800 +0000" stop="20261224170000 +0000" channel="CCTV13">
+    <title> 全国主要城市天气预报</title>
   </programme>
-  <programme start="20261224172000 +0000" stop="20261224173600 +0000" channel="CCTV13">
-    <title>焦点访谈</title>
+  <programme start="20261224170000 +0000" stop="20261224172100 +0000" channel="CCTV13">
+    <title> 新闻直播间</title>
   </programme>
-  <programme start="20261224173600 +0000" stop="20261224180000 +0000" channel="CCTV13">
-    <title>法治在线</title>
+  <programme start="20261224172100 +0000" stop="20261224173700 +0000" channel="CCTV13">
+    <title> 焦点访谈</title>
+  </programme>
+  <programme start="20261224173700 +0000" stop="20261224180000 +0000" channel="CCTV13">
+    <title> 法治在线</title>
   </programme>
   <programme start="20261224180000 +0000" stop="20261224183300 +0000" channel="CCTV13">
-    <title>新闻直播间</title>
+    <title> 新闻直播间</title>
   </programme>
   <programme start="20261224183300 +0000" stop="20261224190000 +0000" channel="CCTV13">
-    <title>新闻1+1</title>
+    <title> 新闻1+1</title>
   </programme>
   <programme start="20261224190000 +0000" stop="20261224194400 +0000" channel="CCTV13">
-    <title>新闻直播间</title>
+    <title> 新闻直播间</title>
   </programme>
   <programme start="20261224194400 +0000" stop="20261224200000 +0000" channel="CCTV13">
-    <title>焦点访谈</title>
+    <title> 焦点访谈</title>
   </programme>
   <programme start="20261224200000 +0000" stop="20261224203300 +0000" channel="CCTV13">
-    <title>新闻直播间</title>
+    <title> 新闻直播间</title>
   </programme>
   <programme start="20261224203300 +0000" stop="20261224210000 +0000" channel="CCTV13">
-    <title>新闻1+1</title>
+    <title> 新闻1+1</title>
   </programme>
-  <programme start="20261224210000 +0000" stop="20261224211700 +0000" channel="CCTV13">
-    <title>新闻直播间</title>
+  <programme start="20261224210000 +0000" stop="20261224211800 +0000" channel="CCTV13">
+    <title> 新闻直播间</title>
   </programme>
-  <programme start="20261224211700 +0000" stop="20261224213300 +0000" channel="CCTV13">
-    <title>焦点访谈</title>
+  <programme start="20261224211800 +0000" stop="20261224213400 +0000" channel="CCTV13">
+    <title> 焦点访谈</title>
   </programme>
-  <programme start="20261224213300 +0000" stop="20261224220000 +0000" channel="CCTV13">
-    <title>法治在线</title>
+  <programme start="20261224213400 +0000" stop="20261224220000 +0000" channel="CCTV13">
+    <title> 法治在线</title>
   </programme>
-  <programme start="20261224220000 +0000" stop="20261225010000 +0000" channel="CCTV13">
-    <title>朝闻天下</title>
+  <programme start="20261224220000 +0000" stop="20261224225500 +0000" channel="CCTV13">
+    <title> 朝闻天下</title>
+  </programme>
+  <programme start="20261224225500 +0000" stop="20261224230000 +0000" channel="CCTV13">
+    <title> 早间天气预报</title>
+  </programme>
+  <programme start="20261224230000 +0000" stop="20261225000000 +0000" channel="CCTV13">
+    <title> 朝闻天下</title>
+  </programme>
+  <programme start="20261225000000 +0000" stop="20261225005500 +0000" channel="CCTV13">
+    <title> 朝闻天下</title>
+  </programme>
+  <programme start="20261225005500 +0000" stop="20261225010000 +0000" channel="CCTV13">
+    <title> 天气预报</title>
   </programme>
   <programme start="20261225010000 +0000" stop="20261225020000 +0000" channel="CCTV13">
-    <title>新闻直播间</title>
+    <title> 新闻直播间</title>
   </programme>
-  <programme start="20261225020000 +0000" stop="20261225030000 +0000" channel="CCTV13">
-    <title>新闻直播间</title>
+  <programme start="20261225020000 +0000" stop="20261225025800 +0000" channel="CCTV13">
+    <title> 新闻直播间</title>
+  </programme>
+  <programme start="20261225025800 +0000" stop="20261225030000 +0000" channel="CCTV13">
+    <title> 全国主要城市天气预报</title>
   </programme>
   <programme start="20261225030000 +0000" stop="20261225040000 +0000" channel="CCTV13">
-    <title>新闻直播间</title>
+    <title> 新闻直播间</title>
   </programme>
-  <programme start="20261225040000 +0000" stop="20261225043300 +0000" channel="CCTV13">
-    <title>新闻30分</title>
+  <programme start="20261225040000 +0000" stop="20261225043400 +0000" channel="CCTV13">
+    <title> 新闻30分</title>
   </programme>
-  <programme start="20261225043300 +0000" stop="20261225050000 +0000" channel="CCTV13">
-    <title>法治在线</title>
+  <programme start="20261225043400 +0000" stop="20261225050000 +0000" channel="CCTV13">
+    <title> 法治在线</title>
   </programme>
   <programme start="20261225050000 +0000" stop="20261225060000 +0000" channel="CCTV13">
-    <title>新闻直播间</title>
+    <title> 新闻直播间</title>
   </programme>
   <programme start="20261223000000 +0000" stop="20261223001500 +0000" channel="NHK World Japan">
     <title>NHK Newsline</title>
@@ -823,6 +882,9 @@
   <programme start="20261225051500 +0000" stop="20261225053000 +0000" channel="NHK World Japan">
     <title>CINEMATIC JOURNEY</title>
   </programme>
+  <programme start="20261225053000 +0000" stop="20261225060000 +0000" channel="NHK World Japan">
+    <title>Japan in Focus</title>
+  </programme>
   <programme start="20261223000000 +0000" stop="20261223003000 +0000" channel="NDTV 24x7">
     <title>India Matters</title>
   </programme>
@@ -1142,124 +1204,10 @@
     <title>News</title>
   </programme>
   <programme start="20261225050000 +0000" stop="20261225053000 +0000" channel="NDTV 24x7">
+    <title>2026 A Year of Global Shocks</title>
+  </programme>
+  <programme start="20261225053000 +0000" stop="20261225060000 +0000" channel="NDTV 24x7">
     <title>News</title>
-  </programme>
-  <programme start="20261223000000 +0000" stop="20261223000500 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261223000500 +0000" stop="20261223003000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261223003000 +0000" stop="20261223010000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261223010000 +0000" stop="20261223010500 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261223010500 +0000" stop="20261223013000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261223013000 +0000" stop="20261223015500 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261223015500 +0000" stop="20261223020000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261223020000 +0000" stop="20261223020500 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261223020500 +0000" stop="20261223023000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261223023000 +0000" stop="20261223030000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261223030000 +0000" stop="20261223030500 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261223030500 +0000" stop="20261223033000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261223033000 +0000" stop="20261223040000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261223040000 +0000" stop="20261223040500 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261223040500 +0000" stop="20261223043000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261223043000 +0000" stop="20261223050000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261223050000 +0000" stop="20261223053000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261223053000 +0000" stop="20261223055500 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261223055500 +0000" stop="20261223060000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261223060000 +0000" stop="20261223062500 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261223062500 +0000" stop="20261223063000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261223063000 +0000" stop="20261223065500 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261223065500 +0000" stop="20261223070000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261223070000 +0000" stop="20261223070500 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261223070500 +0000" stop="20261223072500 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261223072500 +0000" stop="20261223073000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261223073000 +0000" stop="20261223075500 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261223075500 +0000" stop="20261223080000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261223080000 +0000" stop="20261223080500 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261223080500 +0000" stop="20261223082500 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261223082500 +0000" stop="20261223083000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261223083000 +0000" stop="20261223090000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261223090000 +0000" stop="20261223090500 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261223090500 +0000" stop="20261223093000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261223093000 +0000" stop="20261223100000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261223100000 +0000" stop="20261223103000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261223103000 +0000" stop="20261223110000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261223110000 +0000" stop="20261223113000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261223113000 +0000" stop="20261223120000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
   </programme>
   <programme start="20261223120000 +0000" stop="20261223120500 +0000" channel="Metro TV ID">
     <title>Metro TV</title>
@@ -1651,6 +1599,12 @@
   <programme start="20261225050000 +0000" stop="20261225053000 +0000" channel="Metro TV ID">
     <title>Metro TV</title>
   </programme>
+  <programme start="20261225053000 +0000" stop="20261225055500 +0000" channel="Metro TV ID">
+    <title>Metro TV</title>
+  </programme>
+  <programme start="20261225055500 +0000" stop="20261225060000 +0000" channel="Metro TV ID">
+    <title>Metro TV</title>
+  </programme>
   <programme start="20261223000000 +0000" stop="20261223003000 +0000" channel="Arirang TV">
     <title>Arirang Special</title>
   </programme>
@@ -2007,33 +1961,6 @@
   </programme>
   <programme start="20261225050000 +0000" stop="20261225060000 +0000" channel="Arirang TV">
     <title>Arirang Special</title>
-  </programme>
-  <programme start="20261223000500 +0000" stop="20261223001000 +0000" channel="KBS World">
-    <title>National Heritage Pilgrimage De O</title>
-  </programme>
-  <programme start="20261223001000 +0000" stop="20261223002500 +0000" channel="KBS World">
-    <title>The Seasons W</title>
-  </programme>
-  <programme start="20261223002500 +0000" stop="20261223010000 +0000" channel="KBS World">
-    <title>Mission: Mompossible</title>
-  </programme>
-  <programme start="20261223010000 +0000" stop="20261223014000 +0000" channel="KBS World">
-    <title>A Trap Called Desire</title>
-  </programme>
-  <programme start="20261223014000 +0000" stop="20261223022000 +0000" channel="KBS World">
-    <title>Pearl in Red</title>
-  </programme>
-  <programme start="20261223022000 +0000" stop="20261223033500 +0000" channel="KBS World">
-    <title>Love on the Menu</title>
-  </programme>
-  <programme start="20261223033500 +0000" stop="20261223034000 +0000" channel="KBS World">
-    <title>ROUND PLAYLIST</title>
-  </programme>
-  <programme start="20261223034000 +0000" stop="20261223045500 +0000" channel="KBS World">
-    <title>The Detox Project</title>
-  </programme>
-  <programme start="20261223045500 +0000" stop="20261223051000 +0000" channel="KBS World">
-    <title>My Run, My Way</title>
   </programme>
   <programme start="20261223051000 +0000" stop="20261223062500 +0000" channel="KBS World">
     <title>Villains Everywhere</title>
@@ -2503,6 +2430,9 @@
   <programme start="20261225050000 +0000" stop="20261225053000 +0000" channel="ABS CBN News Channel">
     <title>24X24</title>
   </programme>
+  <programme start="20261225053000 +0000" stop="20261225060000 +0000" channel="ABS CBN News Channel">
+    <title>24X24</title>
+  </programme>
   <programme start="20261223000000 +0000" stop="20261223010000 +0000" channel="Channel 8 Mediacorp">
     <title>Indebted - EP 19 / 非比寻偿</title>
   </programme>
@@ -2767,6 +2697,9 @@
   <programme start="20261225050000 +0000" stop="20261225053000 +0000" channel="Channel 8 Mediacorp">
     <title>(Live) News 8 At One / 一点新闻</title>
   </programme>
+  <programme start="20261225053000 +0000" stop="20261225060000 +0000" channel="Channel 8 Mediacorp">
+    <title>Lo And Behold - EP 2424 / 愛回家之开心速递</title>
+  </programme>
   <programme start="20261223020000 +0000" stop="20261223030000 +0000" channel="CNA Mediacorp">
     <title>Inside The Great ATM Heist</title>
   </programme>
@@ -2940,240 +2873,6 @@
   </programme>
   <programme start="20261225050200 +0000" stop="20261225060000 +0000" channel="CNA Mediacorp">
     <title>The Mark of Empire: Kingdoms of the Sea</title>
-  </programme>
-  <programme start="20261223000000 +0000" stop="20261223000500 +0000" channel="Al Arabiya">
-    <title>Al Arabiya News</title>
-  </programme>
-  <programme start="20261223000500 +0000" stop="20261223010000 +0000" channel="Al Arabiya">
-    <title>An Hour Of Discussion</title>
-  </programme>
-  <programme start="20261223010000 +0000" stop="20261223013000 +0000" channel="Al Arabiya">
-    <title>Al Arabiya News</title>
-  </programme>
-  <programme start="20261223013000 +0000" stop="20261223020000 +0000" channel="Al Arabiya">
-    <title>Chapter Of The Article</title>
-  </programme>
-  <programme start="20261223020000 +0000" stop="20261223020500 +0000" channel="Al Arabiya">
-    <title>Al Arabiya News</title>
-  </programme>
-  <programme start="20261223020500 +0000" stop="20261223030000 +0000" channel="Al Arabiya">
-    <title>Out Of The Box</title>
-  </programme>
-  <programme start="20261223030000 +0000" stop="20261223030500 +0000" channel="Al Arabiya">
-    <title>Al Arabiya News</title>
-  </programme>
-  <programme start="20261223030500 +0000" stop="20261223040000 +0000" channel="Al Arabiya">
-    <title>Sports News</title>
-  </programme>
-  <programme start="20261223040000 +0000" stop="20261223050000 +0000" channel="Al Arabiya">
-    <title>Al Arabiya News</title>
-  </programme>
-  <programme start="20261223050000 +0000" stop="20261223065900 +0000" channel="Al Arabiya">
-    <title>Al Arabia Morning</title>
-  </programme>
-  <programme start="20261223065900 +0000" stop="20261223073000 +0000" channel="Al Arabiya">
-    <title>Al Arabiya News</title>
-  </programme>
-  <programme start="20261223073000 +0000" stop="20261223075500 +0000" channel="Al Arabiya">
-    <title>Market Pulse</title>
-  </programme>
-  <programme start="20261223075500 +0000" stop="20261223080000 +0000" channel="Al Arabiya">
-    <title>A Book Every Day</title>
-  </programme>
-  <programme start="20261223080000 +0000" stop="20261223085500 +0000" channel="Al Arabiya">
-    <title>Al Arabiya News</title>
-  </programme>
-  <programme start="20261223085500 +0000" stop="20261223090000 +0000" channel="Al Arabiya">
-    <title>A Book Every Day</title>
-  </programme>
-  <programme start="20261223090000 +0000" stop="20261223093000 +0000" channel="Al Arabiya">
-    <title>Al Arabiya News</title>
-  </programme>
-  <programme start="20261223093000 +0000" stop="20261223100000 +0000" channel="Al Arabiya">
-    <title>The Arab Markets</title>
-  </programme>
-  <programme start="20261223100000 +0000" stop="20261223103000 +0000" channel="Al Arabiya">
-    <title>Al Arabiya News</title>
-  </programme>
-  <programme start="20261223103000 +0000" stop="20261223110000 +0000" channel="Al Arabiya">
-    <title>Business Lunch</title>
-  </programme>
-  <programme start="20261223110000 +0000" stop="20261223113000 +0000" channel="Al Arabiya">
-    <title>Al Arabiya News</title>
-  </programme>
-  <programme start="20261223113000 +0000" stop="20261223123000 +0000" channel="Al Arabiya">
-    <title>Closing Bell</title>
-  </programme>
-  <programme start="20261223123000 +0000" stop="20261223130000 +0000" channel="Al Arabiya">
-    <title>Sports News</title>
-  </programme>
-  <programme start="20261223130000 +0000" stop="20261223140000 +0000" channel="Al Arabiya">
-    <title>Al Arabiya News</title>
-  </programme>
-  <programme start="20261223140000 +0000" stop="20261223150000 +0000" channel="Al Arabiya">
-    <title>Al Arabiya News</title>
-  </programme>
-  <programme start="20261223150000 +0000" stop="20261223150500 +0000" channel="Al Arabiya">
-    <title>Al Arabiya News</title>
-  </programme>
-  <programme start="20261223150500 +0000" stop="20261223160000 +0000" channel="Al Arabiya">
-    <title>Your Interactions</title>
-  </programme>
-  <programme start="20261223160000 +0000" stop="20261223163000 +0000" channel="Al Arabiya">
-    <title>Al Arabiya News</title>
-  </programme>
-  <programme start="20261223163000 +0000" stop="20261223170000 +0000" channel="Al Arabiya">
-    <title>Sports News</title>
-  </programme>
-  <programme start="20261223170000 +0000" stop="20261223180000 +0000" channel="Al Arabiya">
-    <title>An Hour Of Discussion</title>
-  </programme>
-  <programme start="20261223180000 +0000" stop="20261223190000 +0000" channel="Al Arabiya">
-    <title>Al Arabiya News</title>
-  </programme>
-  <programme start="20261223190000 +0000" stop="20261223195400 +0000" channel="Al Arabiya">
-    <title>Al Arabiya News</title>
-  </programme>
-  <programme start="20261223195400 +0000" stop="20261223200000 +0000" channel="Al Arabiya">
-    <title>A Book Every Day</title>
-  </programme>
-  <programme start="20261223200000 +0000" stop="20261223205500 +0000" channel="Al Arabiya">
-    <title>Out Of The Box</title>
-  </programme>
-  <programme start="20261223205500 +0000" stop="20261223210000 +0000" channel="Al Arabiya">
-    <title>A Book Every Day</title>
-  </programme>
-  <programme start="20261223210000 +0000" stop="20261223220000 +0000" channel="Al Arabiya">
-    <title>Goal!</title>
-  </programme>
-  <programme start="20261223220000 +0000" stop="20261223225500 +0000" channel="Al Arabiya">
-    <title>Al Arabiya News</title>
-  </programme>
-  <programme start="20261223225500 +0000" stop="20261223230000 +0000" channel="Al Arabiya">
-    <title>A Book Every Day</title>
-  </programme>
-  <programme start="20261223230000 +0000" stop="20261223233000 +0000" channel="Al Arabiya">
-    <title>Al Arabiya News</title>
-  </programme>
-  <programme start="20261223233000 +0000" stop="20261224000000 +0000" channel="Al Arabiya">
-    <title>Arguable</title>
-  </programme>
-  <programme start="20261224000000 +0000" stop="20261224000500 +0000" channel="Al Arabiya">
-    <title>Al Arabiya News</title>
-  </programme>
-  <programme start="20261224000500 +0000" stop="20261224010000 +0000" channel="Al Arabiya">
-    <title>An Hour Of Discussion</title>
-  </programme>
-  <programme start="20261224010000 +0000" stop="20261224013000 +0000" channel="Al Arabiya">
-    <title>Al Arabiya News</title>
-  </programme>
-  <programme start="20261224013000 +0000" stop="20261224020000 +0000" channel="Al Arabiya">
-    <title>The Debate</title>
-  </programme>
-  <programme start="20261224020000 +0000" stop="20261224020500 +0000" channel="Al Arabiya">
-    <title>Al Arabiya News</title>
-  </programme>
-  <programme start="20261224020500 +0000" stop="20261224030000 +0000" channel="Al Arabiya">
-    <title>Out Of The Box</title>
-  </programme>
-  <programme start="20261224030000 +0000" stop="20261224030500 +0000" channel="Al Arabiya">
-    <title>Al Arabiya News</title>
-  </programme>
-  <programme start="20261224030500 +0000" stop="20261224040000 +0000" channel="Al Arabiya">
-    <title>Goal!</title>
-  </programme>
-  <programme start="20261224040000 +0000" stop="20261224050000 +0000" channel="Al Arabiya">
-    <title>Al Arabiya News</title>
-  </programme>
-  <programme start="20261224050000 +0000" stop="20261224065900 +0000" channel="Al Arabiya">
-    <title>Al Arabia Morning</title>
-  </programme>
-  <programme start="20261224065900 +0000" stop="20261224073000 +0000" channel="Al Arabiya">
-    <title>Al Arabiya News</title>
-  </programme>
-  <programme start="20261224073000 +0000" stop="20261224075500 +0000" channel="Al Arabiya">
-    <title>Market Pulse</title>
-  </programme>
-  <programme start="20261224075500 +0000" stop="20261224080000 +0000" channel="Al Arabiya">
-    <title>A Book Every Day</title>
-  </programme>
-  <programme start="20261224080000 +0000" stop="20261224085500 +0000" channel="Al Arabiya">
-    <title>Al Arabiya News</title>
-  </programme>
-  <programme start="20261224085500 +0000" stop="20261224090000 +0000" channel="Al Arabiya">
-    <title>A Book Every Day</title>
-  </programme>
-  <programme start="20261224090000 +0000" stop="20261224093000 +0000" channel="Al Arabiya">
-    <title>Al Arabiya News</title>
-  </programme>
-  <programme start="20261224093000 +0000" stop="20261224100000 +0000" channel="Al Arabiya">
-    <title>The Arab Markets</title>
-  </programme>
-  <programme start="20261224100000 +0000" stop="20261224103000 +0000" channel="Al Arabiya">
-    <title>Al Arabiya News</title>
-  </programme>
-  <programme start="20261224103000 +0000" stop="20261224110000 +0000" channel="Al Arabiya">
-    <title>Business Lunch</title>
-  </programme>
-  <programme start="20261224110000 +0000" stop="20261224113000 +0000" channel="Al Arabiya">
-    <title>Al Arabiya News</title>
-  </programme>
-  <programme start="20261224113000 +0000" stop="20261224123000 +0000" channel="Al Arabiya">
-    <title>Closing Bell</title>
-  </programme>
-  <programme start="20261224123000 +0000" stop="20261224130000 +0000" channel="Al Arabiya">
-    <title>Sports News</title>
-  </programme>
-  <programme start="20261224130000 +0000" stop="20261224140000 +0000" channel="Al Arabiya">
-    <title>Al Arabiya News</title>
-  </programme>
-  <programme start="20261224140000 +0000" stop="20261224150000 +0000" channel="Al Arabiya">
-    <title>Al Arabiya News</title>
-  </programme>
-  <programme start="20261224150000 +0000" stop="20261224150500 +0000" channel="Al Arabiya">
-    <title>Al Arabiya News</title>
-  </programme>
-  <programme start="20261224150500 +0000" stop="20261224160000 +0000" channel="Al Arabiya">
-    <title>Your Interactions</title>
-  </programme>
-  <programme start="20261224160000 +0000" stop="20261224163000 +0000" channel="Al Arabiya">
-    <title>Al Arabiya News</title>
-  </programme>
-  <programme start="20261224163000 +0000" stop="20261224170000 +0000" channel="Al Arabiya">
-    <title>Sports News</title>
-  </programme>
-  <programme start="20261224170000 +0000" stop="20261224180000 +0000" channel="Al Arabiya">
-    <title>An Hour Of Discussion</title>
-  </programme>
-  <programme start="20261224180000 +0000" stop="20261224190000 +0000" channel="Al Arabiya">
-    <title>Al Arabiya News</title>
-  </programme>
-  <programme start="20261224190000 +0000" stop="20261224195400 +0000" channel="Al Arabiya">
-    <title>Al Arabiya News</title>
-  </programme>
-  <programme start="20261224195400 +0000" stop="20261224200000 +0000" channel="Al Arabiya">
-    <title>A Book Every Day</title>
-  </programme>
-  <programme start="20261224200000 +0000" stop="20261224205500 +0000" channel="Al Arabiya">
-    <title>Out Of The Box</title>
-  </programme>
-  <programme start="20261224205500 +0000" stop="20261224210000 +0000" channel="Al Arabiya">
-    <title>A Book Every Day</title>
-  </programme>
-  <programme start="20261224210000 +0000" stop="20261224220000 +0000" channel="Al Arabiya">
-    <title>Goal!</title>
-  </programme>
-  <programme start="20261224220000 +0000" stop="20261224225500 +0000" channel="Al Arabiya">
-    <title>Al Arabiya News</title>
-  </programme>
-  <programme start="20261224225500 +0000" stop="20261224230000 +0000" channel="Al Arabiya">
-    <title>A Book Every Day</title>
-  </programme>
-  <programme start="20261224230000 +0000" stop="20261224233000 +0000" channel="Al Arabiya">
-    <title>Al Arabiya News</title>
-  </programme>
-  <programme start="20261224233000 +0000" stop="20261225000000 +0000" channel="Al Arabiya">
-    <title>The Political Memory</title>
   </programme>
   <programme start="20261223000000 +0000" stop="20261223010000 +0000" channel="Al Jazeera english">
     <title>Newshour</title>
@@ -3397,6 +3096,33 @@
   <programme start="20261224233000 +0000" stop="20261225000000 +0000" channel="Al Jazeera english">
     <title>Inside Story</title>
   </programme>
+  <programme start="20261225000000 +0000" stop="20261225010000 +0000" channel="Al Jazeera english">
+    <title>Newshour</title>
+  </programme>
+  <programme start="20261225010000 +0000" stop="20261225020000 +0000" channel="Al Jazeera english">
+    <title>Witness</title>
+  </programme>
+  <programme start="20261225020000 +0000" stop="20261225030000 +0000" channel="Al Jazeera english">
+    <title>Newshour</title>
+  </programme>
+  <programme start="20261225030000 +0000" stop="20261225033000 +0000" channel="Al Jazeera english">
+    <title>News Live</title>
+  </programme>
+  <programme start="20261225033000 +0000" stop="20261225040000 +0000" channel="Al Jazeera english">
+    <title>People and Power</title>
+  </programme>
+  <programme start="20261225040000 +0000" stop="20261225043000 +0000" channel="Al Jazeera english">
+    <title>News Live</title>
+  </programme>
+  <programme start="20261225043000 +0000" stop="20261225050000 +0000" channel="Al Jazeera english">
+    <title>Dying Earth</title>
+  </programme>
+  <programme start="20261225050000 +0000" stop="20261225053000 +0000" channel="Al Jazeera english">
+    <title>News Live</title>
+  </programme>
+  <programme start="20261225053000 +0000" stop="20261225060000 +0000" channel="Al Jazeera english">
+    <title>Inside Story</title>
+  </programme>
   <programme start="20261223000000 +0000" stop="20261223010000 +0000" channel="Sky News Arabia">
     <title>سكاي نيوز عربية</title>
   </programme>
@@ -3539,6 +3265,24 @@
     <title>سكاي نيوز عربية</title>
   </programme>
   <programme start="20261224230000 +0000" stop="20261225000000 +0000" channel="Sky News Arabia">
+    <title>سكاي نيوز عربية</title>
+  </programme>
+  <programme start="20261225000000 +0000" stop="20261225010000 +0000" channel="Sky News Arabia">
+    <title>سكاي نيوز عربية</title>
+  </programme>
+  <programme start="20261225010000 +0000" stop="20261225020000 +0000" channel="Sky News Arabia">
+    <title>سكاي نيوز عربية</title>
+  </programme>
+  <programme start="20261225020000 +0000" stop="20261225030000 +0000" channel="Sky News Arabia">
+    <title>سكاي نيوز عربية</title>
+  </programme>
+  <programme start="20261225030000 +0000" stop="20261225040000 +0000" channel="Sky News Arabia">
+    <title>سكاي نيوز عربية</title>
+  </programme>
+  <programme start="20261225040000 +0000" stop="20261225050000 +0000" channel="Sky News Arabia">
+    <title>سكاي نيوز عربية</title>
+  </programme>
+  <programme start="20261225050000 +0000" stop="20261225060000 +0000" channel="Sky News Arabia">
     <title>سكاي نيوز عربية</title>
   </programme>
   <programme start="20261223000000 +0000" stop="20261223000500 +0000" channel="Al Jazeera arabic">
