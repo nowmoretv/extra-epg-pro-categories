@@ -1,5 +1,9 @@
 <?xml version='1.0' encoding='utf-8'?>
 <tv generator_info_name="EPG - Asia">
+  <channel id="CCTV13">
+    <display-name>CCTV13</display-name>
+    <icon src="https://images.open-epg.com/30943.png" />
+  </channel>
   <channel id="Arirang TV">
     <display-name>Arirang TV</display-name>
     <icon src="https://images.open-epg.com/x2203.png" />
@@ -11,10 +15,6 @@
   <channel id="Al Jazeera arabic">
     <display-name>Al Jazeera arabic</display-name>
     <icon src="https://images.open-epg.com/12947.png" />
-  </channel>
-  <channel id="CCTV13">
-    <display-name>CCTV13</display-name>
-    <icon src="https://images.open-epg.com/30943.png" />
   </channel>
   <channel id="Metro TV ID">
     <display-name>Metro TV ID</display-name>
@@ -32,6 +32,10 @@
     <display-name>Sky News Arabia</display-name>
     <icon src="https://images.open-epg.com/1300090.png" />
   </channel>
+  <channel id="NHK World Japan">
+    <display-name>NHK World Japan</display-name>
+    <icon src="https://images.open-epg.com/19984695.png" />
+  </channel>
   <channel id="ABS CBN News Channel">
     <display-name>ABS CBN News Channel</display-name>
     <icon src="https://images.open-epg.com/6751.png" />
@@ -43,10 +47,6 @@
   <channel id="CNA Mediacorp">
     <display-name>CNA Mediacorp</display-name>
     <icon src="https://images.open-epg.com/6766.png" />
-  </channel>
-  <channel id="NHK World Japan">
-    <display-name>NHK World Japan</display-name>
-    <icon src="https://images.open-epg.com/19984695.png" />
   </channel>
   <programme start="20261224000000 +0000" stop="20261224005500 +0000" channel="CCTV13">
     <title> 朝闻天下</title>
@@ -334,10 +334,13 @@
     <title>NHK Newsline</title>
   </programme>
   <programme start="20261224001500 +0000" stop="20261224003000 +0000" channel="NHK World Japan">
-    <title>Nhk World-japan Special Program</title>
+    <title>Biz Stream</title>
   </programme>
-  <programme start="20261224003000 +0000" stop="20261224010000 +0000" channel="NHK World Japan">
-    <title>Today's Close-up</title>
+  <programme start="20261224003000 +0000" stop="20261224005500 +0000" channel="NHK World Japan">
+    <title>The Business Keyhole</title>
+  </programme>
+  <programme start="20261224005500 +0000" stop="20261224010000 +0000" channel="NHK World Japan">
+    <title>JAPAN DELISH</title>
   </programme>
   <programme start="20261224010000 +0000" stop="20261224011500 +0000" channel="NHK World Japan">
     <title>NHK Newsline</title>
@@ -364,7 +367,7 @@
     <title>NHK Newsline</title>
   </programme>
   <programme start="20261224031500 +0000" stop="20261224033000 +0000" channel="NHK World Japan">
-    <title>Nhk World-japan Special Program</title>
+    <title>Biz Stream</title>
   </programme>
   <programme start="20261224033000 +0000" stop="20261224040000 +0000" channel="NHK World Japan">
     <title>Trails to Oishii Tokyo</title>
@@ -373,7 +376,7 @@
     <title>NHK Newsline</title>
   </programme>
   <programme start="20261224041500 +0000" stop="20261224043000 +0000" channel="NHK World Japan">
-    <title>Nhk World-japan Special Program</title>
+    <title>Biz Stream</title>
   </programme>
   <programme start="20261224043000 +0000" stop="20261224050000 +0000" channel="NHK World Japan">
     <title>Backstage Japan</title>
@@ -384,14 +387,17 @@
   <programme start="20261224051500 +0000" stop="20261224053000 +0000" channel="NHK World Japan">
     <title>CINEMATIC JOURNEY</title>
   </programme>
-  <programme start="20261224053000 +0000" stop="20261224060000 +0000" channel="NHK World Japan">
-    <title>Today's Close-up</title>
+  <programme start="20261224053000 +0000" stop="20261224055500 +0000" channel="NHK World Japan">
+    <title>The Business Keyhole</title>
+  </programme>
+  <programme start="20261224055500 +0000" stop="20261224060000 +0000" channel="NHK World Japan">
+    <title>JAPAN DELISH</title>
   </programme>
   <programme start="20261224060000 +0000" stop="20261224061500 +0000" channel="NHK World Japan">
     <title>NHK Newsline</title>
   </programme>
   <programme start="20261224061500 +0000" stop="20261224063000 +0000" channel="NHK World Japan">
-    <title>The World Heritage Sites In Japan</title>
+    <title>Somewhere Street</title>
   </programme>
   <programme start="20261224063000 +0000" stop="20261224070000 +0000" channel="NHK World Japan">
     <title>Core Kyoto</title>
@@ -432,17 +438,26 @@
   <programme start="20261224101500 +0000" stop="20261224103000 +0000" channel="NHK World Japan">
     <title>CINEMATIC JOURNEY</title>
   </programme>
-  <programme start="20261224103000 +0000" stop="20261224110000 +0000" channel="NHK World Japan">
-    <title>Today's Close-up</title>
+  <programme start="20261224103000 +0000" stop="20261224105500 +0000" channel="NHK World Japan">
+    <title>The Business Keyhole</title>
+  </programme>
+  <programme start="20261224105500 +0000" stop="20261224110000 +0000" channel="NHK World Japan">
+    <title>JAPAN DELISH</title>
   </programme>
   <programme start="20261224110000 +0000" stop="20261224111500 +0000" channel="NHK World Japan">
     <title>NHK Newsline</title>
   </programme>
-  <programme start="20261224111500 +0000" stop="20261224114300 +0000" channel="NHK World Japan">
+  <programme start="20261224111500 +0000" stop="20261224112800 +0000" channel="NHK World Japan">
     <title>Century Signboards</title>
   </programme>
-  <programme start="20261224114300 +0000" stop="20261224115500 +0000" channel="NHK World Japan">
-    <title>NHK World Selection</title>
+  <programme start="20261224112800 +0000" stop="20261224114300 +0000" channel="NHK World Japan">
+    <title>Direct Talk</title>
+  </programme>
+  <programme start="20261224114300 +0000" stop="20261224114800 +0000" channel="NHK World Japan">
+    <title>On the Wings</title>
+  </programme>
+  <programme start="20261224114800 +0000" stop="20261224115500 +0000" channel="NHK World Japan">
+    <title>National Parks Of Japan</title>
   </programme>
   <programme start="20261224115500 +0000" stop="20261224120000 +0000" channel="NHK World Japan">
     <title>Ukiyoe Edo-life</title>
@@ -451,7 +466,7 @@
     <title>NHK Newsline</title>
   </programme>
   <programme start="20261224121500 +0000" stop="20261224123000 +0000" channel="NHK World Japan">
-    <title>Nhk World-japan Special Program</title>
+    <title>Biz Stream</title>
   </programme>
   <programme start="20261224123000 +0000" stop="20261224130000 +0000" channel="NHK World Japan">
     <title>Core Kyoto</title>
@@ -460,7 +475,7 @@
     <title>NHK Newsline</title>
   </programme>
   <programme start="20261224131500 +0000" stop="20261224133000 +0000" channel="NHK World Japan">
-    <title>The World Heritage Sites In Japan</title>
+    <title>Somewhere Street</title>
   </programme>
   <programme start="20261224133000 +0000" stop="20261224140000 +0000" channel="NHK World Japan">
     <title>Japanology Plus</title>
@@ -483,8 +498,11 @@
   <programme start="20261224152500 +0000" stop="20261224153000 +0000" channel="NHK World Japan">
     <title>One in Every Japanese</title>
   </programme>
-  <programme start="20261224153000 +0000" stop="20261224160000 +0000" channel="NHK World Japan">
-    <title>Today's Close-up</title>
+  <programme start="20261224153000 +0000" stop="20261224155500 +0000" channel="NHK World Japan">
+    <title>The Business Keyhole</title>
+  </programme>
+  <programme start="20261224155500 +0000" stop="20261224160000 +0000" channel="NHK World Japan">
+    <title>JAPAN DELISH</title>
   </programme>
   <programme start="20261224160000 +0000" stop="20261224161500 +0000" channel="NHK World Japan">
     <title>NHK Newsline</title>
@@ -511,19 +529,25 @@
     <title>NHK Newsline</title>
   </programme>
   <programme start="20261224181500 +0000" stop="20261224182800 +0000" channel="NHK World Japan">
-    <title>Nhk World-japan Special Program</title>
+    <title>Biz Stream</title>
   </programme>
   <programme start="20261224182800 +0000" stop="20261224184300 +0000" channel="NHK World Japan">
     <title>Direct Talk</title>
   </programme>
-  <programme start="20261224184300 +0000" stop="20261224185500 +0000" channel="NHK World Japan">
-    <title>NHK World Selection</title>
+  <programme start="20261224184300 +0000" stop="20261224184800 +0000" channel="NHK World Japan">
+    <title>On the Wings</title>
+  </programme>
+  <programme start="20261224184800 +0000" stop="20261224185500 +0000" channel="NHK World Japan">
+    <title>National Parks Of Japan</title>
   </programme>
   <programme start="20261224185500 +0000" stop="20261224190000 +0000" channel="NHK World Japan">
     <title>Ukiyoe Edo-life</title>
   </programme>
-  <programme start="20261224190000 +0000" stop="20261224193000 +0000" channel="NHK World Japan">
+  <programme start="20261224190000 +0000" stop="20261224192700 +0000" channel="NHK World Japan">
     <title>Hometown Stories</title>
+  </programme>
+  <programme start="20261224192700 +0000" stop="20261224193000 +0000" channel="NHK World Japan">
+    <title>Easy Japanese</title>
   </programme>
   <programme start="20261224193000 +0000" stop="20261224200000 +0000" channel="NHK World Japan">
     <title>Japanology Plus</title>
@@ -546,14 +570,17 @@
   <programme start="20261224211500 +0000" stop="20261224213000 +0000" channel="NHK World Japan">
     <title>CINEMATIC JOURNEY</title>
   </programme>
-  <programme start="20261224213000 +0000" stop="20261224220000 +0000" channel="NHK World Japan">
-    <title>Today's Close-up</title>
+  <programme start="20261224213000 +0000" stop="20261224215500 +0000" channel="NHK World Japan">
+    <title>The Business Keyhole</title>
+  </programme>
+  <programme start="20261224215500 +0000" stop="20261224220000 +0000" channel="NHK World Japan">
+    <title>JAPAN DELISH</title>
   </programme>
   <programme start="20261224220000 +0000" stop="20261224221500 +0000" channel="NHK World Japan">
     <title>NHK Newsline</title>
   </programme>
   <programme start="20261224221500 +0000" stop="20261224223000 +0000" channel="NHK World Japan">
-    <title>Nhk World-japan Special Program</title>
+    <title>Biz Stream</title>
   </programme>
   <programme start="20261224223000 +0000" stop="20261224230000 +0000" channel="NHK World Japan">
     <title>Core Kyoto</title>
@@ -562,7 +589,7 @@
     <title>NHK Newsline</title>
   </programme>
   <programme start="20261224231500 +0000" stop="20261224233000 +0000" channel="NHK World Japan">
-    <title>The World Heritage Sites In Japan</title>
+    <title>Somewhere Street</title>
   </programme>
   <programme start="20261224233000 +0000" stop="20261225000000 +0000" channel="NHK World Japan">
     <title>Backstage Japan</title>
@@ -571,7 +598,7 @@
     <title>NHK Newsline</title>
   </programme>
   <programme start="20261225001500 +0000" stop="20261225003000 +0000" channel="NHK World Japan">
-    <title>Nhk World-japan Special Program</title>
+    <title>Biz Stream</title>
   </programme>
   <programme start="20261225003000 +0000" stop="20261225010000 +0000" channel="NHK World Japan">
     <title>Japan in Focus</title>
@@ -598,13 +625,13 @@
     <title>Spiritual Explorers</title>
   </programme>
   <programme start="20261225025500 +0000" stop="20261225030000 +0000" channel="NHK World Japan">
-    <title>NHK World Selection</title>
+    <title>National Parks Of Japan</title>
   </programme>
   <programme start="20261225030000 +0000" stop="20261225031500 +0000" channel="NHK World Japan">
     <title>NHK Newsline</title>
   </programme>
   <programme start="20261225031500 +0000" stop="20261225033000 +0000" channel="NHK World Japan">
-    <title>Nhk World-japan Special Program</title>
+    <title>Biz Stream</title>
   </programme>
   <programme start="20261225033000 +0000" stop="20261225040000 +0000" channel="NHK World Japan">
     <title>Japan Railway Journal</title>
@@ -613,10 +640,10 @@
     <title>NHK Newsline</title>
   </programme>
   <programme start="20261225041500 +0000" stop="20261225043000 +0000" channel="NHK World Japan">
-    <title>Nhk World-japan Special Program</title>
+    <title>Biz Stream</title>
   </programme>
   <programme start="20261225043000 +0000" stop="20261225050000 +0000" channel="NHK World Japan">
-    <title>Seasoning the Seasons</title>
+    <title>Grand Sumo Review</title>
   </programme>
   <programme start="20261225050000 +0000" stop="20261225051500 +0000" channel="NHK World Japan">
     <title>NHK Newsline</title>
@@ -631,7 +658,7 @@
     <title>NHK Newsline</title>
   </programme>
   <programme start="20261225061500 +0000" stop="20261225063000 +0000" channel="NHK World Japan">
-    <title>The World Heritage Sites In Japan</title>
+    <title>Somewhere Street</title>
   </programme>
   <programme start="20261225063000 +0000" stop="20261225070000 +0000" channel="NHK World Japan">
     <title>Asia Insight</title>
@@ -646,7 +673,7 @@
     <title>Spiritual Explorers</title>
   </programme>
   <programme start="20261225075500 +0000" stop="20261225080000 +0000" channel="NHK World Japan">
-    <title>NHK World Selection</title>
+    <title>National Parks Of Japan</title>
   </programme>
   <programme start="20261225080000 +0000" stop="20261225081500 +0000" channel="NHK World Japan">
     <title>NHK Newsline</title>
@@ -655,7 +682,7 @@
     <title>Cycle Around Japan</title>
   </programme>
   <programme start="20261225083000 +0000" stop="20261225090000 +0000" channel="NHK World Japan">
-    <title>Document 72 Hours</title>
+    <title>Grand Sumo Review</title>
   </programme>
   <programme start="20261225090000 +0000" stop="20261225091500 +0000" channel="NHK World Japan">
     <title>NHK Newsline</title>
@@ -697,7 +724,7 @@
     <title>NHK Newsline</title>
   </programme>
   <programme start="20261225121500 +0000" stop="20261225123000 +0000" channel="NHK World Japan">
-    <title>Nhk World-japan Special Program</title>
+    <title>Biz Stream</title>
   </programme>
   <programme start="20261225123000 +0000" stop="20261225130000 +0000" channel="NHK World Japan">
     <title>Asia Insight</title>
@@ -706,13 +733,13 @@
     <title>NHK Newsline</title>
   </programme>
   <programme start="20261225131500 +0000" stop="20261225133000 +0000" channel="NHK World Japan">
-    <title>The World Heritage Sites In Japan</title>
+    <title>Somewhere Street</title>
   </programme>
   <programme start="20261225133000 +0000" stop="20261225135500 +0000" channel="NHK World Japan">
     <title>Spiritual Explorers</title>
   </programme>
   <programme start="20261225135500 +0000" stop="20261225140000 +0000" channel="NHK World Japan">
-    <title>NHK World Selection</title>
+    <title>National Parks Of Japan</title>
   </programme>
   <programme start="20261225140000 +0000" stop="20261225141500 +0000" channel="NHK World Japan">
     <title>NHK Newsline</title>
@@ -742,7 +769,7 @@
     <title>CINEMATIC JOURNEY</title>
   </programme>
   <programme start="20261225163000 +0000" stop="20261225170000 +0000" channel="NHK World Japan">
-    <title>Frontrunners</title>
+    <title>Grand Sumo Review</title>
   </programme>
   <programme start="20261225170000 +0000" stop="20261225171500 +0000" channel="NHK World Japan">
     <title>NHK Newsline</title>
@@ -760,7 +787,7 @@
     <title>NHK Newsline</title>
   </programme>
   <programme start="20261225181500 +0000" stop="20261225182800 +0000" channel="NHK World Japan">
-    <title>Nhk World-japan Special Program</title>
+    <title>Biz Stream</title>
   </programme>
   <programme start="20261225182800 +0000" stop="20261225184300 +0000" channel="NHK World Japan">
     <title>Direct Talk</title>
@@ -778,7 +805,7 @@
     <title>Spiritual Explorers</title>
   </programme>
   <programme start="20261225195500 +0000" stop="20261225200000 +0000" channel="NHK World Japan">
-    <title>NHK World Selection</title>
+    <title>National Parks Of Japan</title>
   </programme>
   <programme start="20261225200000 +0000" stop="20261225201000 +0000" channel="NHK World Japan">
     <title>NHK Newsline</title>
@@ -808,7 +835,7 @@
     <title>NHK Newsline</title>
   </programme>
   <programme start="20261225221000 +0000" stop="20261225222300 +0000" channel="NHK World Japan">
-    <title>Nhk World-japan Special Program</title>
+    <title>Biz Stream</title>
   </programme>
   <programme start="20261225222300 +0000" stop="20261225223000 +0000" channel="NHK World Japan">
     <title>Hit the Road</title>
@@ -826,7 +853,61 @@
     <title>Japan's Top Inventions</title>
   </programme>
   <programme start="20261225233000 +0000" stop="20261226000000 +0000" channel="NHK World Japan">
-    <title>Japanology Plus</title>
+    <title>Grand Sumo Review</title>
+  </programme>
+  <programme start="20261226000000 +0000" stop="20261226001000 +0000" channel="NHK World Japan">
+    <title>NHK Newsline</title>
+  </programme>
+  <programme start="20261226001000 +0000" stop="20261226010000 +0000" channel="NHK World Japan">
+    <title>Documentary 360</title>
+  </programme>
+  <programme start="20261226010000 +0000" stop="20261226011000 +0000" channel="NHK World Japan">
+    <title>NHK Newsline</title>
+  </programme>
+  <programme start="20261226011000 +0000" stop="20261226020000 +0000" channel="NHK World Japan">
+    <title>J-flicks</title>
+  </programme>
+  <programme start="20261226020000 +0000" stop="20261226021000 +0000" channel="NHK World Japan">
+    <title>NHK Newsline</title>
+  </programme>
+  <programme start="20261226021000 +0000" stop="20261226025500 +0000" channel="NHK World Japan">
+    <title>The Professionals</title>
+  </programme>
+  <programme start="20261226025500 +0000" stop="20261226030000 +0000" channel="NHK World Japan">
+    <title>One in Every Japanese</title>
+  </programme>
+  <programme start="20261226030000 +0000" stop="20261226031000 +0000" channel="NHK World Japan">
+    <title>NHK Newsline</title>
+  </programme>
+  <programme start="20261226031000 +0000" stop="20261226034000 +0000" channel="NHK World Japan">
+    <title>Design X Stories</title>
+  </programme>
+  <programme start="20261226034000 +0000" stop="20261226035000 +0000" channel="NHK World Japan">
+    <title>The New Adventures of Rockie and Her Friends</title>
+  </programme>
+  <programme start="20261226035000 +0000" stop="20261226040000 +0000" channel="NHK World Japan">
+    <title>TAKE TECH</title>
+  </programme>
+  <programme start="20261226040000 +0000" stop="20261226041000 +0000" channel="NHK World Japan">
+    <title>NHK Newsline</title>
+  </programme>
+  <programme start="20261226041000 +0000" stop="20261226044000 +0000" channel="NHK World Japan">
+    <title>Time And Tide</title>
+  </programme>
+  <programme start="20261226044000 +0000" stop="20261226050000 +0000" channel="NHK World Japan">
+    <title>My Street Piano</title>
+  </programme>
+  <programme start="20261226050000 +0000" stop="20261226051000 +0000" channel="NHK World Japan">
+    <title>NHK Newsline</title>
+  </programme>
+  <programme start="20261226051000 +0000" stop="20261226052500 +0000" channel="NHK World Japan">
+    <title>Bosai: An Educational Journey</title>
+  </programme>
+  <programme start="20261226052500 +0000" stop="20261226053000 +0000" channel="NHK World Japan">
+    <title>Design Museum Japan</title>
+  </programme>
+  <programme start="20261226053000 +0000" stop="20261226060000 +0000" channel="NHK World Japan">
+    <title>Kabuki Kool</title>
   </programme>
   <programme start="20261224000000 +0000" stop="20261224003000 +0000" channel="NDTV 24x7">
     <title>India Matters</title>
@@ -1149,122 +1230,8 @@
   <programme start="20261226050000 +0000" stop="20261226053000 +0000" channel="NDTV 24x7">
     <title>News</title>
   </programme>
-  <programme start="20261224000000 +0000" stop="20261224000500 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261224000500 +0000" stop="20261224003000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261224003000 +0000" stop="20261224010000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261224010000 +0000" stop="20261224010500 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261224010500 +0000" stop="20261224013000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261224013000 +0000" stop="20261224015500 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261224015500 +0000" stop="20261224020000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261224020000 +0000" stop="20261224020500 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261224020500 +0000" stop="20261224023000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261224023000 +0000" stop="20261224030000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261224030000 +0000" stop="20261224030500 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261224030500 +0000" stop="20261224033000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261224033000 +0000" stop="20261224040000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261224040000 +0000" stop="20261224040500 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261224040500 +0000" stop="20261224043000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261224043000 +0000" stop="20261224050000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261224050000 +0000" stop="20261224053000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261224053000 +0000" stop="20261224055500 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261224055500 +0000" stop="20261224060000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261224060000 +0000" stop="20261224062500 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261224062500 +0000" stop="20261224063000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261224063000 +0000" stop="20261224065500 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261224065500 +0000" stop="20261224070000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261224070000 +0000" stop="20261224070500 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261224070500 +0000" stop="20261224072500 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261224072500 +0000" stop="20261224073000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261224073000 +0000" stop="20261224075500 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261224075500 +0000" stop="20261224080000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261224080000 +0000" stop="20261224080500 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261224080500 +0000" stop="20261224082500 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261224082500 +0000" stop="20261224083000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261224083000 +0000" stop="20261224090000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261224090000 +0000" stop="20261224090500 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261224090500 +0000" stop="20261224093000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261224093000 +0000" stop="20261224100000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261224100000 +0000" stop="20261224103000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261224103000 +0000" stop="20261224110000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261224110000 +0000" stop="20261224113000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261224113000 +0000" stop="20261224120000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
+  <programme start="20261226053000 +0000" stop="20261226060000 +0000" channel="NDTV 24x7">
+    <title>News</title>
   </programme>
   <programme start="20261224120000 +0000" stop="20261224120500 +0000" channel="Metro TV ID">
     <title>Metro TV</title>
@@ -1656,6 +1623,12 @@
   <programme start="20261226050000 +0000" stop="20261226053000 +0000" channel="Metro TV ID">
     <title>Metro TV</title>
   </programme>
+  <programme start="20261226053000 +0000" stop="20261226055500 +0000" channel="Metro TV ID">
+    <title>Metro TV</title>
+  </programme>
+  <programme start="20261226055500 +0000" stop="20261226060000 +0000" channel="Metro TV ID">
+    <title>Metro TV</title>
+  </programme>
   <programme start="20261224000000 +0000" stop="20261224003000 +0000" channel="Arirang TV">
     <title>Come Together Music Fest</title>
   </programme>
@@ -1988,27 +1961,6 @@
   </programme>
   <programme start="20261226050000 +0000" stop="20261226060000 +0000" channel="Arirang TV">
     <title>Arirang Special</title>
-  </programme>
-  <programme start="20261224002500 +0000" stop="20261224010000 +0000" channel="KBS World">
-    <title>Mission: Mompossible</title>
-  </programme>
-  <programme start="20261224010000 +0000" stop="20261224014000 +0000" channel="KBS World">
-    <title>A Trap Called Desire</title>
-  </programme>
-  <programme start="20261224014000 +0000" stop="20261224022000 +0000" channel="KBS World">
-    <title>Pearl in Red</title>
-  </programme>
-  <programme start="20261224022000 +0000" stop="20261224033500 +0000" channel="KBS World">
-    <title>Love on the Menu</title>
-  </programme>
-  <programme start="20261224033500 +0000" stop="20261224034000 +0000" channel="KBS World">
-    <title>The Best of Immortal Songs</title>
-  </programme>
-  <programme start="20261224034000 +0000" stop="20261224045500 +0000" channel="KBS World">
-    <title>Sound Track</title>
-  </programme>
-  <programme start="20261224045500 +0000" stop="20261224051000 +0000" channel="KBS World">
-    <title>The Seasons W</title>
   </programme>
   <programme start="20261224051000 +0000" stop="20261224062500 +0000" channel="KBS World">
     <title>Problem Child in House</title>
@@ -2474,6 +2426,9 @@
   </programme>
   <programme start="20261226050000 +0000" stop="20261226053000 +0000" channel="ABS CBN News Channel">
     <title>BEYOND THE EXCHANGE</title>
+  </programme>
+  <programme start="20261226053000 +0000" stop="20261226060000 +0000" channel="ABS CBN News Channel">
+    <title>JUAN CONVERSATIONS</title>
   </programme>
   <programme start="20261224000000 +0000" stop="20261224010000 +0000" channel="Channel 8 Mediacorp">
     <title>Indebted - EP 20 / 非比寻偿</title>
@@ -3204,6 +3159,33 @@
   <programme start="20261225233000 +0000" stop="20261226000000 +0000" channel="Al Jazeera english">
     <title>Inside Story</title>
   </programme>
+  <programme start="20261226000000 +0000" stop="20261226010000 +0000" channel="Al Jazeera english">
+    <title>Newshour</title>
+  </programme>
+  <programme start="20261226010000 +0000" stop="20261226020000 +0000" channel="Al Jazeera english">
+    <title>Nuked</title>
+  </programme>
+  <programme start="20261226020000 +0000" stop="20261226030000 +0000" channel="Al Jazeera english">
+    <title>Newshour</title>
+  </programme>
+  <programme start="20261226030000 +0000" stop="20261226033000 +0000" channel="Al Jazeera english">
+    <title>News Live</title>
+  </programme>
+  <programme start="20261226033000 +0000" stop="20261226040000 +0000" channel="Al Jazeera english">
+    <title>101 East</title>
+  </programme>
+  <programme start="20261226040000 +0000" stop="20261226043000 +0000" channel="Al Jazeera english">
+    <title>News Live</title>
+  </programme>
+  <programme start="20261226043000 +0000" stop="20261226050000 +0000" channel="Al Jazeera english">
+    <title>Witness</title>
+  </programme>
+  <programme start="20261226050000 +0000" stop="20261226053000 +0000" channel="Al Jazeera english">
+    <title>News Live</title>
+  </programme>
+  <programme start="20261226053000 +0000" stop="20261226060000 +0000" channel="Al Jazeera english">
+    <title>Inside Story</title>
+  </programme>
   <programme start="20261224000000 +0000" stop="20261224010000 +0000" channel="Sky News Arabia">
     <title>سكاي نيوز عربية</title>
   </programme>
@@ -3346,6 +3328,24 @@
     <title>سكاي نيوز عربية</title>
   </programme>
   <programme start="20261225230000 +0000" stop="20261226000000 +0000" channel="Sky News Arabia">
+    <title>سكاي نيوز عربية</title>
+  </programme>
+  <programme start="20261226000000 +0000" stop="20261226010000 +0000" channel="Sky News Arabia">
+    <title>سكاي نيوز عربية</title>
+  </programme>
+  <programme start="20261226010000 +0000" stop="20261226020000 +0000" channel="Sky News Arabia">
+    <title>سكاي نيوز عربية</title>
+  </programme>
+  <programme start="20261226020000 +0000" stop="20261226030000 +0000" channel="Sky News Arabia">
+    <title>سكاي نيوز عربية</title>
+  </programme>
+  <programme start="20261226030000 +0000" stop="20261226040000 +0000" channel="Sky News Arabia">
+    <title>سكاي نيوز عربية</title>
+  </programme>
+  <programme start="20261226040000 +0000" stop="20261226050000 +0000" channel="Sky News Arabia">
+    <title>سكاي نيوز عربية</title>
+  </programme>
+  <programme start="20261226050000 +0000" stop="20261226060000 +0000" channel="Sky News Arabia">
     <title>سكاي نيوز عربية</title>
   </programme>
   <programme start="20261224000000 +0000" stop="20261224000500 +0000" channel="Al Jazeera arabic">
