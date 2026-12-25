@@ -4,6 +4,10 @@
     <display-name>TVE Internacional America</display-name>
     <icon src="https://images.open-epg.com/16782417.png" />
   </channel>
+  <channel id="Las Estrellas Europa MX">
+    <display-name>Las Estrellas Europa MX</display-name>
+    <icon src="https://images.open-epg.com/6464380.png" />
+  </channel>
   <channel id="Azteca 7">
     <display-name>Azteca 7</display-name>
     <icon src="https://images.open-epg.com/19710581.png" />
@@ -19,6 +23,26 @@
   <channel id="Nu9ve MX">
     <display-name>Nu9ve MX</display-name>
     <icon src="https://images.open-epg.com/19710655.png" />
+  </channel>
+  <channel id="CBC News Network CA">
+    <display-name>CBC News Network CA</display-name>
+    <icon src="https://images.open-epg.com/17416354.png" />
+  </channel>
+  <channel id="CityNews Toronto">
+    <display-name>CityNews Toronto</display-name>
+    <icon src="https://images.open-epg.com/x1544.png" />
+  </channel>
+  <channel id="Global News CA">
+    <display-name>Global News CA</display-name>
+    <icon src="https://images.open-epg.com/17416511.png" />
+  </channel>
+  <channel id="Ici RDI">
+    <display-name>Ici RDI</display-name>
+    <icon src="https://images.open-epg.com/18431323.png" />
+  </channel>
+  <channel id="Savoir Media CA">
+    <display-name>Savoir Media CA</display-name>
+    <icon src="https://images.open-epg.com/17946498.png" />
   </channel>
   <channel id="AMC US">
     <display-name>AMC US</display-name>
@@ -44,39 +68,6 @@
     <display-name>TNT US</display-name>
     <icon src="https://images.open-epg.com/42926.png" />
   </channel>
-  <channel id="CBC News Network CA">
-    <display-name>CBC News Network CA</display-name>
-    <icon src="https://images.open-epg.com/17416354.png" />
-  </channel>
-  <channel id="CityNews Toronto">
-    <display-name>CityNews Toronto</display-name>
-    <icon src="https://images.open-epg.com/x1544.png" />
-  </channel>
-  <channel id="Global News CA">
-    <display-name>Global News CA</display-name>
-    <icon src="https://images.open-epg.com/17416511.png" />
-  </channel>
-  <channel id="Ici RDI">
-    <display-name>Ici RDI</display-name>
-    <icon src="https://images.open-epg.com/18431323.png" />
-  </channel>
-  <channel id="Savoir Media CA">
-    <display-name>Savoir Media CA</display-name>
-    <icon src="https://images.open-epg.com/17946498.png" />
-  </channel>
-  <channel id="Las Estrellas Europa MX">
-    <display-name>Las Estrellas Europa MX</display-name>
-    <icon src="https://images.open-epg.com/6464380.png" />
-  </channel>
-  <programme start="20261225003000 +0000" stop="20261225010000 +0000" channel="TVE Internacional America">
-    <title>Esto es España</title>
-  </programme>
-  <programme start="20261225010000 +0000" stop="20261225013000 +0000" channel="TVE Internacional America">
-    <title>TD Internacional</title>
-  </programme>
-  <programme start="20261225013000 +0000" stop="20261225023000 +0000" channel="TVE Internacional America">
-    <title>Telepasión</title>
-  </programme>
   <programme start="20261225023000 +0000" stop="20261225033500 +0000" channel="TVE Internacional America">
     <title>Raphael: Yo Sigo Siendo Aquel</title>
   </programme>
@@ -485,6 +476,9 @@
   <programme start="20261227050000 +0000" stop="20261227053000 +0000" channel="CBC News Network CA">
     <title>CBC Newsroom with Deana Sumanac-Johnson</title>
   </programme>
+  <programme start="20261227053000 +0000" stop="20261227060000 +0000" channel="CBC News Network CA">
+    <title>At Issue</title>
+  </programme>
   <programme start="20261225000000 +0000" stop="20261225040000 +0000" channel="CityNews Toronto">
     <title>CityNews 24/7</title>
   </programme>
@@ -799,6 +793,9 @@
   </programme>
   <programme start="20261227050000 +0000" stop="20261227053000 +0000" channel="Global News CA">
     <title>Squire's Stories</title>
+  </programme>
+  <programme start="20261227053000 +0000" stop="20261227060000 +0000" channel="Global News CA">
+    <title>Global National</title>
   </programme>
   <programme start="20261225000000 +0000" stop="20261225000500 +0000" channel="Ici RDI">
     <title>L'info maintenant</title>
@@ -1136,77 +1133,11 @@
   <programme start="20261227050000 +0000" stop="20261227052700 +0000" channel="Ici RDI">
     <title>Le téléjournal avec Claudine Bourbonnais</title>
   </programme>
-  <programme start="20261225000000 +0000" stop="20261225003000 +0000" channel="Savoir Media CA">
-    <title>De la scie au bistouri</title>
+  <programme start="20261227052700 +0000" stop="20261227053000 +0000" channel="Ici RDI">
+    <title>Sports express</title>
   </programme>
-  <programme start="20261225003000 +0000" stop="20261225010000 +0000" channel="Savoir Media CA">
-    <title>Justice et châtiments</title>
-  </programme>
-  <programme start="20261225010000 +0000" stop="20261225013000 +0000" channel="Savoir Media CA">
-    <title>Les perles de Lauberivière</title>
-  </programme>
-  <programme start="20261225013000 +0000" stop="20261225023900 +0000" channel="Savoir Media CA">
-    <title>Il était une fois... les Contes pour tous</title>
-  </programme>
-  <programme start="20261225023900 +0000" stop="20261225024100 +0000" channel="Savoir Media CA">
-    <title>Affaires non classées</title>
-  </programme>
-  <programme start="20261225024100 +0000" stop="20261225024300 +0000" channel="Savoir Media CA">
-    <title>Affaires non classées</title>
-  </programme>
-  <programme start="20261225024300 +0000" stop="20261225024900 +0000" channel="Savoir Media CA">
-    <title>Parlons job</title>
-  </programme>
-  <programme start="20261225024900 +0000" stop="20261225025100 +0000" channel="Savoir Media CA">
-    <title>Hallucinant!</title>
-  </programme>
-  <programme start="20261225025100 +0000" stop="20261225025400 +0000" channel="Savoir Media CA">
-    <title>Hallucinant!</title>
-  </programme>
-  <programme start="20261225025400 +0000" stop="20261225030000 +0000" channel="Savoir Media CA">
-    <title>Condensé de science</title>
-  </programme>
-  <programme start="20261225030000 +0000" stop="20261225034400 +0000" channel="Savoir Media CA">
-    <title>De garde 24/7</title>
-  </programme>
-  <programme start="20261225034400 +0000" stop="20261225035100 +0000" channel="Savoir Media CA">
-    <title>Le tour du sujet</title>
-  </programme>
-  <programme start="20261225035100 +0000" stop="20261225035500 +0000" channel="Savoir Media CA">
-    <title>Condensé de science</title>
-  </programme>
-  <programme start="20261225035500 +0000" stop="20261225035600 +0000" channel="Savoir Media CA">
-    <title>Trouvez l'erreur</title>
-  </programme>
-  <programme start="20261225035600 +0000" stop="20261225040000 +0000" channel="Savoir Media CA">
-    <title>Les minutes du sexe</title>
-  </programme>
-  <programme start="20261225040000 +0000" stop="20261225042200 +0000" channel="Savoir Media CA">
-    <title>Queb et quoi - des jeunes qui nous inspirent</title>
-  </programme>
-  <programme start="20261225042200 +0000" stop="20261225042500 +0000" channel="Savoir Media CA">
-    <title>Dis-moi pas!? La petite histoire des mots d'ici</title>
-  </programme>
-  <programme start="20261225042500 +0000" stop="20261225042700 +0000" channel="Savoir Media CA">
-    <title>Trouvez l'erreur</title>
-  </programme>
-  <programme start="20261225042700 +0000" stop="20261225043000 +0000" channel="Savoir Media CA">
-    <title>Les minutes du sexe</title>
-  </programme>
-  <programme start="20261225043000 +0000" stop="20261225045000 +0000" channel="Savoir Media CA">
-    <title>Quatre saisons dans la vie de...</title>
-  </programme>
-  <programme start="20261225045000 +0000" stop="20261225045300 +0000" channel="Savoir Media CA">
-    <title>Dis-moi pas!? La petite histoire des mots d'ici</title>
-  </programme>
-  <programme start="20261225045300 +0000" stop="20261225050000 +0000" channel="Savoir Media CA">
-    <title>Les prix Acfas 2026</title>
-  </programme>
-  <programme start="20261225050000 +0000" stop="20261225053000 +0000" channel="Savoir Media CA">
-    <title>Champ libre</title>
-  </programme>
-  <programme start="20261225053000 +0000" stop="20261225060000 +0000" channel="Savoir Media CA">
-    <title>Champ libre</title>
+  <programme start="20261227053000 +0000" stop="20261227060000 +0000" channel="Ici RDI">
+    <title>Le national</title>
   </programme>
   <programme start="20261225060000 +0000" stop="20261225063000 +0000" channel="Savoir Media CA">
     <title>Champ libre</title>
@@ -1688,29 +1619,17 @@
   <programme start="20261227051500 +0000" stop="20261227053000 +0000" channel="Savoir Media CA">
     <title>La préhistoire du Québec</title>
   </programme>
-  <programme start="20261225001500 +0000" stop="20261225020000 +0000" channel="Azteca 7">
-    <title>El monstruo de las nieves: las aventuras de Nelly y Simon</title>
+  <programme start="20261227053000 +0000" stop="20261227054500 +0000" channel="Savoir Media CA">
+    <title>La préhistoire du Québec</title>
   </programme>
-  <programme start="20261225020000 +0000" stop="20261225040000 +0000" channel="Azteca 7">
-    <title>El reino de los elfos</title>
+  <programme start="20261227054500 +0000" stop="20261227054900 +0000" channel="Savoir Media CA">
+    <title>Le tour du sujet</title>
   </programme>
-  <programme start="20261225040000 +0000" stop="20261225060000 +0000" channel="Azteca 7">
-    <title>La nueva Cenicienta</title>
+  <programme start="20261227054900 +0000" stop="20261227055400 +0000" channel="Savoir Media CA">
+    <title>L'histoire du coin à Longueuil</title>
   </programme>
-  <programme start="20261225060000 +0000" stop="20261225081500 +0000" channel="Azteca 7">
-    <title>Si yo tuviera 30</title>
-  </programme>
-  <programme start="20261225081500 +0000" stop="20261225103000 +0000" channel="Azteca 7">
-    <title>Last Christmas, otra oportunidad para amar</title>
-  </programme>
-  <programme start="20261225103000 +0000" stop="20261225123000 +0000" channel="Azteca 7">
-    <title>Mike y Dave: Los busca novias</title>
-  </programme>
-  <programme start="20261225123000 +0000" stop="20261225130000 +0000" channel="Azteca 7">
-    <title>Inova</title>
-  </programme>
-  <programme start="20261225130000 +0000" stop="20261225133000 +0000" channel="Azteca 7">
-    <title>Inova</title>
+  <programme start="20261227055400 +0000" stop="20261227060000 +0000" channel="Savoir Media CA">
+    <title>Petits curieux, grands écrans</title>
   </programme>
   <programme start="20261225133000 +0000" stop="20261225140000 +0000" channel="Azteca 7">
     <title>Inova</title>
@@ -1976,45 +1895,6 @@
   <programme start="20261227040000 +0000" stop="20261227060000 +0000" channel="Canal 6 Multimedios">
     <title>Gruperísimo</title>
   </programme>
-  <programme start="20261225000000 +0000" stop="20261225010000 +0000" channel="Imagen TV MX">
-    <title>Rocío a tu lado</title>
-  </programme>
-  <programme start="20261225010000 +0000" stop="20261225020000 +0000" channel="Imagen TV MX">
-    <title>Historias de un milagro</title>
-  </programme>
-  <programme start="20261225020000 +0000" stop="20261225030000 +0000" channel="Imagen TV MX">
-    <title>Imagen noticias</title>
-  </programme>
-  <programme start="20261225030000 +0000" stop="20261225053000 +0000" channel="Imagen TV MX">
-    <title>De primera mano</title>
-  </programme>
-  <programme start="20261225053000 +0000" stop="20261225070000 +0000" channel="Imagen TV MX">
-    <title>Legado de amor</title>
-  </programme>
-  <programme start="20261225070000 +0000" stop="20261225083000 +0000" channel="Imagen TV MX">
-    <title>Jesús</title>
-  </programme>
-  <programme start="20261225083000 +0000" stop="20261225093000 +0000" channel="Imagen TV MX">
-    <title>Destino roto</title>
-  </programme>
-  <programme start="20261225093000 +0000" stop="20261225103000 +0000" channel="Imagen TV MX">
-    <title>Me prohíbo amarte</title>
-  </programme>
-  <programme start="20261225103000 +0000" stop="20261225110000 +0000" channel="Imagen TV MX">
-    <title>Imagen noticias</title>
-  </programme>
-  <programme start="20261225110000 +0000" stop="20261225113000 +0000" channel="Imagen TV MX">
-    <title>¡Qué importa!</title>
-  </programme>
-  <programme start="20261225113000 +0000" stop="20261225120000 +0000" channel="Imagen TV MX">
-    <title>Farmacias similares</title>
-  </programme>
-  <programme start="20261225120000 +0000" stop="20261225123000 +0000" channel="Imagen TV MX">
-    <title>Farmacias similares</title>
-  </programme>
-  <programme start="20261225123000 +0000" stop="20261225130000 +0000" channel="Imagen TV MX">
-    <title>CV directo</title>
-  </programme>
   <programme start="20261225130000 +0000" stop="20261225133000 +0000" channel="Imagen TV MX">
     <title>CV directo</title>
   </programme>
@@ -2036,10 +1916,10 @@
   <programme start="20261225160000 +0000" stop="20261225163000 +0000" channel="Imagen TV MX">
     <title>CV directo</title>
   </programme>
-  <programme start="20261225163000 +0000" stop="20261225171500 +0000" channel="Imagen TV MX">
+  <programme start="20261225163000 +0000" stop="20261225170000 +0000" channel="Imagen TV MX">
     <title>CV directo</title>
   </programme>
-  <programme start="20261225171500 +0000" stop="20261225183000 +0000" channel="Imagen TV MX">
+  <programme start="20261225170000 +0000" stop="20261225183000 +0000" channel="Imagen TV MX">
     <title>Imagen noticias</title>
   </programme>
   <programme start="20261225183000 +0000" stop="20261225200000 +0000" channel="Imagen TV MX">
@@ -2158,45 +2038,6 @@
   </programme>
   <programme start="20261227044500 +0000" stop="20261227063000 +0000" channel="Imagen TV MX">
     <title>El falso heredero</title>
-  </programme>
-  <programme start="20261225000000 +0000" stop="20261225003000 +0000" channel="Nu9ve MX">
-    <title>CV directo</title>
-  </programme>
-  <programme start="20261225003000 +0000" stop="20261225010000 +0000" channel="Nu9ve MX">
-    <title>CV directo</title>
-  </programme>
-  <programme start="20261225010000 +0000" stop="20261225013000 +0000" channel="Nu9ve MX">
-    <title>CV directo</title>
-  </programme>
-  <programme start="20261225013000 +0000" stop="20261225020000 +0000" channel="Nu9ve MX">
-    <title>CV directo</title>
-  </programme>
-  <programme start="20261225020000 +0000" stop="20261225023000 +0000" channel="Nu9ve MX">
-    <title>CV directo</title>
-  </programme>
-  <programme start="20261225023000 +0000" stop="20261225030000 +0000" channel="Nu9ve MX">
-    <title>Inova</title>
-  </programme>
-  <programme start="20261225030000 +0000" stop="20261225050000 +0000" channel="Nu9ve MX">
-    <title>La sombra del Mano Negra</title>
-  </programme>
-  <programme start="20261225050000 +0000" stop="20261225070000 +0000" channel="Nu9ve MX">
-    <title>Cuna de valientes</title>
-  </programme>
-  <programme start="20261225070000 +0000" stop="20261225090000 +0000" channel="Nu9ve MX">
-    <title>Decisiones de mujeres</title>
-  </programme>
-  <programme start="20261225090000 +0000" stop="20261225110000 +0000" channel="Nu9ve MX">
-    <title>Caso cerrado: Edición estelar</title>
-  </programme>
-  <programme start="20261225110000 +0000" stop="20261225120000 +0000" channel="Nu9ve MX">
-    <title>Lejos de ti</title>
-  </programme>
-  <programme start="20261225120000 +0000" stop="20261225123000 +0000" channel="Nu9ve MX">
-    <title>Crónicas</title>
-  </programme>
-  <programme start="20261225123000 +0000" stop="20261225130000 +0000" channel="Nu9ve MX">
-    <title>Crónicas</title>
   </programme>
   <programme start="20261225130000 +0000" stop="20261225133000 +0000" channel="Nu9ve MX">
     <title>Inova</title>
@@ -2548,12 +2389,6 @@
   </programme>
   <programme start="20261227050500 +0000" stop="20261227064500 +0000" channel="Las Estrellas Europa MX">
     <title>Cine</title>
-  </programme>
-  <programme start="20261225000000 +0000" stop="20261225021500 +0000" channel="AMC US">
-    <title>National Lampoon’s Christmas Vacation</title>
-  </programme>
-  <programme start="20261225021500 +0000" stop="20261225041500 +0000" channel="AMC US">
-    <title>Elf</title>
   </programme>
   <programme start="20261225041500 +0000" stop="20261225063500 +0000" channel="AMC US">
     <title>National Lampoon’s Christmas Vacation</title>
@@ -3128,24 +2963,6 @@
   <programme start="20261227050000 +0000" stop="20261227060000 +0000" channel="QVC US">
     <title>Shark Solutions</title>
   </programme>
-  <programme start="20261225000000 +0000" stop="20261225003000 +0000" channel="Tastemade US">
-    <title>Andrew Zimmern’s Wild Game Kitchen</title>
-  </programme>
-  <programme start="20261225003000 +0000" stop="20261225010000 +0000" channel="Tastemade US">
-    <title>Andrew Zimmern’s Wild Game Kitchen</title>
-  </programme>
-  <programme start="20261225010000 +0000" stop="20261225013000 +0000" channel="Tastemade US">
-    <title>Andrew Zimmern’s Wild Game Kitchen</title>
-  </programme>
-  <programme start="20261225013000 +0000" stop="20261225020000 +0000" channel="Tastemade US">
-    <title>Andrew Zimmern’s Wild Game Kitchen</title>
-  </programme>
-  <programme start="20261225020000 +0000" stop="20261225023000 +0000" channel="Tastemade US">
-    <title>Barbecue: Smoke Out</title>
-  </programme>
-  <programme start="20261225023000 +0000" stop="20261225030000 +0000" channel="Tastemade US">
-    <title>Barbecue: Smoke Out</title>
-  </programme>
   <programme start="20261225030000 +0000" stop="20261225033000 +0000" channel="Tastemade US">
     <title>Barbecue: Smoke Out</title>
   </programme>
@@ -3389,8 +3206,8 @@
   <programme start="20261227050000 +0000" stop="20261227053000 +0000" channel="Tastemade US">
     <title>Andrew Zimmern’s Wild Game Kitchen</title>
   </programme>
-  <programme start="20261225020000 +0000" stop="20261225040000 +0000" channel="TNT US">
-    <title>A Christmas Story</title>
+  <programme start="20261227053000 +0000" stop="20261227060000 +0000" channel="Tastemade US">
+    <title>Andrew Zimmern’s Wild Game Kitchen</title>
   </programme>
   <programme start="20261225040000 +0000" stop="20261225060000 +0000" channel="TNT US">
     <title>A Christmas Story</title>
@@ -3484,6 +3301,9 @@
   </programme>
   <programme start="20261227030000 +0000" stop="20261227054100 +0000" channel="TNT US">
     <title>Red One</title>
+  </programme>
+  <programme start="20261227054100 +0000" stop="20261227085600 +0000" channel="TNT US">
+    <title>Wonder Woman 1984</title>
   </programme>
   <programme start="20261225000000 +0000" stop="20261225021500 +0000" channel="AMC US">
     <title lang="en">National Lampoon's Christmas Vacation</title>
@@ -4545,313 +4365,5 @@
   </programme>
   <programme start="20261227050000 +0000" stop="20261227060000 +0000" channel="Azteca Internacional">
     <title lang="en">Los rostros 2026</title>
-  </programme>
-  <channel id="Telemundo East US EPGpw">
-    <display-name lang="US">Telemundo East US EPGpw</display-name>
-    <icon src="" />
-  </channel>
-  <programme channel="Telemundo East US EPGpw" start="20261225000000 +0200" stop="20261225003000 +0200">
-    <title lang="zh">Noticias Telemundo mediodía</title>
-  </programme>
-  <programme channel="Telemundo East US EPGpw" start="20261225003000 +0200" stop="20261225010000 +0200">
-    <title lang="zh">Noticias Telemundo</title>
-  </programme>
-  <programme channel="Telemundo East US EPGpw" start="20261225010000 +0200" stop="20261225030000 +0200">
-    <title lang="zh">Exatlón Estados Unidos</title>
-  </programme>
-  <programme channel="Telemundo East US EPGpw" start="20261225030000 +0200" stop="20261225050000 +0200">
-    <title lang="zh">Home Alone</title>
-  </programme>
-  <programme channel="Telemundo East US EPGpw" start="20261225050000 +0200" stop="20261225053500 +0200">
-    <title lang="zh">Noticias Telemundo</title>
-  </programme>
-  <programme channel="Telemundo East US EPGpw" start="20261225053500 +0200" stop="20261225060000 +0200">
-    <title lang="zh">Noticias Telemundo en la noche</title>
-  </programme>
-  <programme channel="Telemundo East US EPGpw" start="20261225060000 +0200" stop="20261225080000 +0200">
-    <title lang="zh">Live: Misa de Gallo</title>
-  </programme>
-  <programme channel="Telemundo East US EPGpw" start="20261225080000 +0200" stop="20261225100000 +0200">
-    <title lang="zh">The Nativity Story</title>
-  </programme>
-  <programme channel="Telemundo East US EPGpw" start="20261225100000 +0200" stop="20261225110000 +0200">
-    <title lang="zh">Acércate a Rocío</title>
-  </programme>
-  <programme channel="Telemundo East US EPGpw" start="20261225110000 +0200" stop="20261225113000 +0200">
-    <title lang="zh">Caso cerrado</title>
-  </programme>
-  <programme channel="Telemundo East US EPGpw" start="20261225113000 +0200" stop="20261225120000 +0200">
-    <title lang="zh">Noticias Telemundo en la noche</title>
-  </programme>
-  <programme channel="Telemundo East US EPGpw" start="20261225120000 +0200" stop="20261225130000 +0200">
-    <title lang="zh">Live: Mensaje navideño del papa</title>
-  </programme>
-  <programme channel="Telemundo East US EPGpw" start="20261225130000 +0200" stop="20261225140000 +0200">
-    <title lang="zh">Noticias Telemundo AHORA</title>
-  </programme>
-  <programme channel="Telemundo East US EPGpw" start="20261225140000 +0200" stop="20261225173000 +0200">
-    <title lang="zh">Hoy día</title>
-  </programme>
-  <programme channel="Telemundo East US EPGpw" start="20261225173000 +0200" stop="20261225180000 +0200">
-    <title lang="zh">Reina de corazones</title>
-  </programme>
-  <programme channel="Telemundo East US EPGpw" start="20261225180000 +0200" stop="20261225183000 +0200">
-    <title lang="zh">Santa Diabla</title>
-  </programme>
-  <programme channel="Telemundo East US EPGpw" start="20261225183000 +0200" stop="20261225190000 +0200">
-    <title lang="zh">Noticias Telemundo mediodía</title>
-  </programme>
-  <programme channel="Telemundo East US EPGpw" start="20261225190000 +0200" stop="20261225200000 +0200">
-    <title lang="zh">En casa con Telemundo</title>
-  </programme>
-  <programme channel="Telemundo East US EPGpw" start="20261225200000 +0200" stop="20261225210000 +0200">
-    <title lang="zh">En casa con Telemundo</title>
-  </programme>
-  <programme channel="Telemundo East US EPGpw" start="20261225210000 +0200" stop="20261225220000 +0200">
-    <title lang="zh">La mesa caliente</title>
-  </programme>
-  <programme channel="Telemundo East US EPGpw" start="20261225220000 +0200" stop="20261225230000 +0200">
-    <title lang="zh">Al rojo vivo</title>
-  </programme>
-  <programme channel="Telemundo East US EPGpw" start="20261225230000 +0200" stop="20261226000000 +0200">
-    <title lang="zh">En casa con Telemundo</title>
-  </programme>
-  <programme channel="Telemundo East US EPGpw" start="20261226000000 +0200" stop="20261226003000 +0200">
-    <title lang="zh">Noticias Telemundo mediodía</title>
-  </programme>
-  <programme channel="Telemundo East US EPGpw" start="20261226003000 +0200" stop="20261226010000 +0200">
-    <title lang="zh">Noticias Telemundo</title>
-  </programme>
-  <programme channel="Telemundo East US EPGpw" start="20261226010000 +0200" stop="20261226030000 +0200">
-    <title lang="zh">Exatlón Estados Unidos</title>
-  </programme>
-  <programme channel="Telemundo East US EPGpw" start="20261226030000 +0200" stop="20261226050000 +0200">
-    <title lang="zh">Home Alone 2: Lost in New York</title>
-  </programme>
-  <programme channel="Telemundo East US EPGpw" start="20261226050000 +0200" stop="20261226053500 +0200">
-    <title lang="zh">Noticias Telemundo</title>
-  </programme>
-  <programme channel="Telemundo East US EPGpw" start="20261226053500 +0200" stop="20261226060000 +0200">
-    <title lang="zh">Noticias Telemundo en la noche</title>
-  </programme>
-  <programme channel="Telemundo East US EPGpw" start="20261226060000 +0200" stop="20261226063000 +0200">
-    <title lang="zh">El pelotazo</title>
-  </programme>
-  <programme channel="Telemundo East US EPGpw" start="20261226063000 +0200" stop="20261226070000 +0200">
-    <title lang="zh">Caso cerrado</title>
-  </programme>
-  <programme channel="Telemundo East US EPGpw" start="20261226070000 +0200" stop="20261226080000 +0200">
-    <title lang="zh">Acércate a Rocío</title>
-  </programme>
-  <programme channel="Telemundo East US EPGpw" start="20261226080000 +0200" stop="20261226090000 +0200">
-    <title lang="zh">En casa con Telemundo</title>
-  </programme>
-  <programme channel="Telemundo East US EPGpw" start="20261226090000 +0200" stop="20261226100000 +0200">
-    <title lang="zh">En casa con Telemundo</title>
-  </programme>
-  <programme channel="Telemundo East US EPGpw" start="20261226100000 +0200" stop="20261226110000 +0200">
-    <title lang="zh">La mesa caliente</title>
-  </programme>
-  <programme channel="Telemundo East US EPGpw" start="20261226110000 +0200" stop="20261226113000 +0200">
-    <title lang="zh">Caso cerrado</title>
-  </programme>
-  <programme channel="Telemundo East US EPGpw" start="20261226113000 +0200" stop="20261226120000 +0200">
-    <title lang="zh">Noticias Telemundo en la noche</title>
-  </programme>
-  <programme channel="Telemundo East US EPGpw" start="20261226120000 +0200" stop="20261226123000 +0200">
-    <title lang="zh">Caso cerrado</title>
-  </programme>
-  <programme channel="Telemundo East US EPGpw" start="20261226123000 +0200" stop="20261226130000 +0200">
-    <title lang="zh">Programa pagado</title>
-  </programme>
-  <programme channel="Telemundo East US EPGpw" start="20261226130000 +0200" stop="20261226133000 +0200">
-    <title lang="zh">Muévete sin dolor ¿Rigidez? Solución desde la raíz</title>
-  </programme>
-  <programme channel="Telemundo East US EPGpw" start="20261226133000 +0200" stop="20261226140000 +0200">
-    <title lang="zh">Programa pagado</title>
-  </programme>
-  <programme channel="Telemundo East US EPGpw" start="20261226140000 +0200" stop="20261226143000 +0200">
-    <title lang="zh">Pequeños en la naturaleza</title>
-  </programme>
-  <programme channel="Telemundo East US EPGpw" start="20261226143000 +0200" stop="20261226150000 +0200">
-    <title lang="zh">Exploración planeta Tierra con Dylan Dreyer</title>
-  </programme>
-  <programme channel="Telemundo East US EPGpw" start="20261226150000 +0200" stop="20261226153000 +0200">
-    <title lang="zh">Harlem Globetrotters: Ganando con la comunidad</title>
-  </programme>
-  <programme channel="Telemundo East US EPGpw" start="20261226153000 +0200" stop="20261226160000 +0200">
-    <title lang="zh">Explorando Estados Unidos</title>
-  </programme>
-  <programme channel="Telemundo East US EPGpw" start="20261226160000 +0200" stop="20261226163000 +0200">
-    <title lang="zh">El reino animal de Mutual of Omaha: Protegiendo la naturaleza</title>
-  </programme>
-  <programme channel="Telemundo East US EPGpw" start="20261226163000 +0200" stop="20261226170000 +0200">
-    <title lang="zh">El reino animal de Mutual of Omaha: Protegiendo la naturaleza</title>
-  </programme>
-  <programme channel="Telemundo East US EPGpw" start="20261226170000 +0200" stop="20261226173000 +0200">
-    <title lang="zh">Planeta Tierra</title>
-  </programme>
-  <programme channel="Telemundo East US EPGpw" start="20261226173000 +0200" stop="20261226180000 +0200">
-    <title lang="zh">Mercy Ships</title>
-  </programme>
-  <programme channel="Telemundo East US EPGpw" start="20261226180000 +0200" stop="20261226203000 +0200">
-    <title lang="zh">Live: Fútbol Premier League</title>
-  </programme>
-  <programme channel="Telemundo East US EPGpw" start="20261226203000 +0200" stop="20261226230000 +0200">
-    <title lang="zh">Live: Fútbol Premier League</title>
-  </programme>
-  <programme channel="Telemundo East US EPGpw" start="20261226230000 +0200" stop="20261227000000 +0200">
-    <title lang="zh">Acércate a Rocío</title>
-  </programme>
-  <programme channel="Telemundo East US EPGpw" start="20261227000000 +0200" stop="20261228000000 +0200">
-    <title lang="zh">Caso cerrado</title>
-  </programme>
-  <channel id="Telemundo West US EPGpw">
-    <display-name lang="US">Telemundo West US EPGpw</display-name>
-    <icon src="" />
-  </channel>
-  <programme channel="Telemundo West US EPGpw" start="20261225000000 +0200" stop="20261225010000 +0200">
-    <title lang="zh">La mesa caliente</title>
-  </programme>
-  <programme channel="Telemundo West US EPGpw" start="20261225010000 +0200" stop="20261225020000 +0200">
-    <title lang="zh">Al rojo vivo</title>
-  </programme>
-  <programme channel="Telemundo West US EPGpw" start="20261225020000 +0200" stop="20261225030000 +0200">
-    <title lang="zh">En casa con Telemundo</title>
-  </programme>
-  <programme channel="Telemundo West US EPGpw" start="20261225030000 +0200" stop="20261225033000 +0200">
-    <title lang="zh">Noticias Telemundo mediodía</title>
-  </programme>
-  <programme channel="Telemundo West US EPGpw" start="20261225033000 +0200" stop="20261225040000 +0200">
-    <title lang="zh">Noticias Telemundo</title>
-  </programme>
-  <programme channel="Telemundo West US EPGpw" start="20261225040000 +0200" stop="20261225060000 +0200">
-    <title lang="zh">Exatlón Estados Unidos</title>
-  </programme>
-  <programme channel="Telemundo West US EPGpw" start="20261225060000 +0200" stop="20261225080000 +0200">
-    <title lang="zh">Home Alone</title>
-  </programme>
-  <programme channel="Telemundo West US EPGpw" start="20261225080000 +0200" stop="20261225083500 +0200">
-    <title lang="zh">Noticias Telemundo</title>
-  </programme>
-  <programme channel="Telemundo West US EPGpw" start="20261225083500 +0200" stop="20261225090000 +0200">
-    <title lang="zh">Noticias Telemundo en la noche</title>
-  </programme>
-  <programme channel="Telemundo West US EPGpw" start="20261225090000 +0200" stop="20261225110000 +0200">
-    <title lang="zh">Misa de Gallo</title>
-  </programme>
-  <programme channel="Telemundo West US EPGpw" start="20261225110000 +0200" stop="20261225120000 +0200">
-    <title lang="zh">Acércate a Rocío</title>
-  </programme>
-  <programme channel="Telemundo West US EPGpw" start="20261225120000 +0200" stop="20261225130000 +0200">
-    <title lang="zh">Live: Mensaje navideño del papa</title>
-  </programme>
-  <programme channel="Telemundo West US EPGpw" start="20261225130000 +0200" stop="20261225150000 +0200">
-    <title lang="zh">The Nativity Story</title>
-  </programme>
-  <programme channel="Telemundo West US EPGpw" start="20261225150000 +0200" stop="20261225160000 +0200">
-    <title lang="zh">Mensaje navideño del papa</title>
-  </programme>
-  <programme channel="Telemundo West US EPGpw" start="20261225160000 +0200" stop="20261225170000 +0200">
-    <title lang="zh">Noticias Telemundo AHORA</title>
-  </programme>
-  <programme channel="Telemundo West US EPGpw" start="20261225170000 +0200" stop="20261225203000 +0200">
-    <title lang="zh">Hoy día</title>
-  </programme>
-  <programme channel="Telemundo West US EPGpw" start="20261225203000 +0200" stop="20261225210000 +0200">
-    <title lang="zh">Reina de corazones</title>
-  </programme>
-  <programme channel="Telemundo West US EPGpw" start="20261225210000 +0200" stop="20261225213000 +0200">
-    <title lang="zh">Santa Diabla</title>
-  </programme>
-  <programme channel="Telemundo West US EPGpw" start="20261225213000 +0200" stop="20261225220000 +0200">
-    <title lang="zh">Noticias Telemundo mediodía</title>
-  </programme>
-  <programme channel="Telemundo West US EPGpw" start="20261225220000 +0200" stop="20261225230000 +0200">
-    <title lang="zh">En casa con Telemundo</title>
-  </programme>
-  <programme channel="Telemundo West US EPGpw" start="20261225230000 +0200" stop="20261226000000 +0200">
-    <title lang="zh">En casa con Telemundo</title>
-  </programme>
-  <programme channel="Telemundo West US EPGpw" start="20261226000000 +0200" stop="20261226010000 +0200">
-    <title lang="zh">La mesa caliente</title>
-  </programme>
-  <programme channel="Telemundo West US EPGpw" start="20261226010000 +0200" stop="20261226020000 +0200">
-    <title lang="zh">Al rojo vivo</title>
-  </programme>
-  <programme channel="Telemundo West US EPGpw" start="20261226020000 +0200" stop="20261226030000 +0200">
-    <title lang="zh">En casa con Telemundo</title>
-  </programme>
-  <programme channel="Telemundo West US EPGpw" start="20261226030000 +0200" stop="20261226033000 +0200">
-    <title lang="zh">Noticias Telemundo mediodía</title>
-  </programme>
-  <programme channel="Telemundo West US EPGpw" start="20261226033000 +0200" stop="20261226040000 +0200">
-    <title lang="zh">Noticias Telemundo</title>
-  </programme>
-  <programme channel="Telemundo West US EPGpw" start="20261226040000 +0200" stop="20261226060000 +0200">
-    <title lang="zh">Exatlón Estados Unidos</title>
-  </programme>
-  <programme channel="Telemundo West US EPGpw" start="20261226060000 +0200" stop="20261226080000 +0200">
-    <title lang="zh">Home Alone 2: Lost in New York</title>
-  </programme>
-  <programme channel="Telemundo West US EPGpw" start="20261226080000 +0200" stop="20261226083500 +0200">
-    <title lang="zh">Noticias Telemundo</title>
-  </programme>
-  <programme channel="Telemundo West US EPGpw" start="20261226083500 +0200" stop="20261226090000 +0200">
-    <title lang="zh">Noticias Telemundo en la noche</title>
-  </programme>
-  <programme channel="Telemundo West US EPGpw" start="20261226090000 +0200" stop="20261226093000 +0200">
-    <title lang="zh">El pelotazo</title>
-  </programme>
-  <programme channel="Telemundo West US EPGpw" start="20261226093000 +0200" stop="20261226100000 +0200">
-    <title lang="zh">Caso cerrado</title>
-  </programme>
-  <programme channel="Telemundo West US EPGpw" start="20261226100000 +0200" stop="20261226110000 +0200">
-    <title lang="zh">Acércate a Rocío</title>
-  </programme>
-  <programme channel="Telemundo West US EPGpw" start="20261226110000 +0200" stop="20261226120000 +0200">
-    <title lang="zh">En casa con Telemundo</title>
-  </programme>
-  <programme channel="Telemundo West US EPGpw" start="20261226120000 +0200" stop="20261226130000 +0200">
-    <title lang="zh">En casa con Telemundo</title>
-  </programme>
-  <programme channel="Telemundo West US EPGpw" start="20261226130000 +0200" stop="20261226140000 +0200">
-    <title lang="zh">La mesa caliente</title>
-  </programme>
-  <programme channel="Telemundo West US EPGpw" start="20261226140000 +0200" stop="20261226143000 +0200">
-    <title lang="zh">Caso cerrado</title>
-  </programme>
-  <programme channel="Telemundo West US EPGpw" start="20261226143000 +0200" stop="20261226150000 +0200">
-    <title lang="zh">Noticias Telemundo en la noche</title>
-  </programme>
-  <programme channel="Telemundo West US EPGpw" start="20261226150000 +0200" stop="20261226153000 +0200">
-    <title lang="zh">Pequeños en la naturaleza</title>
-  </programme>
-  <programme channel="Telemundo West US EPGpw" start="20261226153000 +0200" stop="20261226160000 +0200">
-    <title lang="zh">Exploración planeta Tierra con Dylan Dreyer</title>
-  </programme>
-  <programme channel="Telemundo West US EPGpw" start="20261226160000 +0200" stop="20261226163000 +0200">
-    <title lang="zh">Harlem Globetrotters: Ganando con la comunidad</title>
-  </programme>
-  <programme channel="Telemundo West US EPGpw" start="20261226163000 +0200" stop="20261226170000 +0200">
-    <title lang="zh">Explorando Estados Unidos</title>
-  </programme>
-  <programme channel="Telemundo West US EPGpw" start="20261226170000 +0200" stop="20261226173000 +0200">
-    <title lang="zh">El reino animal de Mutual of Omaha: Protegiendo la naturaleza</title>
-  </programme>
-  <programme channel="Telemundo West US EPGpw" start="20261226173000 +0200" stop="20261226180000 +0200">
-    <title lang="zh">El reino animal de Mutual of Omaha: Protegiendo la naturaleza</title>
-  </programme>
-  <programme channel="Telemundo West US EPGpw" start="20261226180000 +0200" stop="20261226203000 +0200">
-    <title lang="zh">Live: Fútbol Premier League</title>
-  </programme>
-  <programme channel="Telemundo West US EPGpw" start="20261226203000 +0200" stop="20261226230000 +0200">
-    <title lang="zh">Live: Fútbol Premier League</title>
-  </programme>
-  <programme channel="Telemundo West US EPGpw" start="20261226230000 +0200" stop="20261227000000 +0200">
-    <title lang="zh">Acércate a Rocío</title>
-  </programme>
-  <programme channel="Telemundo West US EPGpw" start="20261227000000 +0200" stop="20261228000000 +0200">
-    <title lang="zh">Acércate a Rocío</title>
   </programme>
 </tv>
