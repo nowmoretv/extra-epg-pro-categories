@@ -32,6 +32,14 @@
     <display-name>TV SLO 3 SI</display-name>
     <icon src="https://images.open-epg.com/6380.png" />
   </channel>
+  <channel id="News 24 AL">
+    <display-name>News 24 AL</display-name>
+    <icon src="https://images.open-epg.com/21848346.png" />
+  </channel>
+  <channel id="RTSH 1 AL">
+    <display-name>RTSH 1 AL</display-name>
+    <icon src="https://images.open-epg.com/65830.png" />
+  </channel>
   <channel id="BHT 1 HR">
     <display-name>BHT 1 HR</display-name>
     <icon src="https://images.open-epg.com/7341871.png" />
@@ -68,22 +76,6 @@
     <display-name>RTL HR</display-name>
     <icon src="https://images.open-epg.com/7342044.png" />
   </channel>
-  <channel id="News 24 AL">
-    <display-name>News 24 AL</display-name>
-    <icon src="https://images.open-epg.com/21848346.png" />
-  </channel>
-  <channel id="RTSH 1 AL">
-    <display-name>RTSH 1 AL</display-name>
-    <icon src="https://images.open-epg.com/65830.png" />
-  </channel>
-  <channel id="Alpha TV GR">
-    <display-name>Alpha TV GR</display-name>
-    <icon src="https://images.open-epg.com/10130237.png" />
-  </channel>
-  <channel id="Star Channel GR">
-    <display-name>Star Channel GR</display-name>
-    <icon src="https://images.open-epg.com/x2098.png" />
-  </channel>
   <channel id="Pervyj Kanal">
     <display-name>Pervyj Kanal</display-name>
     <icon src="https://images.open-epg.com/19495310.png" />
@@ -99,6 +91,14 @@
   <channel id="RT english">
     <display-name>RT english</display-name>
     <icon src="https://images.open-epg.com/5624414.png" />
+  </channel>
+  <channel id="Alpha TV GR">
+    <display-name>Alpha TV GR</display-name>
+    <icon src="https://images.open-epg.com/10130237.png" />
+  </channel>
+  <channel id="Star Channel GR">
+    <display-name>Star Channel GR</display-name>
+    <icon src="https://images.open-epg.com/x2098.png" />
   </channel>
   <programme start="20261227000000 +0000" stop="20261227003000 +0000" channel="News 24 AL">
     <title>Reportazh nga DW</title>
@@ -475,6 +475,9 @@
   <programme start="20261229001500 +0000" stop="20261229055500 +0000" channel="BHT 1 HR">
     <title>Kraj programa</title>
   </programme>
+  <programme start="20261229055500 +0000" stop="20261229090000 +0000" channel="BHT 1 HR">
+    <title>Jutro za sve</title>
+  </programme>
   <programme start="20261227055000 +0000" stop="20261227062500 +0000" channel="Federalna TV HR">
     <title>Dnevnik 2</title>
   </programme>
@@ -742,7 +745,7 @@
   <programme start="20261227085000 +0000" stop="20261227090000 +0000" channel="HRT 1 HR">
     <title>Biblija</title>
   </programme>
-  <programme start="20261227090000 +0000" stop="20261227100000 +0000" channel="HRT 1 HR">
+  <programme start="20261227090000 +0000" stop="20261227100500 +0000" channel="HRT 1 HR">
     <title>Misa</title>
   </programme>
   <programme start="20261227100000 +0000" stop="20261227100800 +0000" channel="HRT 1 HR">
@@ -1161,6 +1164,9 @@
   </programme>
   <programme start="20261229050000 +0000" stop="20261230000000 +0000" channel="HRT 2 HR">
     <title>Najljepši domovi Novog Zelanda</title>
+  </programme>
+  <programme start="20261229055000 +0000" stop="20261230000000 +0000" channel="HRT 2 HR">
+    <title>Božić Marcusa Wareinga</title>
   </programme>
   <programme start="20261227000200 +0000" stop="20261228000000 +0000" channel="HRT 3 HR">
     <title>Deset zapovijedi</title>
@@ -1585,334 +1591,337 @@
   <programme start="20261229053500 +0000" stop="20261230000000 +0000" channel="HRT 3 HR">
     <title>Psići u ophodnji</title>
   </programme>
-  <programme start="20261227000000 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261229055700 +0000" stop="20261230000000 +0000" channel="HRT 3 HR">
+    <title>Zabavljajmo se brojevima</title>
+  </programme>
+  <programme start="20261227000000 +0000" stop="20261227005300 +0000" channel="HRT 4 HR">
     <title>Dnevnik 2</title>
   </programme>
-  <programme start="20261227005300 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227005300 +0000" stop="20261227005400 +0000" channel="HRT 4 HR">
     <title>Vrijeme RH danas</title>
   </programme>
-  <programme start="20261227005400 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227005400 +0000" stop="20261227005500 +0000" channel="HRT 4 HR">
     <title>Vrijeme Europa danas</title>
   </programme>
-  <programme start="20261227005500 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227005500 +0000" stop="20261227005700 +0000" channel="HRT 4 HR">
     <title>Vrijeme Svijet danas</title>
   </programme>
-  <programme start="20261227005700 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227005700 +0000" stop="20261227010000 +0000" channel="HRT 4 HR">
     <title>Bez komentara</title>
   </programme>
-  <programme start="20261227010000 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227010000 +0000" stop="20261227012000 +0000" channel="HRT 4 HR">
     <title>Studio 4: Intervju</title>
   </programme>
-  <programme start="20261227012000 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227012000 +0000" stop="20261227013800 +0000" channel="HRT 4 HR">
     <title>Regionalni dnevnik</title>
   </programme>
-  <programme start="20261227013800 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227013800 +0000" stop="20261227014300 +0000" channel="HRT 4 HR">
     <title>Poslovne vijesti</title>
   </programme>
-  <programme start="20261227014300 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227014300 +0000" stop="20261227015300 +0000" channel="HRT 4 HR">
     <title>Vijesti flash</title>
   </programme>
-  <programme start="20261227015300 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227015300 +0000" stop="20261227020100 +0000" channel="HRT 4 HR">
     <title>Vijesti na engleskom jeziku</title>
   </programme>
-  <programme start="20261227020100 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227020100 +0000" stop="20261227020300 +0000" channel="HRT 4 HR">
     <title>Bez komentara</title>
   </programme>
-  <programme start="20261227020300 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227020300 +0000" stop="20261227021100 +0000" channel="HRT 4 HR">
     <title>Vijesti na španjolskom jeziku</title>
   </programme>
-  <programme start="20261227021100 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227021100 +0000" stop="20261227021300 +0000" channel="HRT 4 HR">
     <title>Bez komentara</title>
   </programme>
-  <programme start="20261227021300 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227021300 +0000" stop="20261227023300 +0000" channel="HRT 4 HR">
     <title>Studio 4: U fokusu</title>
   </programme>
-  <programme start="20261227023300 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227023300 +0000" stop="20261227023600 +0000" channel="HRT 4 HR">
     <title>#REPORTAŽE</title>
   </programme>
-  <programme start="20261227023600 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227023600 +0000" stop="20261227024000 +0000" channel="HRT 4 HR">
     <title>Bez komentara</title>
   </programme>
-  <programme start="20261227024000 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227024000 +0000" stop="20261227032500 +0000" channel="HRT 4 HR">
     <title>Pregled dana</title>
   </programme>
-  <programme start="20261227032500 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227032500 +0000" stop="20261227033500 +0000" channel="HRT 4 HR">
     <title>Vijesti flash</title>
   </programme>
-  <programme start="20261227033500 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227033500 +0000" stop="20261227040000 +0000" channel="HRT 4 HR">
     <title>Agenda: Svijet</title>
   </programme>
-  <programme start="20261227040000 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227040000 +0000" stop="20261227045300 +0000" channel="HRT 4 HR">
     <title>Dnevnik 2</title>
   </programme>
-  <programme start="20261227045300 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227045300 +0000" stop="20261227045400 +0000" channel="HRT 4 HR">
     <title>Vrijeme RH danas</title>
   </programme>
-  <programme start="20261227045400 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227045400 +0000" stop="20261227045500 +0000" channel="HRT 4 HR">
     <title>Vrijeme Europa danas</title>
   </programme>
-  <programme start="20261227045500 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227045500 +0000" stop="20261227045700 +0000" channel="HRT 4 HR">
     <title>Vrijeme Svijet danas</title>
   </programme>
-  <programme start="20261227045700 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227045700 +0000" stop="20261227050000 +0000" channel="HRT 4 HR">
     <title>Bez komentara</title>
   </programme>
-  <programme start="20261227050000 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227050000 +0000" stop="20261227050800 +0000" channel="HRT 4 HR">
     <title>Vijesti na španjolskom jeziku</title>
   </programme>
-  <programme start="20261227050800 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227050800 +0000" stop="20261227051000 +0000" channel="HRT 4 HR">
     <title>Bez komentara</title>
   </programme>
-  <programme start="20261227051000 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227051000 +0000" stop="20261227051800 +0000" channel="HRT 4 HR">
     <title>Vijesti na engleskom jeziku</title>
   </programme>
-  <programme start="20261227051800 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227051800 +0000" stop="20261227052000 +0000" channel="HRT 4 HR">
     <title>Bez komentara</title>
   </programme>
-  <programme start="20261227052000 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227052000 +0000" stop="20261227052600 +0000" channel="HRT 4 HR">
     <title>Studio 4: Znanost</title>
   </programme>
-  <programme start="20261227052600 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227052600 +0000" stop="20261227052800 +0000" channel="HRT 4 HR">
     <title>Bez komentara</title>
   </programme>
-  <programme start="20261227052800 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227052800 +0000" stop="20261227055400 +0000" channel="HRT 4 HR">
     <title>DW: U dobroj formi</title>
   </programme>
-  <programme start="20261227055400 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227055400 +0000" stop="20261227060000 +0000" channel="HRT 4 HR">
     <title>Bez komentara</title>
   </programme>
-  <programme start="20261227060000 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227060000 +0000" stop="20261227061000 +0000" channel="HRT 4 HR">
     <title>Vijesti flash</title>
   </programme>
-  <programme start="20261227061000 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227061000 +0000" stop="20261227061500 +0000" channel="HRT 4 HR">
     <title>Poslovne vijesti</title>
   </programme>
-  <programme start="20261227061500 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227061500 +0000" stop="20261227061800 +0000" channel="HRT 4 HR">
     <title>#REPORTAŽE</title>
   </programme>
-  <programme start="20261227061800 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227061800 +0000" stop="20261227062200 +0000" channel="HRT 4 HR">
     <title>Bez komentara</title>
   </programme>
-  <programme start="20261227062200 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227062200 +0000" stop="20261227062300 +0000" channel="HRT 4 HR">
     <title>Vrijeme RH danas</title>
   </programme>
-  <programme start="20261227062300 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227062300 +0000" stop="20261227062500 +0000" channel="HRT 4 HR">
     <title>Vrijeme Europa danas</title>
   </programme>
-  <programme start="20261227062500 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227062500 +0000" stop="20261227062700 +0000" channel="HRT 4 HR">
     <title>Vrijeme Svijet danas</title>
   </programme>
-  <programme start="20261227062700 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227062700 +0000" stop="20261227062900 +0000" channel="HRT 4 HR">
     <title>HRT100 Vremeplov</title>
   </programme>
-  <programme start="20261227062900 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227062900 +0000" stop="20261227065600 +0000" channel="HRT 4 HR">
     <title>Treća dob</title>
   </programme>
-  <programme start="20261227065600 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227065600 +0000" stop="20261227070000 +0000" channel="HRT 4 HR">
     <title>Bez komentara</title>
   </programme>
-  <programme start="20261227070000 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227070000 +0000" stop="20261227073000 +0000" channel="HRT 4 HR">
     <title>Vijesti</title>
   </programme>
-  <programme start="20261227073000 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227073000 +0000" stop="20261227073100 +0000" channel="HRT 4 HR">
     <title>Vrijeme RH danas</title>
   </programme>
-  <programme start="20261227073100 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227073100 +0000" stop="20261227073300 +0000" channel="HRT 4 HR">
     <title>Vrijeme Europa danas</title>
   </programme>
-  <programme start="20261227073300 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227073300 +0000" stop="20261227073500 +0000" channel="HRT 4 HR">
     <title>Vrijeme Svijet danas</title>
   </programme>
-  <programme start="20261227073500 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227073500 +0000" stop="20261227075500 +0000" channel="HRT 4 HR">
     <title>Studio 4</title>
   </programme>
-  <programme start="20261227075500 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227075500 +0000" stop="20261227080000 +0000" channel="HRT 4 HR">
     <title>Bez komentara</title>
   </programme>
-  <programme start="20261227080000 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227080000 +0000" stop="20261227083000 +0000" channel="HRT 4 HR">
     <title>Vijesti</title>
   </programme>
-  <programme start="20261227083000 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227083000 +0000" stop="20261227083100 +0000" channel="HRT 4 HR">
     <title>Vrijeme RH danas</title>
   </programme>
-  <programme start="20261227083100 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227083100 +0000" stop="20261227083300 +0000" channel="HRT 4 HR">
     <title>Vrijeme Europa danas</title>
   </programme>
-  <programme start="20261227083300 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227083300 +0000" stop="20261227083500 +0000" channel="HRT 4 HR">
     <title>Vrijeme Svijet danas</title>
   </programme>
-  <programme start="20261227083500 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227083500 +0000" stop="20261227085500 +0000" channel="HRT 4 HR">
     <title>Studio 4</title>
   </programme>
-  <programme start="20261227085500 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227085500 +0000" stop="20261227090000 +0000" channel="HRT 4 HR">
     <title>Bez komentara</title>
   </programme>
-  <programme start="20261227090000 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227090000 +0000" stop="20261227093000 +0000" channel="HRT 4 HR">
     <title>Vijesti</title>
   </programme>
-  <programme start="20261227093000 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227093000 +0000" stop="20261227093100 +0000" channel="HRT 4 HR">
     <title>Vrijeme RH danas</title>
   </programme>
-  <programme start="20261227093100 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227093100 +0000" stop="20261227093300 +0000" channel="HRT 4 HR">
     <title>Vrijeme Europa danas</title>
   </programme>
-  <programme start="20261227093300 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227093300 +0000" stop="20261227093500 +0000" channel="HRT 4 HR">
     <title>Vrijeme Svijet danas</title>
   </programme>
-  <programme start="20261227093500 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227093500 +0000" stop="20261227094500 +0000" channel="HRT 4 HR">
     <title>Studio 4: Sport</title>
   </programme>
-  <programme start="20261227094500 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227094500 +0000" stop="20261227095000 +0000" channel="HRT 4 HR">
     <title>Poslovne vijesti</title>
   </programme>
-  <programme start="20261227095000 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227095000 +0000" stop="20261227095600 +0000" channel="HRT 4 HR">
     <title>Studio 4: Znanost</title>
   </programme>
-  <programme start="20261227095600 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227095600 +0000" stop="20261227100000 +0000" channel="HRT 4 HR">
     <title>Bez komentara</title>
   </programme>
-  <programme start="20261227100000 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227100000 +0000" stop="20261227103000 +0000" channel="HRT 4 HR">
     <title>Vijesti</title>
   </programme>
-  <programme start="20261227103000 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227103000 +0000" stop="20261227103100 +0000" channel="HRT 4 HR">
     <title>Vrijeme RH danas</title>
   </programme>
-  <programme start="20261227103100 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227103100 +0000" stop="20261227103300 +0000" channel="HRT 4 HR">
     <title>Vrijeme Europa danas</title>
   </programme>
-  <programme start="20261227103300 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227103300 +0000" stop="20261227103500 +0000" channel="HRT 4 HR">
     <title>Vrijeme Svijet danas</title>
   </programme>
-  <programme start="20261227103500 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227103500 +0000" stop="20261227105500 +0000" channel="HRT 4 HR">
     <title>Studio 4</title>
   </programme>
-  <programme start="20261227105500 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227105500 +0000" stop="20261227110000 +0000" channel="HRT 4 HR">
     <title>Bez komentara</title>
   </programme>
-  <programme start="20261227110000 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227110000 +0000" stop="20261227111500 +0000" channel="HRT 4 HR">
     <title>Dnevnik 1</title>
   </programme>
-  <programme start="20261227111500 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227111500 +0000" stop="20261227111600 +0000" channel="HRT 4 HR">
     <title>Vrijeme RH danas</title>
   </programme>
-  <programme start="20261227111600 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227111600 +0000" stop="20261227111800 +0000" channel="HRT 4 HR">
     <title>Vrijeme Europa danas</title>
   </programme>
-  <programme start="20261227111800 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227111800 +0000" stop="20261227112000 +0000" channel="HRT 4 HR">
     <title>Vrijeme Svijet danas</title>
   </programme>
-  <programme start="20261227112000 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227112000 +0000" stop="20261227113000 +0000" channel="HRT 4 HR">
     <title>Studio 4: Kultura</title>
   </programme>
-  <programme start="20261227113000 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227113000 +0000" stop="20261227115500 +0000" channel="HRT 4 HR">
     <title>Studio 4</title>
   </programme>
-  <programme start="20261227115500 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227115500 +0000" stop="20261227120000 +0000" channel="HRT 4 HR">
     <title>Bez komentara</title>
   </programme>
-  <programme start="20261227120000 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227120000 +0000" stop="20261227123000 +0000" channel="HRT 4 HR">
     <title>Vijesti</title>
   </programme>
-  <programme start="20261227123000 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227123000 +0000" stop="20261227123100 +0000" channel="HRT 4 HR">
     <title>Vrijeme RH danas</title>
   </programme>
-  <programme start="20261227123100 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227123100 +0000" stop="20261227123300 +0000" channel="HRT 4 HR">
     <title>Vrijeme Europa danas</title>
   </programme>
-  <programme start="20261227123300 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227123300 +0000" stop="20261227123500 +0000" channel="HRT 4 HR">
     <title>Vrijeme Svijet danas</title>
   </programme>
-  <programme start="20261227123500 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227123500 +0000" stop="20261227125500 +0000" channel="HRT 4 HR">
     <title>Studio 4</title>
   </programme>
-  <programme start="20261227125500 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227125500 +0000" stop="20261227130000 +0000" channel="HRT 4 HR">
     <title>Bez komentara</title>
   </programme>
-  <programme start="20261227130000 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227130000 +0000" stop="20261227133000 +0000" channel="HRT 4 HR">
     <title>Vijesti</title>
   </programme>
-  <programme start="20261227133000 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227133000 +0000" stop="20261227133100 +0000" channel="HRT 4 HR">
     <title>Vrijeme RH danas</title>
   </programme>
-  <programme start="20261227133100 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227133100 +0000" stop="20261227133300 +0000" channel="HRT 4 HR">
     <title>Vrijeme Europa danas</title>
   </programme>
-  <programme start="20261227133300 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227133300 +0000" stop="20261227133500 +0000" channel="HRT 4 HR">
     <title>Vrijeme Svijet danas</title>
   </programme>
-  <programme start="20261227133500 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227133500 +0000" stop="20261227135500 +0000" channel="HRT 4 HR">
     <title>Studio 4</title>
   </programme>
-  <programme start="20261227135500 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227135500 +0000" stop="20261227140000 +0000" channel="HRT 4 HR">
     <title>Bez komentara</title>
   </programme>
-  <programme start="20261227140000 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227140000 +0000" stop="20261227143000 +0000" channel="HRT 4 HR">
     <title>Vijesti</title>
   </programme>
-  <programme start="20261227143000 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227143000 +0000" stop="20261227143100 +0000" channel="HRT 4 HR">
     <title>Vrijeme RH danas</title>
   </programme>
-  <programme start="20261227143100 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227143100 +0000" stop="20261227143300 +0000" channel="HRT 4 HR">
     <title>Vrijeme Europa danas</title>
   </programme>
-  <programme start="20261227143300 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227143300 +0000" stop="20261227143500 +0000" channel="HRT 4 HR">
     <title>Vrijeme Svijet danas</title>
   </programme>
-  <programme start="20261227143500 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227143500 +0000" stop="20261227150000 +0000" channel="HRT 4 HR">
     <title>Studio 4: U fokusu</title>
   </programme>
-  <programme start="20261227150000 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227150000 +0000" stop="20261227151500 +0000" channel="HRT 4 HR">
     <title>Vijesti</title>
   </programme>
-  <programme start="20261227151500 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227151500 +0000" stop="20261227152500 +0000" channel="HRT 4 HR">
     <title>Studio 4: Sport</title>
   </programme>
-  <programme start="20261227152500 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227152500 +0000" stop="20261227155000 +0000" channel="HRT 4 HR">
     <title>Potrošački kod</title>
   </programme>
-  <programme start="20261227155000 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227155000 +0000" stop="20261227163600 +0000" channel="HRT 4 HR">
     <title>Prizma – multinacionalni magazin</title>
   </programme>
-  <programme start="20261227163600 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227163600 +0000" stop="20261227170200 +0000" channel="HRT 4 HR">
     <title>Global 3000</title>
   </programme>
-  <programme start="20261227170200 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227170200 +0000" stop="20261227175300 +0000" channel="HRT 4 HR">
     <title>Romano Bolković – 1 na 1</title>
   </programme>
-  <programme start="20261227175300 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227175300 +0000" stop="20261227175400 +0000" channel="HRT 4 HR">
     <title>Vrijeme RH sutra</title>
   </programme>
-  <programme start="20261227175400 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227175400 +0000" stop="20261227175600 +0000" channel="HRT 4 HR">
     <title>Vrijeme Europa sutra</title>
   </programme>
-  <programme start="20261227175600 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227175600 +0000" stop="20261227180000 +0000" channel="HRT 4 HR">
     <title>Vrijeme Svijet sutra</title>
   </programme>
-  <programme start="20261227180000 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227180000 +0000" stop="20261227185300 +0000" channel="HRT 4 HR">
     <title>Dnevnik 2</title>
   </programme>
-  <programme start="20261227185300 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227185300 +0000" stop="20261227185400 +0000" channel="HRT 4 HR">
     <title>Vrijeme RH sutra</title>
   </programme>
-  <programme start="20261227185400 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227185400 +0000" stop="20261227185500 +0000" channel="HRT 4 HR">
     <title>Vrijeme Europa sutra</title>
   </programme>
-  <programme start="20261227185500 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227185500 +0000" stop="20261227185900 +0000" channel="HRT 4 HR">
     <title>Vrijeme Svijet sutra</title>
   </programme>
-  <programme start="20261227185900 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227185900 +0000" stop="20261227190000 +0000" channel="HRT 4 HR">
     <title>HAK – promet info</title>
   </programme>
-  <programme start="20261227190000 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227190000 +0000" stop="20261227200000 +0000" channel="HRT 4 HR">
     <title>Nedjeljom u 2</title>
   </programme>
-  <programme start="20261227200000 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227200000 +0000" stop="20261227204500 +0000" channel="HRT 4 HR">
     <title>Pregled dana</title>
   </programme>
-  <programme start="20261227204500 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227204500 +0000" stop="20261227211200 +0000" channel="HRT 4 HR">
     <title>Agenda: Svijet</title>
   </programme>
-  <programme start="20261227211200 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
+  <programme start="20261227211200 +0000" stop="20261227212900 +0000" channel="HRT 4 HR">
     <title>Manjinski mozaik</title>
   </programme>
   <programme start="20261227211300 +0000" stop="20261228000000 +0000" channel="HRT 4 HR">
@@ -3224,6 +3233,9 @@
     <title>Chicago P.D. 11</title>
   </programme>
   <programme start="20261229053000 +0000" stop="20261229055000 +0000" channel="Star Channel GR">
+    <title>Brooklyn Nine-Nine</title>
+  </programme>
+  <programme start="20261229055000 +0000" stop="20261229061000 +0000" channel="Star Channel GR">
     <title>Brooklyn Nine-Nine</title>
   </programme>
   <programme start="20261227000000 +0000" stop="20261227004000 +0000" channel="Pervyj Kanal">
@@ -4699,6 +4711,27 @@
   <programme start="20261227190000 +0000" stop="20261227200000 +0000" channel="1Plus1 Marafon">
     <title>Єдині новини. Телемарафон.</title>
   </programme>
+  <programme start="20261227200000 +0000" stop="20261227210000 +0000" channel="1Plus1 Marafon">
+    <title>Єдині новини. Телемарафон.</title>
+  </programme>
+  <programme start="20261227210000 +0000" stop="20261227220000 +0000" channel="1Plus1 Marafon">
+    <title>Єдині новини. Телемарафон.</title>
+  </programme>
+  <programme start="20261227220000 +0000" stop="20261227230000 +0000" channel="1Plus1 Marafon">
+    <title>Єдині новини. Телемарафон.</title>
+  </programme>
+  <programme start="20261227230000 +0000" stop="20261228000000 +0000" channel="1Plus1 Marafon">
+    <title>Єдині новини. Телемарафон.</title>
+  </programme>
+  <programme start="20261228000000 +0000" stop="20261228010000 +0000" channel="1Plus1 Marafon">
+    <title>Єдині новини. Телемарафон.</title>
+  </programme>
+  <programme start="20261228010000 +0000" stop="20261228020000 +0000" channel="1Plus1 Marafon">
+    <title>Єдині новини. Телемарафон.</title>
+  </programme>
+  <programme start="20261228020000 +0000" stop="20261228030000 +0000" channel="1Plus1 Marafon">
+    <title>Єдині новини. Телемарафон.</title>
+  </programme>
   <programme start="20261227000000 +0000" stop="20261227003500 +0000" channel="5 Kanal UA">
     <title>Час новин</title>
   </programme>
@@ -4800,6 +4833,159 @@
   </programme>
   <programme start="20261227200000 +0000" stop="20261227203500 +0000" channel="5 Kanal UA">
     <title>Час новин</title>
+  </programme>
+  <programme start="20261227203500 +0000" stop="20261227210500 +0000" channel="5 Kanal UA">
+    <title>Незламна країна</title>
+  </programme>
+  <programme start="20261227210500 +0000" stop="20261227213500 +0000" channel="5 Kanal UA">
+    <title>Час новин</title>
+  </programme>
+  <programme start="20261227213500 +0000" stop="20261227221500 +0000" channel="5 Kanal UA">
+    <title>Незламна країна</title>
+  </programme>
+  <programme start="20261227221500 +0000" stop="20261227230000 +0000" channel="5 Kanal UA">
+    <title>Незламна країна</title>
+  </programme>
+  <programme start="20261227230000 +0000" stop="20261228000000 +0000" channel="5 Kanal UA">
+    <title>Дайджест</title>
+  </programme>
+  <programme start="20261228000000 +0000" stop="20261228003500 +0000" channel="5 Kanal UA">
+    <title>Час новин</title>
+  </programme>
+  <programme start="20261228003500 +0000" stop="20261228011500 +0000" channel="5 Kanal UA">
+    <title>Незламна країна</title>
+  </programme>
+  <programme start="20261228011500 +0000" stop="20261228030000 +0000" channel="5 Kanal UA">
+    <title>Незламна країна</title>
+  </programme>
+  <programme start="20261228030000 +0000" stop="20261228033500 +0000" channel="5 Kanal UA">
+    <title>Час новин. Підсумки дня</title>
+  </programme>
+  <programme start="20261228033500 +0000" stop="20261228041500 +0000" channel="5 Kanal UA">
+    <title>Незламна країна</title>
+  </programme>
+  <programme start="20261228041500 +0000" stop="20261228050000 +0000" channel="5 Kanal UA">
+    <title>Ми не вдома</title>
+  </programme>
+  <programme start="20261228050000 +0000" stop="20261228054000 +0000" channel="5 Kanal UA">
+    <title>Час новин. Підсумки дня</title>
+  </programme>
+  <programme start="20261228054000 +0000" stop="20261228060000 +0000" channel="5 Kanal UA">
+    <title>Час інтерв'ю</title>
+  </programme>
+  <programme start="20261228060000 +0000" stop="20261228060100 +0000" channel="5 Kanal UA">
+    <title>Хвилина мовчання</title>
+  </programme>
+  <programme start="20261228060100 +0000" stop="20261228063000 +0000" channel="5 Kanal UA">
+    <title>Час новин</title>
+  </programme>
+  <programme start="20261228063000 +0000" stop="20261228074500 +0000" channel="5 Kanal UA">
+    <title>Незламна країна</title>
+  </programme>
+  <programme start="20261228074500 +0000" stop="20261228080000 +0000" channel="5 Kanal UA">
+    <title>Військові професії. На лінії вогню</title>
+  </programme>
+  <programme start="20261228080000 +0000" stop="20261228090000 +0000" channel="5 Kanal UA">
+    <title>Я не можу не спитати</title>
+  </programme>
+  <programme start="20261228090000 +0000" stop="20261228092500 +0000" channel="5 Kanal UA">
+    <title>Час новин</title>
+  </programme>
+  <programme start="20261228092500 +0000" stop="20261228104000 +0000" channel="5 Kanal UA">
+    <title>Машина часу</title>
+  </programme>
+  <programme start="20261228104000 +0000" stop="20261228110000 +0000" channel="5 Kanal UA">
+    <title>Не ведіться</title>
+  </programme>
+  <programme start="20261228110000 +0000" stop="20261228114000 +0000" channel="5 Kanal UA">
+    <title>Час інтерв'ю</title>
+  </programme>
+  <programme start="20261228114000 +0000" stop="20261228120000 +0000" channel="5 Kanal UA">
+    <title>Телемагазин</title>
+  </programme>
+  <programme start="20261228120000 +0000" stop="20261228122000 +0000" channel="5 Kanal UA">
+    <title>Час новин</title>
+  </programme>
+  <programme start="20261228122000 +0000" stop="20261228133000 +0000" channel="5 Kanal UA">
+    <title>Незламна країна</title>
+  </programme>
+  <programme start="20261228133000 +0000" stop="20261228140000 +0000" channel="5 Kanal UA">
+    <title>Серед нас</title>
+  </programme>
+  <programme start="20261228140000 +0000" stop="20261228142000 +0000" channel="5 Kanal UA">
+    <title>Я не можу не спитати</title>
+  </programme>
+  <programme start="20261228142000 +0000" stop="20261228150000 +0000" channel="5 Kanal UA">
+    <title>Фокус на Європі</title>
+  </programme>
+  <programme start="20261228150000 +0000" stop="20261228152500 +0000" channel="5 Kanal UA">
+    <title>Час новин</title>
+  </programme>
+  <programme start="20261228152500 +0000" stop="20261228160000 +0000" channel="5 Kanal UA">
+    <title>Незламна країна</title>
+  </programme>
+  <programme start="20261228160000 +0000" stop="20261228163500 +0000" channel="5 Kanal UA">
+    <title>Незламна країна</title>
+  </programme>
+  <programme start="20261228163500 +0000" stop="20261228170000 +0000" channel="5 Kanal UA">
+    <title>Д/с Новий код</title>
+  </programme>
+  <programme start="20261228170000 +0000" stop="20261228174500 +0000" channel="5 Kanal UA">
+    <title>Час новин</title>
+  </programme>
+  <programme start="20261228174500 +0000" stop="20261228180000 +0000" channel="5 Kanal UA">
+    <title>Не ведіться</title>
+  </programme>
+  <programme start="20261228180000 +0000" stop="20261228184500 +0000" channel="5 Kanal UA">
+    <title>Час новин</title>
+  </programme>
+  <programme start="20261228184500 +0000" stop="20261228190000 +0000" channel="5 Kanal UA">
+    <title>Д/ф По суті</title>
+  </programme>
+  <programme start="20261228190000 +0000" stop="20261228194500 +0000" channel="5 Kanal UA">
+    <title>Фокус на Європі</title>
+  </programme>
+  <programme start="20261228194500 +0000" stop="20261228200000 +0000" channel="5 Kanal UA">
+    <title>Новини BBC</title>
+  </programme>
+  <programme start="20261228200000 +0000" stop="20261228204500 +0000" channel="5 Kanal UA">
+    <title>Час новин. Підсумки дня</title>
+  </programme>
+  <programme start="20261228204500 +0000" stop="20261228210000 +0000" channel="5 Kanal UA">
+    <title>Військові професії. На лінії вогню</title>
+  </programme>
+  <programme start="20261228210000 +0000" stop="20261228214000 +0000" channel="5 Kanal UA">
+    <title>Час новин</title>
+  </programme>
+  <programme start="20261228214000 +0000" stop="20261228225000 +0000" channel="5 Kanal UA">
+    <title>Незламна країна</title>
+  </programme>
+  <programme start="20261228225000 +0000" stop="20261229000000 +0000" channel="5 Kanal UA">
+    <title>Незламна країна</title>
+  </programme>
+  <programme start="20261229000000 +0000" stop="20261229004000 +0000" channel="5 Kanal UA">
+    <title>Час новин</title>
+  </programme>
+  <programme start="20261229004000 +0000" stop="20261229015000 +0000" channel="5 Kanal UA">
+    <title>Незламна країна</title>
+  </programme>
+  <programme start="20261229015000 +0000" stop="20261229030000 +0000" channel="5 Kanal UA">
+    <title>Незламна країна</title>
+  </programme>
+  <programme start="20261229030000 +0000" stop="20261229034000 +0000" channel="5 Kanal UA">
+    <title>Час новин. Підсумки дня</title>
+  </programme>
+  <programme start="20261229034000 +0000" stop="20261229041000 +0000" channel="5 Kanal UA">
+    <title>Незламна країна</title>
+  </programme>
+  <programme start="20261229041000 +0000" stop="20261229050000 +0000" channel="5 Kanal UA">
+    <title>Ми не вдома</title>
+  </programme>
+  <programme start="20261229050000 +0000" stop="20261229054000 +0000" channel="5 Kanal UA">
+    <title>Час новин. Підсумки дня</title>
+  </programme>
+  <programme start="20261229054000 +0000" stop="20261229060000 +0000" channel="5 Kanal UA">
+    <title>Не ведіться</title>
   </programme>
   <programme start="20261227000000 +0000" stop="20261227010000 +0000" channel="Espreso TV UA">
     <title>Київ сьогодні</title>
@@ -4945,13 +5131,13 @@
   <programme start="20261227150000 +0000" stop="20261227151500 +0000" channel="Pershyi UA">
     <title>Суспільне Новини. Наживо.</title>
   </programme>
-  <programme start="20261227151500 +0000" stop="20261227170000 +0000" channel="Pershyi UA">
+  <programme start="20261227151500 +0000" stop="20261227160000 +0000" channel="Pershyi UA">
     <title>Суспільне Студія. Інформаційний проєкт. Наживо.</title>
   </programme>
-  <programme start="20261227170000 +0000" stop="20261227171500 +0000" channel="Pershyi UA">
+  <programme start="20261227160000 +0000" stop="20261227161500 +0000" channel="Pershyi UA">
     <title>Суспільне Новини. Наживо.</title>
   </programme>
-  <programme start="20261227171500 +0000" stop="20261227180000 +0000" channel="Pershyi UA">
+  <programme start="20261227161500 +0000" stop="20261227180000 +0000" channel="Pershyi UA">
     <title>Суспільне Студія. Інформаційний проєкт. Наживо.</title>
   </programme>
   <programme start="20261227180000 +0000" stop="20261227183000 +0000" channel="Pershyi UA">
@@ -4962,5 +5148,20 @@
   </programme>
   <programme start="20261227195000 +0000" stop="20261227204500 +0000" channel="Pershyi UA">
     <title>Прем'єра. Д/ф Убивці Третього рейху.</title>
+  </programme>
+  <programme start="20261227204500 +0000" stop="20261227213000 +0000" channel="Pershyi UA">
+    <title>Д/ф Офіційне пограбування.</title>
+  </programme>
+  <programme start="20261227213000 +0000" stop="20261227220000 +0000" channel="Pershyi UA">
+    <title>Суспільне Новини.</title>
+  </programme>
+  <programme start="20261227220000 +0000" stop="20261227221500 +0000" channel="Pershyi UA">
+    <title>Суспільне Спорт.</title>
+  </programme>
+  <programme start="20261227221500 +0000" stop="20261228021500 +0000" channel="Pershyi UA">
+    <title>Суспільне Студія. Інформаційний проєкт.</title>
+  </programme>
+  <programme start="20261228021500 +0000" stop="20261228024500 +0000" channel="Pershyi UA">
+    <title>Суспільне Новини.</title>
   </programme>
 </tv>

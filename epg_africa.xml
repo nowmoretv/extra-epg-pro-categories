@@ -1,5 +1,9 @@
 <?xml version='1.0' encoding='utf-8'?>
 <tv generator_info_name="EPG - Africa">
+  <channel id="Africanews">
+    <display-name>Africanews</display-name>
+    <icon src="https://images.open-epg.com/26333330.png" />
+  </channel>
   <channel id="Al Masriyah">
     <display-name>Al Masriyah</display-name>
     <icon src="https://images.open-epg.com/28008029.png" />
@@ -7,10 +11,6 @@
   <channel id="Medi1TV Afrique">
     <display-name>Medi1TV Afrique</display-name>
     <icon src="https://images.open-epg.com/19984670.png" />
-  </channel>
-  <channel id="Africanews">
-    <display-name>Africanews</display-name>
-    <icon src="https://images.open-epg.com/26333330.png" />
   </channel>
   <programme start="20261227000000 +0000" stop="20261227003000 +0000" channel="Africanews">
     <title>Africanews</title>
@@ -452,5 +452,14 @@
   </programme>
   <programme start="20261228233000 +0000" stop="20261229010000 +0000" channel="Al Masriyah">
     <title>Sons Of The Sun</title>
+  </programme>
+  <programme start="20261229010000 +0000" stop="20261229030000 +0000" channel="Al Masriyah">
+    <title>Al Hayat Today</title>
+  </programme>
+  <programme start="20261229030000 +0000" stop="20261229040000 +0000" channel="Al Masriyah">
+    <title>Kitchen Of Al Hayat</title>
+  </programme>
+  <programme start="20261229040000 +0000" stop="20261229060000 +0000" channel="Al Masriyah">
+    <title>4 Sherif Street</title>
   </programme>
 </tv>
