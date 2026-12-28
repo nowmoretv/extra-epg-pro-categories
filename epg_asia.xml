@@ -1,5 +1,9 @@
 <?xml version='1.0' encoding='utf-8'?>
 <tv generator_info_name="EPG - Asia">
+  <channel id="Al Jazeera arabic">
+    <display-name>Al Jazeera arabic</display-name>
+    <icon src="https://images.open-epg.com/12947.png" />
+  </channel>
   <channel id="Arirang TV">
     <display-name>Arirang TV</display-name>
     <icon src="https://images.open-epg.com/x2203.png" />
@@ -12,13 +16,13 @@
     <display-name>CCTV13</display-name>
     <icon src="https://images.open-epg.com/30943.png" />
   </channel>
-  <channel id="Metro TV ID">
-    <display-name>Metro TV ID</display-name>
-    <icon src="https://images.open-epg.com/x1303.png" />
-  </channel>
   <channel id="NDTV 24x7">
     <display-name>NDTV 24x7</display-name>
     <icon src="https://images.open-epg.com/16466271.png" />
+  </channel>
+  <channel id="Metro TV ID">
+    <display-name>Metro TV ID</display-name>
+    <icon src="https://images.open-epg.com/x1303.png" />
   </channel>
   <channel id="Al Jazeera english">
     <display-name>Al Jazeera english</display-name>
@@ -44,10 +48,276 @@
     <display-name>NHK World Japan</display-name>
     <icon src="https://images.open-epg.com/19984695.png" />
   </channel>
-  <channel id="Al Jazeera arabic">
-    <display-name>Al Jazeera arabic</display-name>
-    <icon src="https://images.open-epg.com/12947.png" />
-  </channel>
+  <programme start="20261228000000 +0000" stop="20261228005500 +0000" channel="CCTV13">
+    <title> 朝闻天下</title>
+  </programme>
+  <programme start="20261228005500 +0000" stop="20261228010000 +0000" channel="CCTV13">
+    <title> 天气预报</title>
+  </programme>
+  <programme start="20261228010000 +0000" stop="20261228020000 +0000" channel="CCTV13">
+    <title> 新闻直播间</title>
+  </programme>
+  <programme start="20261228020000 +0000" stop="20261228025800 +0000" channel="CCTV13">
+    <title> 新闻直播间</title>
+  </programme>
+  <programme start="20261228025800 +0000" stop="20261228030000 +0000" channel="CCTV13">
+    <title> 全国主要城市天气预报</title>
+  </programme>
+  <programme start="20261228030000 +0000" stop="20261228040000 +0000" channel="CCTV13">
+    <title> 新闻直播间</title>
+  </programme>
+  <programme start="20261228040000 +0000" stop="20261228043400 +0000" channel="CCTV13">
+    <title> 新闻30分</title>
+  </programme>
+  <programme start="20261228043400 +0000" stop="20261228050000 +0000" channel="CCTV13">
+    <title> 法治在线</title>
+  </programme>
+  <programme start="20261228050000 +0000" stop="20261228060000 +0000" channel="CCTV13">
+    <title> 新闻直播间</title>
+  </programme>
+  <programme start="20261228060000 +0000" stop="20261228061200 +0000" channel="CCTV13">
+    <title> 新闻直播间</title>
+  </programme>
+  <programme start="20261228061200 +0000" stop="20261228065800 +0000" channel="CCTV13">
+    <title> 面对面</title>
+  </programme>
+  <programme start="20261228065800 +0000" stop="20261228070000 +0000" channel="CCTV13">
+    <title> 全国主要城市天气预报</title>
+  </programme>
+  <programme start="20261228070000 +0000" stop="20261228080000 +0000" channel="CCTV13">
+    <title> 新闻直播间</title>
+  </programme>
+  <programme start="20261228080000 +0000" stop="20261228085800 +0000" channel="CCTV13">
+    <title> 新闻直播间</title>
+  </programme>
+  <programme start="20261228085800 +0000" stop="20261228090000 +0000" channel="CCTV13">
+    <title> 全国主要城市天气预报</title>
+  </programme>
+  <programme start="20261228090000 +0000" stop="20261228100000 +0000" channel="CCTV13">
+    <title> 新闻直播间</title>
+  </programme>
+  <programme start="20261228100000 +0000" stop="20261228110000 +0000" channel="CCTV13">
+    <title> 共同关注</title>
+  </programme>
+  <programme start="20261228110000 +0000" stop="20261228113200 +0000" channel="CCTV13">
+    <title> 新闻联播</title>
+  </programme>
+  <programme start="20261228113200 +0000" stop="20261228114000 +0000" channel="CCTV13">
+    <title> 天气预报</title>
+  </programme>
+  <programme start="20261228114000 +0000" stop="20261228120000 +0000" channel="CCTV13">
+    <title> 焦点访谈</title>
+  </programme>
+  <programme start="20261228120000 +0000" stop="20261228130000 +0000" channel="CCTV13">
+    <title> 东方时空</title>
+  </programme>
+  <programme start="20261228130000 +0000" stop="20261228133000 +0000" channel="CCTV13">
+    <title> 新闻联播</title>
+  </programme>
+  <programme start="20261228133000 +0000" stop="20261228150000 +0000" channel="CCTV13">
+    <title> 新闻直播间</title>
+  </programme>
+  <programme start="20261228150000 +0000" stop="20261228160000 +0000" channel="CCTV13">
+    <title> 24小时</title>
+  </programme>
+  <programme start="20261228160000 +0000" stop="20261228165800 +0000" channel="CCTV13">
+    <title> 午夜新闻</title>
+  </programme>
+  <programme start="20261228165800 +0000" stop="20261228170000 +0000" channel="CCTV13">
+    <title> 全国主要城市天气预报</title>
+  </programme>
+  <programme start="20261228170000 +0000" stop="20261228172100 +0000" channel="CCTV13">
+    <title> 新闻直播间</title>
+  </programme>
+  <programme start="20261228172100 +0000" stop="20261228173700 +0000" channel="CCTV13">
+    <title> 焦点访谈</title>
+  </programme>
+  <programme start="20261228173700 +0000" stop="20261228180000 +0000" channel="CCTV13">
+    <title> 法治在线</title>
+  </programme>
+  <programme start="20261228180000 +0000" stop="20261228190000 +0000" channel="CCTV13">
+    <title> 新闻直播间</title>
+  </programme>
+  <programme start="20261228190000 +0000" stop="20261228194400 +0000" channel="CCTV13">
+    <title> 新闻直播间</title>
+  </programme>
+  <programme start="20261228194400 +0000" stop="20261228200000 +0000" channel="CCTV13">
+    <title> 焦点访谈</title>
+  </programme>
+  <programme start="20261228200000 +0000" stop="20261228210000 +0000" channel="CCTV13">
+    <title> 新闻直播间</title>
+  </programme>
+  <programme start="20261228210000 +0000" stop="20261228211800 +0000" channel="CCTV13">
+    <title> 新闻直播间</title>
+  </programme>
+  <programme start="20261228211800 +0000" stop="20261228213400 +0000" channel="CCTV13">
+    <title> 焦点访谈</title>
+  </programme>
+  <programme start="20261228213400 +0000" stop="20261228220000 +0000" channel="CCTV13">
+    <title> 法治在线</title>
+  </programme>
+  <programme start="20261228220000 +0000" stop="20261228225500 +0000" channel="CCTV13">
+    <title> 朝闻天下</title>
+  </programme>
+  <programme start="20261228225500 +0000" stop="20261228230000 +0000" channel="CCTV13">
+    <title> 早间天气预报</title>
+  </programme>
+  <programme start="20261228230000 +0000" stop="20261229000000 +0000" channel="CCTV13">
+    <title> 朝闻天下</title>
+  </programme>
+  <programme start="20261229000000 +0000" stop="20261229005500 +0000" channel="CCTV13">
+    <title> 朝闻天下</title>
+  </programme>
+  <programme start="20261229005500 +0000" stop="20261229010000 +0000" channel="CCTV13">
+    <title> 天气预报</title>
+  </programme>
+  <programme start="20261229010000 +0000" stop="20261229020000 +0000" channel="CCTV13">
+    <title> 新闻直播间</title>
+  </programme>
+  <programme start="20261229020000 +0000" stop="20261229025800 +0000" channel="CCTV13">
+    <title> 新闻直播间</title>
+  </programme>
+  <programme start="20261229025800 +0000" stop="20261229030000 +0000" channel="CCTV13">
+    <title> 全国主要城市天气预报</title>
+  </programme>
+  <programme start="20261229030000 +0000" stop="20261229040000 +0000" channel="CCTV13">
+    <title> 新闻直播间</title>
+  </programme>
+  <programme start="20261229040000 +0000" stop="20261229043400 +0000" channel="CCTV13">
+    <title> 新闻30分</title>
+  </programme>
+  <programme start="20261229043400 +0000" stop="20261229050000 +0000" channel="CCTV13">
+    <title> 法治在线</title>
+  </programme>
+  <programme start="20261229050000 +0000" stop="20261229060000 +0000" channel="CCTV13">
+    <title> 新闻直播间</title>
+  </programme>
+  <programme start="20261229060000 +0000" stop="20261229065800 +0000" channel="CCTV13">
+    <title> 新闻直播间</title>
+  </programme>
+  <programme start="20261229065800 +0000" stop="20261229070000 +0000" channel="CCTV13">
+    <title> 全国主要城市天气预报</title>
+  </programme>
+  <programme start="20261229070000 +0000" stop="20261229080000 +0000" channel="CCTV13">
+    <title> 新闻直播间</title>
+  </programme>
+  <programme start="20261229080000 +0000" stop="20261229085800 +0000" channel="CCTV13">
+    <title> 新闻直播间</title>
+  </programme>
+  <programme start="20261229085800 +0000" stop="20261229090000 +0000" channel="CCTV13">
+    <title> 全国主要城市天气预报</title>
+  </programme>
+  <programme start="20261229090000 +0000" stop="20261229100000 +0000" channel="CCTV13">
+    <title> 新闻直播间</title>
+  </programme>
+  <programme start="20261229100000 +0000" stop="20261229110000 +0000" channel="CCTV13">
+    <title> 共同关注</title>
+  </programme>
+  <programme start="20261229110000 +0000" stop="20261229113200 +0000" channel="CCTV13">
+    <title> 新闻联播</title>
+  </programme>
+  <programme start="20261229113200 +0000" stop="20261229114000 +0000" channel="CCTV13">
+    <title> 天气预报</title>
+  </programme>
+  <programme start="20261229114000 +0000" stop="20261229120000 +0000" channel="CCTV13">
+    <title> 焦点访谈</title>
+  </programme>
+  <programme start="20261229120000 +0000" stop="20261229130000 +0000" channel="CCTV13">
+    <title> 东方时空</title>
+  </programme>
+  <programme start="20261229130000 +0000" stop="20261229133000 +0000" channel="CCTV13">
+    <title> 新闻联播</title>
+  </programme>
+  <programme start="20261229133000 +0000" stop="20261229140000 +0000" channel="CCTV13">
+    <title> 新闻1+1</title>
+  </programme>
+  <programme start="20261229140000 +0000" stop="20261229143000 +0000" channel="CCTV13">
+    <title> 国际时讯</title>
+  </programme>
+  <programme start="20261229143000 +0000" stop="20261229150000 +0000" channel="CCTV13">
+    <title> 环球视线</title>
+  </programme>
+  <programme start="20261229150000 +0000" stop="20261229160000 +0000" channel="CCTV13">
+    <title> 24小时</title>
+  </programme>
+  <programme start="20261229160000 +0000" stop="20261229165800 +0000" channel="CCTV13">
+    <title> 午夜新闻</title>
+  </programme>
+  <programme start="20261229165800 +0000" stop="20261229170000 +0000" channel="CCTV13">
+    <title> 全国主要城市天气预报</title>
+  </programme>
+  <programme start="20261229170000 +0000" stop="20261229172100 +0000" channel="CCTV13">
+    <title> 新闻直播间</title>
+  </programme>
+  <programme start="20261229172100 +0000" stop="20261229173700 +0000" channel="CCTV13">
+    <title> 焦点访谈</title>
+  </programme>
+  <programme start="20261229173700 +0000" stop="20261229180000 +0000" channel="CCTV13">
+    <title> 法治在线</title>
+  </programme>
+  <programme start="20261229180000 +0000" stop="20261229183300 +0000" channel="CCTV13">
+    <title> 新闻直播间</title>
+  </programme>
+  <programme start="20261229183300 +0000" stop="20261229190000 +0000" channel="CCTV13">
+    <title> 新闻1+1</title>
+  </programme>
+  <programme start="20261229190000 +0000" stop="20261229194400 +0000" channel="CCTV13">
+    <title> 新闻直播间</title>
+  </programme>
+  <programme start="20261229194400 +0000" stop="20261229200000 +0000" channel="CCTV13">
+    <title> 焦点访谈</title>
+  </programme>
+  <programme start="20261229200000 +0000" stop="20261229203300 +0000" channel="CCTV13">
+    <title> 新闻直播间</title>
+  </programme>
+  <programme start="20261229203300 +0000" stop="20261229210000 +0000" channel="CCTV13">
+    <title> 新闻1+1</title>
+  </programme>
+  <programme start="20261229210000 +0000" stop="20261229211800 +0000" channel="CCTV13">
+    <title> 新闻直播间</title>
+  </programme>
+  <programme start="20261229211800 +0000" stop="20261229213400 +0000" channel="CCTV13">
+    <title> 焦点访谈</title>
+  </programme>
+  <programme start="20261229213400 +0000" stop="20261229220000 +0000" channel="CCTV13">
+    <title> 法治在线</title>
+  </programme>
+  <programme start="20261229220000 +0000" stop="20261229225500 +0000" channel="CCTV13">
+    <title> 朝闻天下</title>
+  </programme>
+  <programme start="20261229225500 +0000" stop="20261229230000 +0000" channel="CCTV13">
+    <title> 早间天气预报</title>
+  </programme>
+  <programme start="20261229230000 +0000" stop="20261230000000 +0000" channel="CCTV13">
+    <title> 朝闻天下</title>
+  </programme>
+  <programme start="20261230000000 +0000" stop="20261230005500 +0000" channel="CCTV13">
+    <title> 朝闻天下</title>
+  </programme>
+  <programme start="20261230005500 +0000" stop="20261230010000 +0000" channel="CCTV13">
+    <title> 天气预报</title>
+  </programme>
+  <programme start="20261230010000 +0000" stop="20261230020000 +0000" channel="CCTV13">
+    <title> 新闻直播间</title>
+  </programme>
+  <programme start="20261230020000 +0000" stop="20261230025800 +0000" channel="CCTV13">
+    <title> 新闻直播间</title>
+  </programme>
+  <programme start="20261230025800 +0000" stop="20261230030000 +0000" channel="CCTV13">
+    <title> 全国主要城市天气预报</title>
+  </programme>
+  <programme start="20261230030000 +0000" stop="20261230040000 +0000" channel="CCTV13">
+    <title> 新闻直播间</title>
+  </programme>
+  <programme start="20261230040000 +0000" stop="20261230043400 +0000" channel="CCTV13">
+    <title> 新闻30分</title>
+  </programme>
+  <programme start="20261230043400 +0000" stop="20261230050000 +0000" channel="CCTV13">
+    <title> 法治在线</title>
+  </programme>
+  <programme start="20261230050000 +0000" stop="20261230060000 +0000" channel="CCTV13">
+    <title> 新闻直播间</title>
+  </programme>
   <programme start="20261228000000 +0000" stop="20261228001000 +0000" channel="NHK World Japan">
     <title>NHK Newsline</title>
   </programme>
@@ -85,7 +355,7 @@
     <title>Culture Crossroads</title>
   </programme>
   <programme start="20261228015500 +0000" stop="20261228020000 +0000" channel="NHK World Japan">
-    <title>Hello! NHK World Japan</title>
+    <title>Hello! NHK World-Japan</title>
   </programme>
   <programme start="20261228020000 +0000" stop="20261228021000 +0000" channel="NHK World Japan">
     <title>NHK Newsline</title>
@@ -885,123 +1155,6 @@
   <programme start="20261228180000 +0000" stop="20261228183000 +0000" channel="NDTV 24x7">
     <title>News</title>
   </programme>
-  <programme start="20261228000000 +0000" stop="20261228000500 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261228000500 +0000" stop="20261228003000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261228003000 +0000" stop="20261228010000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261228010000 +0000" stop="20261228010500 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261228010500 +0000" stop="20261228013000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261228013000 +0000" stop="20261228015500 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261228015500 +0000" stop="20261228020000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261228020000 +0000" stop="20261228020500 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261228020500 +0000" stop="20261228023000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261228023000 +0000" stop="20261228030000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261228030000 +0000" stop="20261228030500 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261228030500 +0000" stop="20261228033000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261228033000 +0000" stop="20261228040000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261228040000 +0000" stop="20261228040500 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261228040500 +0000" stop="20261228043000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261228043000 +0000" stop="20261228050000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261228050000 +0000" stop="20261228053000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261228053000 +0000" stop="20261228055500 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261228055500 +0000" stop="20261228060000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261228060000 +0000" stop="20261228062500 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261228062500 +0000" stop="20261228063000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261228063000 +0000" stop="20261228065500 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261228065500 +0000" stop="20261228070000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261228070000 +0000" stop="20261228070500 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261228070500 +0000" stop="20261228072500 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261228072500 +0000" stop="20261228073000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261228073000 +0000" stop="20261228075500 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261228075500 +0000" stop="20261228080000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261228080000 +0000" stop="20261228080500 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261228080500 +0000" stop="20261228082500 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261228082500 +0000" stop="20261228083000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261228083000 +0000" stop="20261228090000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261228090000 +0000" stop="20261228090500 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261228090500 +0000" stop="20261228093000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261228093000 +0000" stop="20261228100000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261228100000 +0000" stop="20261228103000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261228103000 +0000" stop="20261228110000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261228110000 +0000" stop="20261228113000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261228113000 +0000" stop="20261228120000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
-  </programme>
   <programme start="20261228120000 +0000" stop="20261228120500 +0000" channel="Metro TV ID">
     <title>Metro TV</title>
   </programme>
@@ -1398,377 +1551,8 @@
   <programme start="20261230053000 +0000" stop="20261230055500 +0000" channel="Metro TV ID">
     <title>Metro TV</title>
   </programme>
-  <programme start="20261228000000 +0000" stop="20261228003000 +0000" channel="Arirang TV">
-    <title>SmartBiz Accelerators</title>
-  </programme>
-  <programme start="20261228003000 +0000" stop="20261228005000 +0000" channel="Arirang TV">
-    <title>Korea Travelogue</title>
-  </programme>
-  <programme start="20261228005000 +0000" stop="20261228010000 +0000" channel="Arirang TV">
-    <title>Exploring Korean Literature</title>
-  </programme>
-  <programme start="20261228010000 +0000" stop="20261228013000 +0000" channel="Arirang TV">
-    <title>New Day At Arirang</title>
-  </programme>
-  <programme start="20261228013000 +0000" stop="20261228020000 +0000" channel="Arirang TV">
-    <title>News Generation</title>
-  </programme>
-  <programme start="20261228020000 +0000" stop="20261228030000 +0000" channel="Arirang TV">
-    <title>Culture Crunch</title>
-  </programme>
-  <programme start="20261228030000 +0000" stop="20261228033000 +0000" channel="Arirang TV">
-    <title>Arirang News</title>
-  </programme>
-  <programme start="20261228033000 +0000" stop="20261228040000 +0000" channel="Arirang TV">
-    <title>SmartBiz Accelerators</title>
-  </programme>
-  <programme start="20261228040000 +0000" stop="20261228050000 +0000" channel="Arirang TV">
-    <title>PerformArts Reload</title>
-  </programme>
-  <programme start="20261228050000 +0000" stop="20261228053000 +0000" channel="Arirang TV">
-    <title>K-Culture Dive</title>
-  </programme>
-  <programme start="20261228053000 +0000" stop="20261228060000 +0000" channel="Arirang TV">
-    <title>News Generation</title>
-  </programme>
-  <programme start="20261228060000 +0000" stop="20261228063000 +0000" channel="Arirang TV">
-    <title>The Art Of Pairing</title>
-  </programme>
-  <programme start="20261228063000 +0000" stop="20261228065000 +0000" channel="Arirang TV">
-    <title>K-Culture Minutes</title>
-  </programme>
-  <programme start="20261228065000 +0000" stop="20261228070000 +0000" channel="Arirang TV">
-    <title>Hello, K-Heritage</title>
-  </programme>
-  <programme start="20261228070000 +0000" stop="20261228072000 +0000" channel="Arirang TV">
-    <title>Arirang Special</title>
-  </programme>
-  <programme start="20261228072000 +0000" stop="20261228073000 +0000" channel="Arirang TV">
-    <title>KOREANS ARE WEIRD!?</title>
-  </programme>
-  <programme start="20261228073000 +0000" stop="20261228080000 +0000" channel="Arirang TV">
-    <title>SmartBiz Accelerators</title>
-  </programme>
-  <programme start="20261228080000 +0000" stop="20261228083000 +0000" channel="Arirang TV">
-    <title>The Daily Report</title>
-  </programme>
-  <programme start="20261228083000 +0000" stop="20261228090000 +0000" channel="Arirang TV">
-    <title>Press Perspective</title>
-  </programme>
-  <programme start="20261228090000 +0000" stop="20261228100000 +0000" channel="Arirang TV">
-    <title>PerformArts Reload</title>
-  </programme>
-  <programme start="20261228100000 +0000" stop="20261228103000 +0000" channel="Arirang TV">
-    <title>Regional Tastes: Chungcheong</title>
-  </programme>
-  <programme start="20261228103000 +0000" stop="20261228105000 +0000" channel="Arirang TV">
-    <title>Korea Travelogue</title>
-  </programme>
-  <programme start="20261228105000 +0000" stop="20261228110000 +0000" channel="Arirang TV">
-    <title>Exploring Korean Literature</title>
-  </programme>
-  <programme start="20261228110000 +0000" stop="20261228113000 +0000" channel="Arirang TV">
-    <title>NewsCenter</title>
-  </programme>
-  <programme start="20261228113000 +0000" stop="20261228120000 +0000" channel="Arirang TV">
-    <title>Within The Frame</title>
-  </programme>
-  <programme start="20261228120000 +0000" stop="20261228123000 +0000" channel="Arirang TV">
-    <title>K-Culture Dive</title>
-  </programme>
-  <programme start="20261228123000 +0000" stop="20261228125000 +0000" channel="Arirang TV">
-    <title>K-Culture Minutes</title>
-  </programme>
-  <programme start="20261228125000 +0000" stop="20261228130000 +0000" channel="Arirang TV">
-    <title>Hello, K-Heritage</title>
-  </programme>
-  <programme start="20261228130000 +0000" stop="20261228140000 +0000" channel="Arirang TV">
-    <title>Arirang Special</title>
-  </programme>
-  <programme start="20261228140000 +0000" stop="20261228143000 +0000" channel="Arirang TV">
-    <title>Press Perspective</title>
-  </programme>
-  <programme start="20261228143000 +0000" stop="20261228145000 +0000" channel="Arirang TV">
-    <title>The Grand Heritage K-ASMR</title>
-  </programme>
-  <programme start="20261228145000 +0000" stop="20261228150000 +0000" channel="Arirang TV">
-    <title>KOREANS ARE WEIRD!?</title>
-  </programme>
-  <programme start="20261228150000 +0000" stop="20261228153000 +0000" channel="Arirang TV">
-    <title>News Generation</title>
-  </programme>
-  <programme start="20261228153000 +0000" stop="20261228160000 +0000" channel="Arirang TV">
-    <title>The Art Of Pairing</title>
-  </programme>
-  <programme start="20261228160000 +0000" stop="20261228162000 +0000" channel="Arirang TV">
-    <title>K-Culture Minutes</title>
-  </programme>
-  <programme start="20261228162000 +0000" stop="20261228163000 +0000" channel="Arirang TV">
-    <title>Heritage Walks With Little Friend</title>
-  </programme>
-  <programme start="20261228163000 +0000" stop="20261228170000 +0000" channel="Arirang TV">
-    <title>Countryside Escape</title>
-  </programme>
-  <programme start="20261228170000 +0000" stop="20261228180000 +0000" channel="Arirang TV">
-    <title>PerformArts Reload</title>
-  </programme>
-  <programme start="20261228180000 +0000" stop="20261228183000 +0000" channel="Arirang TV">
-    <title>K-Culture Dive</title>
-  </programme>
-  <programme start="20261228183000 +0000" stop="20261228190000 +0000" channel="Arirang TV">
-    <title>SmartBiz Accelerators</title>
-  </programme>
-  <programme start="20261228190000 +0000" stop="20261228193000 +0000" channel="Arirang TV">
-    <title>Within The Frame</title>
-  </programme>
-  <programme start="20261228193000 +0000" stop="20261228195000 +0000" channel="Arirang TV">
-    <title>K-Culture Minutes</title>
-  </programme>
-  <programme start="20261228195000 +0000" stop="20261228200000 +0000" channel="Arirang TV">
-    <title>Hello, K-Heritage</title>
-  </programme>
-  <programme start="20261228200000 +0000" stop="20261228202000 +0000" channel="Arirang TV">
-    <title>Korea Travelogue</title>
-  </programme>
-  <programme start="20261228202000 +0000" stop="20261228203000 +0000" channel="Arirang TV">
-    <title>Exploring Korean Literature</title>
-  </programme>
-  <programme start="20261228203000 +0000" stop="20261228205000 +0000" channel="Arirang TV">
-    <title>The Grand Heritage K-ASMR</title>
-  </programme>
-  <programme start="20261228205000 +0000" stop="20261228210000 +0000" channel="Arirang TV">
-    <title>Arirang Special</title>
-  </programme>
-  <programme start="20261228210000 +0000" stop="20261228220000 +0000" channel="Arirang TV">
-    <title>PerformArts Reload</title>
-  </programme>
-  <programme start="20261228220000 +0000" stop="20261228223000 +0000" channel="Arirang TV">
-    <title>With Science, We Live</title>
-  </programme>
-  <programme start="20261228223000 +0000" stop="20261228225000 +0000" channel="Arirang TV">
-    <title>K-Arts Artists</title>
-  </programme>
-  <programme start="20261228225000 +0000" stop="20261228230000 +0000" channel="Arirang TV">
-    <title>Heritage Walks With Little Friend</title>
-  </programme>
-  <programme start="20261228230000 +0000" stop="20261228233000 +0000" channel="Arirang TV">
-    <title>Home Explorers</title>
-  </programme>
-  <programme start="20261228233000 +0000" stop="20261228235000 +0000" channel="Arirang TV">
-    <title>K-Culture Minutes</title>
-  </programme>
-  <programme start="20261228235000 +0000" stop="20261229000000 +0000" channel="Arirang TV">
-    <title>Hello, K-Heritage</title>
-  </programme>
-  <programme start="20261229000000 +0000" stop="20261229003000 +0000" channel="Arirang TV">
-    <title>Diplomat's Archive: Hidden Stories</title>
-  </programme>
-  <programme start="20261229003000 +0000" stop="20261229005000 +0000" channel="Arirang TV">
-    <title>Korea Travelogue</title>
-  </programme>
-  <programme start="20261229005000 +0000" stop="20261229010000 +0000" channel="Arirang TV">
-    <title>Exploring Korean Literature</title>
-  </programme>
-  <programme start="20261229010000 +0000" stop="20261229013000 +0000" channel="Arirang TV">
-    <title>New Day At Arirang</title>
-  </programme>
-  <programme start="20261229013000 +0000" stop="20261229020000 +0000" channel="Arirang TV">
-    <title>News Generation</title>
-  </programme>
-  <programme start="20261229020000 +0000" stop="20261229030000 +0000" channel="Arirang TV">
-    <title>Culture Crunch</title>
-  </programme>
-  <programme start="20261229030000 +0000" stop="20261229033000 +0000" channel="Arirang TV">
-    <title>Arirang News</title>
-  </programme>
-  <programme start="20261229033000 +0000" stop="20261229040000 +0000" channel="Arirang TV">
-    <title>Diplomat's Archive: Hidden Stories</title>
-  </programme>
-  <programme start="20261229040000 +0000" stop="20261229050000 +0000" channel="Arirang TV">
-    <title>Gugak The Music Of Korea</title>
-  </programme>
-  <programme start="20261229050000 +0000" stop="20261229053000 +0000" channel="Arirang TV">
-    <title>K-Culture Dive</title>
-  </programme>
-  <programme start="20261229053000 +0000" stop="20261229060000 +0000" channel="Arirang TV">
-    <title>News Generation</title>
-  </programme>
-  <programme start="20261229060000 +0000" stop="20261229063000 +0000" channel="Arirang TV">
-    <title>Home Explorers</title>
-  </programme>
-  <programme start="20261229063000 +0000" stop="20261229065000 +0000" channel="Arirang TV">
-    <title>K-Culture Minutes</title>
-  </programme>
-  <programme start="20261229065000 +0000" stop="20261229070000 +0000" channel="Arirang TV">
-    <title>Hello, K-Heritage</title>
-  </programme>
-  <programme start="20261229070000 +0000" stop="20261229072000 +0000" channel="Arirang TV">
-    <title>Arirang Special</title>
-  </programme>
-  <programme start="20261229072000 +0000" stop="20261229073000 +0000" channel="Arirang TV">
-    <title>KOREANS ARE WEIRD!?</title>
-  </programme>
-  <programme start="20261229073000 +0000" stop="20261229080000 +0000" channel="Arirang TV">
-    <title>Diplomat's Archive: Hidden Stories</title>
-  </programme>
-  <programme start="20261229080000 +0000" stop="20261229083000 +0000" channel="Arirang TV">
-    <title>The Daily Report</title>
-  </programme>
-  <programme start="20261229083000 +0000" stop="20261229090000 +0000" channel="Arirang TV">
-    <title>Press Perspective</title>
-  </programme>
-  <programme start="20261229090000 +0000" stop="20261229100000 +0000" channel="Arirang TV">
-    <title>Gugak The Music Of Korea</title>
-  </programme>
-  <programme start="20261229100000 +0000" stop="20261229103000 +0000" channel="Arirang TV">
-    <title>With Science, We Live</title>
-  </programme>
-  <programme start="20261229103000 +0000" stop="20261229110000 +0000" channel="Arirang TV">
-    <title>Diplomat's Archive: Hidden Stories</title>
-  </programme>
-  <programme start="20261229110000 +0000" stop="20261229113000 +0000" channel="Arirang TV">
-    <title>NewsCenter</title>
-  </programme>
-  <programme start="20261229113000 +0000" stop="20261229120000 +0000" channel="Arirang TV">
-    <title>Within The Frame</title>
-  </programme>
-  <programme start="20261229120000 +0000" stop="20261229123000 +0000" channel="Arirang TV">
-    <title>K-Culture Dive</title>
-  </programme>
-  <programme start="20261229123000 +0000" stop="20261229125000 +0000" channel="Arirang TV">
-    <title>K-Culture Minutes</title>
-  </programme>
-  <programme start="20261229125000 +0000" stop="20261229130000 +0000" channel="Arirang TV">
-    <title>Hello, K-Heritage</title>
-  </programme>
-  <programme start="20261229130000 +0000" stop="20261229140000 +0000" channel="Arirang TV">
-    <title>Arirang Special</title>
-  </programme>
-  <programme start="20261229140000 +0000" stop="20261229143000 +0000" channel="Arirang TV">
-    <title>Press Perspective</title>
-  </programme>
-  <programme start="20261229143000 +0000" stop="20261229145000 +0000" channel="Arirang TV">
-    <title>The Grand Heritage K-ASMR</title>
-  </programme>
-  <programme start="20261229145000 +0000" stop="20261229150000 +0000" channel="Arirang TV">
-    <title>KOREANS ARE WEIRD!?</title>
-  </programme>
-  <programme start="20261229150000 +0000" stop="20261229153000 +0000" channel="Arirang TV">
-    <title>News Generation</title>
-  </programme>
-  <programme start="20261229153000 +0000" stop="20261229160000 +0000" channel="Arirang TV">
-    <title>Home Explorers</title>
-  </programme>
-  <programme start="20261229160000 +0000" stop="20261229162000 +0000" channel="Arirang TV">
-    <title>K-Culture Minutes</title>
-  </programme>
-  <programme start="20261229162000 +0000" stop="20261229163000 +0000" channel="Arirang TV">
-    <title>Exploring Korean Literature</title>
-  </programme>
-  <programme start="20261229163000 +0000" stop="20261229170000 +0000" channel="Arirang TV">
-    <title>Countryside Escape</title>
-  </programme>
-  <programme start="20261229170000 +0000" stop="20261229180000 +0000" channel="Arirang TV">
-    <title>Gugak The Music Of Korea</title>
-  </programme>
-  <programme start="20261229180000 +0000" stop="20261229183000 +0000" channel="Arirang TV">
-    <title>K-Culture Dive</title>
-  </programme>
-  <programme start="20261229183000 +0000" stop="20261229190000 +0000" channel="Arirang TV">
-    <title>Diplomat's Archive: Hidden Stories</title>
-  </programme>
-  <programme start="20261229190000 +0000" stop="20261229193000 +0000" channel="Arirang TV">
-    <title>Within The Frame</title>
-  </programme>
-  <programme start="20261229193000 +0000" stop="20261229195000 +0000" channel="Arirang TV">
-    <title>K-Culture Minutes</title>
-  </programme>
-  <programme start="20261229195000 +0000" stop="20261229200000 +0000" channel="Arirang TV">
-    <title>Hello, K-Heritage</title>
-  </programme>
-  <programme start="20261229200000 +0000" stop="20261229202000 +0000" channel="Arirang TV">
-    <title>Korea Travelogue</title>
-  </programme>
-  <programme start="20261229202000 +0000" stop="20261229203000 +0000" channel="Arirang TV">
-    <title>Exploring Korean Literature</title>
-  </programme>
-  <programme start="20261229203000 +0000" stop="20261229205000 +0000" channel="Arirang TV">
-    <title>The Grand Heritage K-ASMR</title>
-  </programme>
-  <programme start="20261229205000 +0000" stop="20261229210000 +0000" channel="Arirang TV">
-    <title>Arirang Special</title>
-  </programme>
-  <programme start="20261229210000 +0000" stop="20261229220000 +0000" channel="Arirang TV">
-    <title>Gugak The Music Of Korea</title>
-  </programme>
-  <programme start="20261229220000 +0000" stop="20261229223000 +0000" channel="Arirang TV">
-    <title>Premium Collection A</title>
-  </programme>
-  <programme start="20261229223000 +0000" stop="20261229225000 +0000" channel="Arirang TV">
-    <title>K-Arts Artists</title>
-  </programme>
-  <programme start="20261229225000 +0000" stop="20261229230000 +0000" channel="Arirang TV">
-    <title>Heritage Walks With Little Friend</title>
-  </programme>
-  <programme start="20261229230000 +0000" stop="20261229233000 +0000" channel="Arirang TV">
-    <title>Moo No Plan</title>
-  </programme>
-  <programme start="20261229233000 +0000" stop="20261229235000 +0000" channel="Arirang TV">
-    <title>K-Culture Minutes</title>
-  </programme>
-  <programme start="20261229235000 +0000" stop="20261230000000 +0000" channel="Arirang TV">
-    <title>Hello, K-Heritage</title>
-  </programme>
-  <programme start="20261230000000 +0000" stop="20261230003000 +0000" channel="Arirang TV">
-    <title>Arirang Special</title>
-  </programme>
-  <programme start="20261230003000 +0000" stop="20261230005000 +0000" channel="Arirang TV">
-    <title>Korea Travelogue</title>
-  </programme>
-  <programme start="20261230005000 +0000" stop="20261230010000 +0000" channel="Arirang TV">
-    <title>Exploring Korean Literature</title>
-  </programme>
-  <programme start="20261230010000 +0000" stop="20261230013000 +0000" channel="Arirang TV">
-    <title>New Day At Arirang</title>
-  </programme>
-  <programme start="20261230013000 +0000" stop="20261230020000 +0000" channel="Arirang TV">
-    <title>News Generation</title>
-  </programme>
-  <programme start="20261230020000 +0000" stop="20261230030000 +0000" channel="Arirang TV">
-    <title>Culture Crunch</title>
-  </programme>
-  <programme start="20261230030000 +0000" stop="20261230033000 +0000" channel="Arirang TV">
-    <title>Arirang News</title>
-  </programme>
-  <programme start="20261230033000 +0000" stop="20261230040000 +0000" channel="Arirang TV">
-    <title>Arirang Special</title>
-  </programme>
-  <programme start="20261230040000 +0000" stop="20261230043000 +0000" channel="Arirang TV">
-    <title>I'm Live</title>
-  </programme>
-  <programme start="20261230043000 +0000" stop="20261230050000 +0000" channel="Arirang TV">
-    <title>K-Stage Pan</title>
-  </programme>
-  <programme start="20261230050000 +0000" stop="20261230053000 +0000" channel="Arirang TV">
-    <title>K-Culture Dive</title>
-  </programme>
-  <programme start="20261230053000 +0000" stop="20261230060000 +0000" channel="Arirang TV">
-    <title>News Generation</title>
-  </programme>
-  <programme start="20261228002500 +0000" stop="20261228010000 +0000" channel="KBS World">
-    <title>Once Again</title>
-  </programme>
-  <programme start="20261228010000 +0000" stop="20261228014000 +0000" channel="KBS World">
-    <title>Once Again</title>
-  </programme>
-  <programme start="20261228014000 +0000" stop="20261228021500 +0000" channel="KBS World">
-    <title>Once Again</title>
-  </programme>
-  <programme start="20261228021500 +0000" stop="20261228035500 +0000" channel="KBS World">
-    <title>Two Days and One Night</title>
-  </programme>
-  <programme start="20261228035500 +0000" stop="20261228051000 +0000" channel="KBS World">
-    <title>The Return of Superman</title>
+  <programme start="20261230055500 +0000" stop="20261230060000 +0000" channel="Metro TV ID">
+    <title>Metro TV</title>
   </programme>
   <programme start="20261228051000 +0000" stop="20261228062500 +0000" channel="KBS World">
     <title>Love on the Menu</title>
@@ -3030,6 +2814,33 @@
   <programme start="20261229233000 +0000" stop="20261230000000 +0000" channel="Al Jazeera english">
     <title>Inside Story</title>
   </programme>
+  <programme start="20261230000000 +0000" stop="20261230010000 +0000" channel="Al Jazeera english">
+    <title>Newshour</title>
+  </programme>
+  <programme start="20261230010000 +0000" stop="20261230020000 +0000" channel="Al Jazeera english">
+    <title>Nuked</title>
+  </programme>
+  <programme start="20261230020000 +0000" stop="20261230030000 +0000" channel="Al Jazeera english">
+    <title>Newshour</title>
+  </programme>
+  <programme start="20261230030000 +0000" stop="20261230033000 +0000" channel="Al Jazeera english">
+    <title>News Live</title>
+  </programme>
+  <programme start="20261230033000 +0000" stop="20261230040000 +0000" channel="Al Jazeera english">
+    <title>Witness</title>
+  </programme>
+  <programme start="20261230040000 +0000" stop="20261230043000 +0000" channel="Al Jazeera english">
+    <title>News Live</title>
+  </programme>
+  <programme start="20261230043000 +0000" stop="20261230050000 +0000" channel="Al Jazeera english">
+    <title>Al Jazeera Explains</title>
+  </programme>
+  <programme start="20261230050000 +0000" stop="20261230053000 +0000" channel="Al Jazeera english">
+    <title>News Live</title>
+  </programme>
+  <programme start="20261230053000 +0000" stop="20261230060000 +0000" channel="Al Jazeera english">
+    <title>Inside Story</title>
+  </programme>
   <programme start="20261228000000 +0000" stop="20261228010000 +0000" channel="Sky News Arabia">
     <title>سكاي نيوز عربية</title>
   </programme>
@@ -3172,6 +2983,24 @@
     <title>سكاي نيوز عربية</title>
   </programme>
   <programme start="20261229230000 +0000" stop="20261230000000 +0000" channel="Sky News Arabia">
+    <title>سكاي نيوز عربية</title>
+  </programme>
+  <programme start="20261230000000 +0000" stop="20261230010000 +0000" channel="Sky News Arabia">
+    <title>سكاي نيوز عربية</title>
+  </programme>
+  <programme start="20261230010000 +0000" stop="20261230020000 +0000" channel="Sky News Arabia">
+    <title>سكاي نيوز عربية</title>
+  </programme>
+  <programme start="20261230020000 +0000" stop="20261230030000 +0000" channel="Sky News Arabia">
+    <title>سكاي نيوز عربية</title>
+  </programme>
+  <programme start="20261230030000 +0000" stop="20261230040000 +0000" channel="Sky News Arabia">
+    <title>سكاي نيوز عربية</title>
+  </programme>
+  <programme start="20261230040000 +0000" stop="20261230050000 +0000" channel="Sky News Arabia">
+    <title>سكاي نيوز عربية</title>
+  </programme>
+  <programme start="20261230050000 +0000" stop="20261230060000 +0000" channel="Sky News Arabia">
     <title>سكاي نيوز عربية</title>
   </programme>
   <programme start="20261228000000 +0000" stop="20261228000500 +0000" channel="Al Jazeera arabic">

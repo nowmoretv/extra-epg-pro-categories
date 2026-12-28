@@ -8,6 +8,58 @@
     <display-name>RUV 2</display-name>
     <icon src="https://images.open-epg.com/25517333.png" />
   </channel>
+  <channel id="TG4">
+    <display-name>TG4</display-name>
+    <icon src="https://images.open-epg.com/x903.png" />
+  </channel>
+  <channel id="5ACTION">
+    <display-name>5ACTION</display-name>
+    <icon src="https://images.open-epg.com/15929.png" />
+  </channel>
+  <channel id="5STAR">
+    <display-name>5STAR</display-name>
+    <icon src="https://images.open-epg.com/21432.png" />
+  </channel>
+  <channel id="BBC News">
+    <display-name>BBC News</display-name>
+    <icon src="https://images.open-epg.com/x374.png" />
+  </channel>
+  <channel id="BBC Two">
+    <display-name>BBC Two</display-name>
+    <icon src="https://images.open-epg.com/x368.png" />
+  </channel>
+  <channel id="Channel 4">
+    <display-name>Channel 4</display-name>
+    <icon src="https://images.open-epg.com/x889.png" />
+  </channel>
+  <channel id="GB News">
+    <display-name>GB News</display-name>
+    <icon src="https://images.open-epg.com/13024.png" />
+  </channel>
+  <channel id="ITV1">
+    <display-name>ITV1</display-name>
+    <icon src="https://images.open-epg.com/x379.png" />
+  </channel>
+  <channel id="ITV Quiz">
+    <display-name>ITV Quiz</display-name>
+    <icon src="https://images.open-epg.com/x384.png" />
+  </channel>
+  <channel id="QVC">
+    <display-name>QVC</display-name>
+    <icon src="https://images.open-epg.com/13086.png" />
+  </channel>
+  <channel id="QVC Beauty">
+    <display-name>QVC Beauty</display-name>
+    <icon src="https://images.open-epg.com/16190.png" />
+  </channel>
+  <channel id="QVC Extra">
+    <display-name>QVC Extra</display-name>
+    <icon src="https://images.open-epg.com/16191.png" />
+  </channel>
+  <channel id="QVC Style">
+    <display-name>QVC Style</display-name>
+    <icon src="https://images.open-epg.com/21626.png" />
+  </channel>
   <channel id="Canale 5">
     <display-name>Canale 5</display-name>
     <icon src="https://images.open-epg.com/25609371.png" />
@@ -95,58 +147,6 @@
   <channel id="W9">
     <display-name>W9</display-name>
     <icon src="https://images.open-epg.com/19984853.png" />
-  </channel>
-  <channel id="TG4">
-    <display-name>TG4</display-name>
-    <icon src="https://images.open-epg.com/x903.png" />
-  </channel>
-  <channel id="5ACTION">
-    <display-name>5ACTION</display-name>
-    <icon src="https://images.open-epg.com/15929.png" />
-  </channel>
-  <channel id="5STAR">
-    <display-name>5STAR</display-name>
-    <icon src="https://images.open-epg.com/21432.png" />
-  </channel>
-  <channel id="BBC News">
-    <display-name>BBC News</display-name>
-    <icon src="https://images.open-epg.com/x374.png" />
-  </channel>
-  <channel id="BBC Two">
-    <display-name>BBC Two</display-name>
-    <icon src="https://images.open-epg.com/x368.png" />
-  </channel>
-  <channel id="Channel 4">
-    <display-name>Channel 4</display-name>
-    <icon src="https://images.open-epg.com/x889.png" />
-  </channel>
-  <channel id="GB News">
-    <display-name>GB News</display-name>
-    <icon src="https://images.open-epg.com/13024.png" />
-  </channel>
-  <channel id="ITV1">
-    <display-name>ITV1</display-name>
-    <icon src="https://images.open-epg.com/x379.png" />
-  </channel>
-  <channel id="ITV Quiz">
-    <display-name>ITV Quiz</display-name>
-    <icon src="https://images.open-epg.com/x384.png" />
-  </channel>
-  <channel id="QVC">
-    <display-name>QVC</display-name>
-    <icon src="https://images.open-epg.com/13086.png" />
-  </channel>
-  <channel id="QVC Beauty">
-    <display-name>QVC Beauty</display-name>
-    <icon src="https://images.open-epg.com/16190.png" />
-  </channel>
-  <channel id="QVC Extra">
-    <display-name>QVC Extra</display-name>
-    <icon src="https://images.open-epg.com/16191.png" />
-  </channel>
-  <channel id="QVC Style">
-    <display-name>QVC Style</display-name>
-    <icon src="https://images.open-epg.com/21626.png" />
   </channel>
   <programme start="20261228033000 +0000" stop="20261228050000 +0000" channel="BFM TV">
     <title>BFM Première : Pré-matinale</title>
@@ -956,7 +956,7 @@
     <title>La p'tite librairie</title>
   </programme>
   <programme start="20261228125000 +0000" stop="20261228144500 +0000" channel="France 2">
-    <title>E.T. l'extraterrestre</title>
+    <title>E.T., l'extra-terrestre</title>
   </programme>
   <programme start="20261228144500 +0000" stop="20261228152100 +0000" channel="France 2">
     <title>Affaire conclue, tout le monde a quelque chose à vendre</title>
@@ -1690,82 +1690,7 @@
   <programme start="20261229231500 +0000" stop="20261229233000 +0000" channel="France24">
     <title>Reporters France 24</title>
   </programme>
-  <programme start="20261229233000 +0000" stop="20261230000000 +0000" channel="France24">
-    <title>Aux avant-postes</title>
-  </programme>
-  <programme start="20261230000000 +0000" stop="20261230001500 +0000" channel="France24">
-    <title>L'édition nuit : le journal</title>
-  </programme>
-  <programme start="20261230001500 +0000" stop="20261230003000 +0000" channel="France24">
-    <title>Le journal de l'Afrique</title>
-  </programme>
-  <programme start="20261230003000 +0000" stop="20261230004500 +0000" channel="France24">
-    <title>L'édition nuit : le journal</title>
-  </programme>
-  <programme start="20261230004500 +0000" stop="20261230010000 +0000" channel="France24">
-    <title>A l'affiche</title>
-  </programme>
-  <programme start="20261230010000 +0000" stop="20261230011000 +0000" channel="France24">
-    <title>L'édition nuit : le journal</title>
-  </programme>
-  <programme start="20261230011000 +0000" stop="20261230013000 +0000" channel="France24">
-    <title>Ici l'Europe : on vous écoute</title>
-  </programme>
-  <programme start="20261230013000 +0000" stop="20261230014000 +0000" channel="France24">
-    <title>L'édition nuit : le journal</title>
-  </programme>
-  <programme start="20261230014000 +0000" stop="20261230020000 +0000" channel="France24">
-    <title>Le Paris des arts</title>
-  </programme>
-  <programme start="20261230020000 +0000" stop="20261230021500 +0000" channel="France24">
-    <title>L'édition nuit : le journal</title>
-  </programme>
-  <programme start="20261230021500 +0000" stop="20261230022000 +0000" channel="France24">
-    <title>Plan B</title>
-  </programme>
-  <programme start="20261230022000 +0000" stop="20261230023000 +0000" channel="France24">
-    <title>Les observateurs</title>
-  </programme>
-  <programme start="20261230023000 +0000" stop="20261230024500 +0000" channel="France24">
-    <title>L'édition nuit : le journal</title>
-  </programme>
-  <programme start="20261230024500 +0000" stop="20261230030000 +0000" channel="France24">
-    <title>ActuElles</title>
-  </programme>
-  <programme start="20261230030000 +0000" stop="20261230031500 +0000" channel="France24">
-    <title>L'édition nuit : le journal</title>
-  </programme>
-  <programme start="20261230031500 +0000" stop="20261230033000 +0000" channel="France24">
-    <title>C'est en France</title>
-  </programme>
-  <programme start="20261230033000 +0000" stop="20261230034500 +0000" channel="France24">
-    <title>L'édition nuit : le journal</title>
-  </programme>
-  <programme start="20261230034500 +0000" stop="20261230040000 +0000" channel="France24">
-    <title>Pas 2 Quartier, au micro</title>
-  </programme>
-  <programme start="20261230040000 +0000" stop="20261230041500 +0000" channel="France24">
-    <title>L'édition nuit : le journal</title>
-  </programme>
-  <programme start="20261230041500 +0000" stop="20261230043000 +0000" channel="France24">
-    <title>A l'affiche</title>
-  </programme>
-  <programme start="20261230043000 +0000" stop="20261230044500 +0000" channel="France24">
-    <title>L'édition nuit : le journal</title>
-  </programme>
-  <programme start="20261230044500 +0000" stop="20261230050000 +0000" channel="France24">
-    <title>Le journal de l'Afrique</title>
-  </programme>
-  <programme start="20261230050000 +0000" stop="20261230051500 +0000" channel="France24">
-    <title>A la une : le journal</title>
-  </programme>
-  <programme start="20261230051500 +0000" stop="20261230052000 +0000" channel="France24">
-    <title>Focus</title>
-  </programme>
-  <programme start="20261230052000 +0000" stop="20261230053000 +0000" channel="France24">
-    <title>Sports</title>
-  </programme>
-  <programme start="20261230053000 +0000" stop="20261230060000 +0000" channel="France24">
+  <programme start="20261229233000 +0000" stop="20261230160000 +0000" channel="France24">
     <title>Aux avant-postes</title>
   </programme>
   <programme start="20261228000000 +0000" stop="20261228001600 +0000" channel="France24 English">
@@ -2425,14 +2350,11 @@
   <programme start="20261228005900 +0000" stop="20261228035900 +0000" channel="franceinfo">
     <title>France 24</title>
   </programme>
-  <programme start="20261228035900 +0000" stop="20261228052700 +0000" channel="franceinfo">
-    <title>La matinale info semaine</title>
-  </programme>
-  <programme start="20261228052700 +0000" stop="20261228064000 +0000" channel="franceinfo">
+  <programme start="20261228035900 +0000" stop="20261228064000 +0000" channel="franceinfo">
     <title>La matinale info semaine</title>
   </programme>
   <programme start="20261228064000 +0000" stop="20261228064900 +0000" channel="franceinfo">
-    <title>L'invité politique</title>
+    <title>Le 7.40 franceinfo</title>
   </programme>
   <programme start="20261228064900 +0000" stop="20261228073300 +0000" channel="franceinfo">
     <title>La matinale info semaine</title>
@@ -2461,65 +2383,8 @@
   <programme start="20261228195900 +0000" stop="20261228215900 +0000" channel="franceinfo">
     <title>Le fil info</title>
   </programme>
-  <programme start="20261228215900 +0000" stop="20261228230100 +0000" channel="franceinfo">
-    <title>23h info</title>
-  </programme>
-  <programme start="20261228230100 +0000" stop="20261229005900 +0000" channel="franceinfo">
-    <title>23h info</title>
-  </programme>
-  <programme start="20261229005900 +0000" stop="20261229035900 +0000" channel="franceinfo">
-    <title>France 24</title>
-  </programme>
-  <programme start="20261229035900 +0000" stop="20261229052700 +0000" channel="franceinfo">
-    <title>La matinale info semaine</title>
-  </programme>
-  <programme start="20261229052700 +0000" stop="20261229064000 +0000" channel="franceinfo">
-    <title>La matinale info semaine</title>
-  </programme>
-  <programme start="20261229064000 +0000" stop="20261229064900 +0000" channel="franceinfo">
-    <title>L'invité politique</title>
-  </programme>
-  <programme start="20261229064900 +0000" stop="20261229073300 +0000" channel="franceinfo">
-    <title>La matinale info semaine</title>
-  </programme>
-  <programme start="20261229073300 +0000" stop="20261229075800 +0000" channel="franceinfo">
-    <title>8h30 franceinfo</title>
-  </programme>
-  <programme start="20261229075800 +0000" stop="20261229082800 +0000" channel="franceinfo">
-    <title>Le fil info matin</title>
-  </programme>
-  <programme start="20261229082800 +0000" stop="20261229112800 +0000" channel="franceinfo">
-    <title>Le fil info matin</title>
-  </programme>
-  <programme start="20261229112800 +0000" stop="20261229121800 +0000" channel="franceinfo">
-    <title>Le fil info après-midi</title>
-  </programme>
-  <programme start="20261229121800 +0000" stop="20261229122800 +0000" channel="franceinfo">
-    <title>L'info outre-mer</title>
-  </programme>
-  <programme start="20261229122800 +0000" stop="20261229190000 +0000" channel="franceinfo">
-    <title>Le fil info après-midi</title>
-  </programme>
-  <programme start="20261229190000 +0000" stop="20261229195900 +0000" channel="franceinfo">
-    <title>C dans l'air</title>
-  </programme>
-  <programme start="20261229195900 +0000" stop="20261229215900 +0000" channel="franceinfo">
-    <title>Le fil info</title>
-  </programme>
-  <programme start="20261229215900 +0000" stop="20261229230100 +0000" channel="franceinfo">
-    <title>23h info</title>
-  </programme>
-  <programme start="20261229230100 +0000" stop="20261230005900 +0000" channel="franceinfo">
-    <title>23h info</title>
-  </programme>
-  <programme start="20261230005900 +0000" stop="20261230035900 +0000" channel="franceinfo">
-    <title>France 24</title>
-  </programme>
-  <programme start="20261230035900 +0000" stop="20261230052700 +0000" channel="franceinfo">
-    <title>La matinale info semaine</title>
-  </programme>
-  <programme start="20261230052700 +0000" stop="20261230064000 +0000" channel="franceinfo">
-    <title>La matinale info semaine</title>
+  <programme start="20261228215900 +0000" stop="20261228235900 +0000" channel="franceinfo">
+    <title>Le 23h info</title>
   </programme>
   <programme start="20261228010000 +0000" stop="20261228040000 +0000" channel="LCI">
     <title>LCI Nuit</title>
@@ -2527,11 +2392,8 @@
   <programme start="20261228040000 +0000" stop="20261228043000 +0000" channel="LCI">
     <title>Le 5H Info</title>
   </programme>
-  <programme start="20261228043000 +0000" stop="20261228050000 +0000" channel="LCI">
+  <programme start="20261228043000 +0000" stop="20261228072500 +0000" channel="LCI">
     <title>Le 5H30 Info</title>
-  </programme>
-  <programme start="20261228050000 +0000" stop="20261228072500 +0000" channel="LCI">
-    <title>La matinale LCI</title>
   </programme>
   <programme start="20261228072500 +0000" stop="20261228080000 +0000" channel="LCI">
     <title>L'interview d'Amélie Carrouër</title>
@@ -2554,62 +2416,8 @@
   <programme start="20261228190000 +0000" stop="20261228210000 +0000" channel="LCI">
     <title>20H Rochebin</title>
   </programme>
-  <programme start="20261228210000 +0000" stop="20261228230000 +0000" channel="LCI">
+  <programme start="20261228210000 +0000" stop="20261228235900 +0000" channel="LCI">
     <title>Rochebin soir</title>
-  </programme>
-  <programme start="20261228230000 +0000" stop="20261229010000 +0000" channel="LCI">
-    <title>Rochebin soir</title>
-  </programme>
-  <programme start="20261229010000 +0000" stop="20261229040000 +0000" channel="LCI">
-    <title>LCI Nuit</title>
-  </programme>
-  <programme start="20261229040000 +0000" stop="20261229043000 +0000" channel="LCI">
-    <title>Le 5H Info</title>
-  </programme>
-  <programme start="20261229043000 +0000" stop="20261229050000 +0000" channel="LCI">
-    <title>Le 5H30 Info</title>
-  </programme>
-  <programme start="20261229050000 +0000" stop="20261229072500 +0000" channel="LCI">
-    <title>La matinale LCI</title>
-  </programme>
-  <programme start="20261229072500 +0000" stop="20261229080000 +0000" channel="LCI">
-    <title>L'interview d'Amélie Carrouër</title>
-  </programme>
-  <programme start="20261229080000 +0000" stop="20261229110000 +0000" channel="LCI">
-    <title>LCI Live</title>
-  </programme>
-  <programme start="20261229110000 +0000" stop="20261229133000 +0000" channel="LCI">
-    <title>Brunet sans filtre</title>
-  </programme>
-  <programme start="20261229133000 +0000" stop="20261229160000 +0000" channel="LCI">
-    <title>LCI Direct</title>
-  </programme>
-  <programme start="20261229160000 +0000" stop="20261229170000 +0000" channel="LCI">
-    <title>Le grand dossier</title>
-  </programme>
-  <programme start="20261229170000 +0000" stop="20261229190000 +0000" channel="LCI">
-    <title>24 Heures Pujadas</title>
-  </programme>
-  <programme start="20261229190000 +0000" stop="20261229210000 +0000" channel="LCI">
-    <title>20H Rochebin</title>
-  </programme>
-  <programme start="20261229210000 +0000" stop="20261229230000 +0000" channel="LCI">
-    <title>Rochebin soir</title>
-  </programme>
-  <programme start="20261229230000 +0000" stop="20261230010000 +0000" channel="LCI">
-    <title>Rochebin soir</title>
-  </programme>
-  <programme start="20261230010000 +0000" stop="20261230040000 +0000" channel="LCI">
-    <title>LCI Nuit</title>
-  </programme>
-  <programme start="20261230040000 +0000" stop="20261230043000 +0000" channel="LCI">
-    <title>Le 5H Info</title>
-  </programme>
-  <programme start="20261230043000 +0000" stop="20261230050000 +0000" channel="LCI">
-    <title>Le 5H30 Info</title>
-  </programme>
-  <programme start="20261230050000 +0000" stop="20261230072500 +0000" channel="LCI">
-    <title>La matinale LCI</title>
   </programme>
   <programme start="20261228040000 +0000" stop="20261228060000 +0000" channel="LEquipe">
     <title>Programmes de la nuit</title>
@@ -2656,14 +2464,14 @@
   <programme start="20261229230000 +0000" stop="20261230040000 +0000" channel="LEquipe">
     <title>MMA : UFC Classiques</title>
   </programme>
+  <programme start="20261230040000 +0000" stop="20261230060000 +0000" channel="LEquipe">
+    <title>Programmes de la nuit</title>
+  </programme>
   <programme start="20261228011000 +0000" stop="20261228022000 +0000" channel="M6">
     <title>Enquête exclusive</title>
   </programme>
-  <programme start="20261228022000 +0000" stop="20261228050000 +0000" channel="M6">
+  <programme start="20261228022000 +0000" stop="20261228070500 +0000" channel="M6">
     <title>Programmes de la nuit</title>
-  </programme>
-  <programme start="20261228050000 +0000" stop="20261228070500 +0000" channel="M6">
-    <title>Scènes de ménages</title>
   </programme>
   <programme start="20261228070500 +0000" stop="20261228084500 +0000" channel="M6">
     <title>My boutique Téléshop'</title>
@@ -2713,80 +2521,8 @@
   <programme start="20261228201000 +0000" stop="20261228221500 +0000" channel="M6">
     <title>Le nouveau jouet</title>
   </programme>
-  <programme start="20261228221500 +0000" stop="20261229013000 +0000" channel="M6">
+  <programme start="20261228221500 +0000" stop="20261228235900 +0000" channel="M6">
     <title>Kaamelott</title>
-  </programme>
-  <programme start="20261229013000 +0000" stop="20261229050000 +0000" channel="M6">
-    <title>Programmes de la nuit</title>
-  </programme>
-  <programme start="20261229050000 +0000" stop="20261229070500 +0000" channel="M6">
-    <title>Scènes de ménages</title>
-  </programme>
-  <programme start="20261229070500 +0000" stop="20261229084500 +0000" channel="M6">
-    <title>My boutique Téléshop'</title>
-  </programme>
-  <programme start="20261229084500 +0000" stop="20261229103000 +0000" channel="M6">
-    <title>Ça peut vous arriver</title>
-  </programme>
-  <programme start="20261229103000 +0000" stop="20261229114000 +0000" channel="M6">
-    <title>Ça peut vous arriver chez vous</title>
-  </programme>
-  <programme start="20261229114000 +0000" stop="20261229114500 +0000" channel="M6">
-    <title>Météo</title>
-  </programme>
-  <programme start="20261229114500 +0000" stop="20261229123500 +0000" channel="M6">
-    <title>Le 12.45</title>
-  </programme>
-  <programme start="20261229123500 +0000" stop="20261229124000 +0000" channel="M6">
-    <title>Scènes de ménages</title>
-  </programme>
-  <programme start="20261229124000 +0000" stop="20261229135000 +0000" channel="M6">
-    <title>Un jour, un doc</title>
-  </programme>
-  <programme start="20261229135000 +0000" stop="20261229145000 +0000" channel="M6">
-    <title>Un jour, un doc</title>
-  </programme>
-  <programme start="20261229145000 +0000" stop="20261229155000 +0000" channel="M6">
-    <title>Un jour, un doc</title>
-  </programme>
-  <programme start="20261229155000 +0000" stop="20261229163000 +0000" channel="M6">
-    <title>Un jour, un doc</title>
-  </programme>
-  <programme start="20261229163000 +0000" stop="20261229173500 +0000" channel="M6">
-    <title>La roue de la fortune</title>
-  </programme>
-  <programme start="20261229173500 +0000" stop="20261229184000 +0000" channel="M6">
-    <title>Money Drop</title>
-  </programme>
-  <programme start="20261229184000 +0000" stop="20261229184500 +0000" channel="M6">
-    <title>Météo</title>
-  </programme>
-  <programme start="20261229184500 +0000" stop="20261229194000 +0000" channel="M6">
-    <title>Le 19.45</title>
-  </programme>
-  <programme start="20261229194000 +0000" stop="20261229201000 +0000" channel="M6">
-    <title>Scènes de ménages</title>
-  </programme>
-  <programme start="20261229201000 +0000" stop="20261229211000 +0000" channel="M6">
-    <title>Le meilleur pâtissier</title>
-  </programme>
-  <programme start="20261229211000 +0000" stop="20261229221000 +0000" channel="M6">
-    <title>Le meilleur pâtissier</title>
-  </programme>
-  <programme start="20261229221000 +0000" stop="20261229232000 +0000" channel="M6">
-    <title>Le meilleur pâtissier : qui réintégrera la tente ?</title>
-  </programme>
-  <programme start="20261229232000 +0000" stop="20261230000000 +0000" channel="M6">
-    <title>Le meilleur pâtissier (best of)</title>
-  </programme>
-  <programme start="20261230000000 +0000" stop="20261230004000 +0000" channel="M6">
-    <title>Le meilleur pâtissier (best of)</title>
-  </programme>
-  <programme start="20261230004000 +0000" stop="20261230050000 +0000" channel="M6">
-    <title>Programmes de la nuit</title>
-  </programme>
-  <programme start="20261230050000 +0000" stop="20261230070500 +0000" channel="M6">
-    <title>Scènes de ménages</title>
   </programme>
   <programme start="20261228010200 +0000" stop="20261228052000 +0000" channel="RMC Decouverte">
     <title>Pause</title>
@@ -2919,6 +2655,54 @@
   </programme>
   <programme start="20261230053500 +0000" stop="20261230065000 +0000" channel="RMC Decouverte">
     <title>Flic story</title>
+  </programme>
+  <programme start="20261228000000 +0000" stop="20261228010300 +0000" channel="RMC Life">
+    <title>Enquêtes mystérieuses</title>
+  </programme>
+  <programme start="20261228010300 +0000" stop="20261228064000 +0000" channel="RMC Life">
+    <title>Programmes de la nuit</title>
+  </programme>
+  <programme start="20261228064000 +0000" stop="20261228081500 +0000" channel="RMC Life">
+    <title>Faites entrer l'accusé</title>
+  </programme>
+  <programme start="20261228081500 +0000" stop="20261228082000 +0000" channel="RMC Life">
+    <title>Portraits de sportives</title>
+  </programme>
+  <programme start="20261228082000 +0000" stop="20261228095000 +0000" channel="RMC Life">
+    <title>Faites entrer l'accusé</title>
+  </programme>
+  <programme start="20261228095000 +0000" stop="20261228111500 +0000" channel="RMC Life">
+    <title>Faites entrer l'accusé</title>
+  </programme>
+  <programme start="20261228111500 +0000" stop="20261228125000 +0000" channel="RMC Life">
+    <title>Nostradamus, les prophéties révélées</title>
+  </programme>
+  <programme start="20261228125000 +0000" stop="20261228135500 +0000" channel="RMC Life">
+    <title>L'énigme du Saint Graal : mythe ou réalité ?</title>
+  </programme>
+  <programme start="20261228135500 +0000" stop="20261228150000 +0000" channel="RMC Life">
+    <title>Da Vinci Code : La véritable histoire du Graal</title>
+  </programme>
+  <programme start="20261228150000 +0000" stop="20261228164000 +0000" channel="RMC Life">
+    <title>Les 7 signes de l'apocalypse</title>
+  </programme>
+  <programme start="20261228164000 +0000" stop="20261228174500 +0000" channel="RMC Life">
+    <title>Jésus a-t-il vraiment eu des enfants ?</title>
+  </programme>
+  <programme start="20261228174500 +0000" stop="20261228185000 +0000" channel="RMC Life">
+    <title>Les mystères de la mort de Jésus</title>
+  </programme>
+  <programme start="20261228185000 +0000" stop="20261228201000 +0000" channel="RMC Life">
+    <title>Jésus a-t-il vraiment existé ?</title>
+  </programme>
+  <programme start="20261228201000 +0000" stop="20261228213000 +0000" channel="RMC Life">
+    <title>Faites entrer l'accusé</title>
+  </programme>
+  <programme start="20261228213000 +0000" stop="20261228225500 +0000" channel="RMC Life">
+    <title>Faites entrer l'accusé</title>
+  </programme>
+  <programme start="20261228225500 +0000" stop="20261228235900 +0000" channel="RMC Life">
+    <title>Faites entrer l'accusé</title>
   </programme>
   <programme start="20261228000000 +0000" stop="20261228011000 +0000" channel="RMC Story">
     <title>100 jours avec la police de la route</title>
@@ -3112,7 +2896,7 @@
   <programme start="20261228195500 +0000" stop="20261228215500 +0000" channel="T18">
     <title>Vianney : n'attendons pas, le concert événement</title>
   </programme>
-  <programme start="20261228215500 +0000" stop="20261228230000 +0000" channel="T18">
+  <programme start="20261228215500 +0000" stop="20261228233000 +0000" channel="T18">
     <title>Non élucidé</title>
   </programme>
   <programme start="20261228233000 +0000" stop="20261229011500 +0000" channel="T18">
@@ -3181,7 +2965,7 @@
   <programme start="20261229195500 +0000" stop="20261229214000 +0000" channel="T18">
     <title>Non élucidé</title>
   </programme>
-  <programme start="20261229214000 +0000" stop="20261229230000 +0000" channel="T18">
+  <programme start="20261229214000 +0000" stop="20261229232000 +0000" channel="T18">
     <title>Non élucidé</title>
   </programme>
   <programme start="20261229232000 +0000" stop="20261230010000 +0000" channel="T18">
@@ -3688,11 +3472,8 @@
   <programme start="20261230055600 +0000" stop="20261230060000 +0000" channel="TV5MONDE Europe">
     <title>Météo</title>
   </programme>
-  <programme start="20261228003000 +0000" stop="20261228050000 +0000" channel="W9">
-    <title>Programmes de la nuit</title>
-  </programme>
   <programme start="20261228050000 +0000" stop="20261228080000 +0000" channel="W9">
-    <title>Wake Up W9</title>
+    <title>Wake up</title>
   </programme>
   <programme start="20261228080000 +0000" stop="20261228110000 +0000" channel="W9">
     <title>Kaamelott</title>
@@ -3719,37 +3500,34 @@
     <title>NCIS</title>
   </programme>
   <programme start="20261228172000 +0000" stop="20261228174500 +0000" channel="W9">
-    <title>Tout beau, tout n9uf</title>
+    <title>TBT9</title>
   </programme>
   <programme start="20261228174500 +0000" stop="20261228181000 +0000" channel="W9">
-    <title>Tout beau, tout n9uf</title>
+    <title>TBT9</title>
   </programme>
   <programme start="20261228181000 +0000" stop="20261228184500 +0000" channel="W9">
-    <title>Tout beau, tout n9uf</title>
+    <title>TBT9</title>
   </programme>
   <programme start="20261228184500 +0000" stop="20261228191000 +0000" channel="W9">
-    <title>Tout beau, tout n9uf</title>
+    <title>TBT9</title>
   </programme>
   <programme start="20261228191000 +0000" stop="20261228194500 +0000" channel="W9">
-    <title>Tout beau, tout n9uf</title>
+    <title>TBT9</title>
   </programme>
   <programme start="20261228194500 +0000" stop="20261228202500 +0000" channel="W9">
-    <title>Tout beau, tout n9uf</title>
+    <title>TBT9</title>
   </programme>
   <programme start="20261228202500 +0000" stop="20261228222000 +0000" channel="W9">
-    <title>Eric Antoine : grandis un peu !</title>
+    <title>Éric Antoine : grandis un peu !</title>
   </programme>
   <programme start="20261228222000 +0000" stop="20261229004000 +0000" channel="W9">
-    <title>Florence Foresti &amp; Friends</title>
+    <title>Florence Foresti &amp; friends</title>
   </programme>
-  <programme start="20261229004000 +0000" stop="20261229025000 +0000" channel="W9">
+  <programme start="20261229004000 +0000" stop="20261229050000 +0000" channel="W9">
     <title>Bienvenue chez les Bodin's</title>
   </programme>
-  <programme start="20261229025000 +0000" stop="20261229050000 +0000" channel="W9">
-    <title>Programmes de la nuit</title>
-  </programme>
   <programme start="20261229050000 +0000" stop="20261229080000 +0000" channel="W9">
-    <title>Wake Up W9</title>
+    <title>Wake up</title>
   </programme>
   <programme start="20261229080000 +0000" stop="20261229110000 +0000" channel="W9">
     <title>Kaamelott</title>
@@ -3776,37 +3554,31 @@
     <title>NCIS</title>
   </programme>
   <programme start="20261229172000 +0000" stop="20261229174500 +0000" channel="W9">
-    <title>Tout beau, tout n9uf</title>
+    <title>TBT9</title>
   </programme>
   <programme start="20261229174500 +0000" stop="20261229181000 +0000" channel="W9">
-    <title>Tout beau, tout n9uf</title>
+    <title>TBT9</title>
   </programme>
   <programme start="20261229181000 +0000" stop="20261229184500 +0000" channel="W9">
-    <title>Tout beau, tout n9uf</title>
+    <title>TBT9</title>
   </programme>
   <programme start="20261229184500 +0000" stop="20261229191000 +0000" channel="W9">
-    <title>Tout beau, tout n9uf</title>
+    <title>TBT9</title>
   </programme>
   <programme start="20261229191000 +0000" stop="20261229194500 +0000" channel="W9">
-    <title>Tout beau, tout n9uf</title>
+    <title>TBT9</title>
   </programme>
   <programme start="20261229194500 +0000" stop="20261229202500 +0000" channel="W9">
-    <title>Tout beau, tout n9uf</title>
+    <title>TBT9</title>
   </programme>
   <programme start="20261229202500 +0000" stop="20261229220000 +0000" channel="W9">
     <title>30 jours max</title>
   </programme>
-  <programme start="20261229220000 +0000" stop="20261229234000 +0000" channel="W9">
-    <title>Jeff Panacloc : A la poursuite de Jean-Marc</title>
-  </programme>
-  <programme start="20261229234000 +0000" stop="20261230050000 +0000" channel="W9">
-    <title>Programmes de la nuit</title>
+  <programme start="20261229220000 +0000" stop="20261230050000 +0000" channel="W9">
+    <title>Jeff Panacloc - À la poursuite de Jean-Marc</title>
   </programme>
   <programme start="20261230050000 +0000" stop="20261230080000 +0000" channel="W9">
-    <title>Wake Up W9</title>
-  </programme>
-  <programme start="20261228013500 +0000" stop="20261228080000 +0000" channel="RUV">
-    <title>Dagskrárlok</title>
+    <title>Wake up</title>
   </programme>
   <programme start="20261228080000 +0000" stop="20261228080100 +0000" channel="RUV">
     <title>KrakkaRÚV</title>
@@ -4558,11 +4330,32 @@
   <programme start="20261229235500 +0000" stop="20261230004700 +0000" channel="Canale 5">
     <title>Ok Il Prezzo E' Giusto!</title>
   </programme>
+  <programme start="20261230004700 +0000" stop="20261230032800 +0000" channel="Canale 5">
+    <title>Fantaghiro'</title>
+  </programme>
+  <programme start="20261230032800 +0000" stop="20261230040800 +0000" channel="Canale 5">
+    <title>All American</title>
+  </programme>
+  <programme start="20261230040800 +0000" stop="20261230050000 +0000" channel="Canale 5">
+    <title>Distretto Di Polizia</title>
+  </programme>
+  <programme start="20261230050000 +0000" stop="20261230051500 +0000" channel="Canale 5">
+    <title>Prima Pagina Tg5</title>
+  </programme>
+  <programme start="20261230051500 +0000" stop="20261230053000 +0000" channel="Canale 5">
+    <title>Prima Pagina Tg5</title>
+  </programme>
+  <programme start="20261230053000 +0000" stop="20261230054500 +0000" channel="Canale 5">
+    <title>Prima Pagina Tg5</title>
+  </programme>
+  <programme start="20261230054500 +0000" stop="20261230060000 +0000" channel="Canale 5">
+    <title>Prima Pagina Tg5</title>
+  </programme>
   <programme start="20261228011300 +0000" stop="20261228013000 +0000" channel="Italia 1">
-    <title>Studio Aperto - La giornata</title>
+    <title>Studio Aperto La Giornata</title>
   </programme>
   <programme start="20261228013000 +0000" stop="20261228014500 +0000" channel="Italia 1">
-    <title>Sport Mediaset - La giornata</title>
+    <title>Sport Mediaset La Giornata</title>
   </programme>
   <programme start="20261228014500 +0000" stop="20261228015200 +0000" channel="Italia 1">
     <title>Camera Cafe'</title>
@@ -4574,19 +4367,19 @@
     <title>I Love Radio Rock</title>
   </programme>
   <programme start="20261228040600 +0000" stop="20261228042600 +0000" channel="Italia 1">
-    <title>Cose di questo mondo</title>
+    <title>Cose Di Questo Mondo</title>
   </programme>
   <programme start="20261228042600 +0000" stop="20261228051200 +0000" channel="Italia 1">
-    <title>C'e' un mistero in mezzo al mare - Le isole e i loro segreti</title>
+    <title>C'e' Un Mistero In Mezzo Al Mare Le Isole E I Loro Segreti</title>
   </programme>
   <programme start="20261228051200 +0000" stop="20261228060400 +0000" channel="Italia 1">
-    <title>New kids in the wild</title>
+    <title>New Kids In The Wild</title>
   </programme>
   <programme start="20261228060400 +0000" stop="20261228074500 +0000" channel="Italia 1">
-    <title>Taddeo l'esploratore e la tavola di smeraldo</title>
+    <title>Taddeo L'esploratore E La Tavola Di Smeraldo</title>
   </programme>
   <programme start="20261228074500 +0000" stop="20261228093400 +0000" channel="Italia 1">
-    <title>Scooby-Doo 2: Mostri scatenati</title>
+    <title>Scooby Doo 2: Mostri Scatenati</title>
   </programme>
   <programme start="20261228093400 +0000" stop="20261228112500 +0000" channel="Italia 1">
     <title>Beethoven 2</title>
@@ -4595,22 +4388,22 @@
     <title>Studio Aperto</title>
   </programme>
   <programme start="20261228120500 +0000" stop="20261228124900 +0000" channel="Italia 1">
-    <title>Sport mediaset 2026</title>
+    <title>Sport Mediaset 2026</title>
   </programme>
   <programme start="20261228124900 +0000" stop="20261228130800 +0000" channel="Italia 1">
     <title>Sport Mediaset Extra</title>
   </programme>
   <programme start="20261228130800 +0000" stop="20261228150500 +0000" channel="Italia 1">
-    <title>Pan - Viaggio sull'isola che non c'e'</title>
+    <title>Pan Viaggio Sull'isola Che Non C'e'</title>
   </programme>
   <programme start="20261228150500 +0000" stop="20261228165100 +0000" channel="Italia 1">
     <title>The Time Machine</title>
   </programme>
   <programme start="20261228165100 +0000" stop="20261228165600 +0000" channel="Italia 1">
-    <title>Sport mediaset - anticipazione</title>
+    <title>Sport Mediaset Anticipazione</title>
   </programme>
   <programme start="20261228165600 +0000" stop="20261228172100 +0000" channel="Italia 1">
-    <title>Sport mediaset</title>
+    <title>Sport Mediaset</title>
   </programme>
   <programme start="20261228172100 +0000" stop="20261228173000 +0000" channel="Italia 1">
     <title>Studio Aperto Live</title>
@@ -4622,28 +4415,28 @@
     <title>Studio Aperto Mag</title>
   </programme>
   <programme start="20261228183300 +0000" stop="20261228193700 +0000" channel="Italia 1">
-    <title>C.S.I. - Scena del crimine</title>
+    <title>C.s.i. Scena Del Crimine</title>
   </programme>
   <programme start="20261228193700 +0000" stop="20261228202600 +0000" channel="Italia 1">
-    <title>NCIS - Unita' Anticrimine</title>
+    <title>Ncis Unita' Anticrimine</title>
   </programme>
   <programme start="20261228202600 +0000" stop="20261228234100 +0000" channel="Italia 1">
-    <title>Dune - Parte due - PrimaTv</title>
+    <title>Dune Parte Due</title>
   </programme>
   <programme start="20261228234100 +0000" stop="20261229015300 +0000" channel="Italia 1">
     <title>Mad Max: Fury Road</title>
   </programme>
   <programme start="20261229015300 +0000" stop="20261229021800 +0000" channel="Italia 1">
-    <title>E-Planet</title>
+    <title>E Planet</title>
   </programme>
   <programme start="20261229021800 +0000" stop="20261229023000 +0000" channel="Italia 1">
-    <title>Studio Aperto - La giornata</title>
+    <title>Studio Aperto La Giornata</title>
   </programme>
   <programme start="20261229023000 +0000" stop="20261229024600 +0000" channel="Italia 1">
-    <title>Sport Mediaset - La giornata</title>
+    <title>Sport Mediaset La Giornata</title>
   </programme>
   <programme start="20261229024600 +0000" stop="20261229041900 +0000" channel="Italia 1">
-    <title>L'estate all'improvviso</title>
+    <title>L'estate All'improvviso</title>
   </programme>
   <programme start="20261229041900 +0000" stop="20261229042300 +0000" channel="Italia 1">
     <title>Camera Cafe'</title>
@@ -4652,25 +4445,25 @@
     <title>Camera Cafe'</title>
   </programme>
   <programme start="20261229042900 +0000" stop="20261229051600 +0000" channel="Italia 1">
-    <title>C'e' un mistero in mezzo al mare - le isole e i loro segreti</title>
+    <title>C'e' Un Mistero In Mezzo Al Mare Le Isole E I Loro Segreti</title>
   </programme>
   <programme start="20261229051600 +0000" stop="20261229060800 +0000" channel="Italia 1">
-    <title>New kids in the wild</title>
+    <title>New Kids In The Wild</title>
   </programme>
   <programme start="20261229060800 +0000" stop="20261229074900 +0000" channel="Italia 1">
-    <title>Mummie - A spasso nel tempo</title>
+    <title>Mummie A Spasso Nel Tempo</title>
   </programme>
   <programme start="20261229074900 +0000" stop="20261229093300 +0000" channel="Italia 1">
-    <title>Babe: Maialino coraggioso</title>
+    <title>Babe: Maialino Coraggioso</title>
   </programme>
   <programme start="20261229093300 +0000" stop="20261229112500 +0000" channel="Italia 1">
-    <title>Babe va in citta'</title>
+    <title>Babe Va In Citta'</title>
   </programme>
   <programme start="20261229112500 +0000" stop="20261229120500 +0000" channel="Italia 1">
     <title>Studio Aperto</title>
   </programme>
   <programme start="20261229120500 +0000" stop="20261229125100 +0000" channel="Italia 1">
-    <title>Sport mediaset 2026</title>
+    <title>Sport Mediaset 2026</title>
   </programme>
   <programme start="20261229125100 +0000" stop="20261229131100 +0000" channel="Italia 1">
     <title>Sport Mediaset Extra</title>
@@ -4679,13 +4472,13 @@
     <title>Space Jam</title>
   </programme>
   <programme start="20261229143900 +0000" stop="20261229165000 +0000" channel="Italia 1">
-    <title>Space Jam - New Legends</title>
+    <title>Space Jam New Legends</title>
   </programme>
   <programme start="20261229165000 +0000" stop="20261229165500 +0000" channel="Italia 1">
-    <title>Sport mediaset - anticipazione</title>
+    <title>Sport Mediaset Anticipazione</title>
   </programme>
   <programme start="20261229165500 +0000" stop="20261229172000 +0000" channel="Italia 1">
-    <title>Sport mediaset</title>
+    <title>Sport Mediaset</title>
   </programme>
   <programme start="20261229172000 +0000" stop="20261229173000 +0000" channel="Italia 1">
     <title>Studio Aperto Live</title>
@@ -4697,25 +4490,25 @@
     <title>Studio Aperto Mag</title>
   </programme>
   <programme start="20261229183300 +0000" stop="20261229193400 +0000" channel="Italia 1">
-    <title>C.S.I. - Scena del crimine</title>
+    <title>C.s.i. Scena Del Crimine</title>
   </programme>
   <programme start="20261229193400 +0000" stop="20261229202400 +0000" channel="Italia 1">
-    <title>NCIS - Unita' Anticrimine</title>
+    <title>Ncis Unita' Anticrimine</title>
   </programme>
   <programme start="20261229202400 +0000" stop="20261229222800 +0000" channel="Italia 1">
-    <title>La banda dei Babbi Natale</title>
+    <title>La Banda Dei Babbi Natale</title>
   </programme>
   <programme start="20261229222800 +0000" stop="20261230003900 +0000" channel="Italia 1">
-    <title>La leggenda di Al, John &amp; Jack</title>
+    <title>La Leggenda Di Al, John &amp; Jack</title>
   </programme>
   <programme start="20261230003900 +0000" stop="20261230005200 +0000" channel="Italia 1">
-    <title>Studio Aperto - La giornata</title>
+    <title>Studio Aperto La Giornata</title>
   </programme>
   <programme start="20261230005200 +0000" stop="20261230011300 +0000" channel="Italia 1">
-    <title>Sport Mediaset - La giornata</title>
+    <title>Sport Mediaset La Giornata</title>
   </programme>
   <programme start="20261230011300 +0000" stop="20261230030200 +0000" channel="Italia 1">
-    <title>In ricchezza e in poverta'</title>
+    <title>In Ricchezza E In Poverta'</title>
   </programme>
   <programme start="20261230030200 +0000" stop="20261230030800 +0000" channel="Italia 1">
     <title>Camera Cafe'</title>
@@ -4724,16 +4517,16 @@
     <title>Camera Cafe'</title>
   </programme>
   <programme start="20261230031200 +0000" stop="20261230035500 +0000" channel="Italia 1">
-    <title>C'e' un mistero in mezzo al mare - le isole e i loro segreti</title>
+    <title>C'e' Un Mistero In Mezzo Al Mare Le Isole E I Loro Segreti</title>
   </programme>
   <programme start="20261230035500 +0000" stop="20261230043800 +0000" channel="Italia 1">
-    <title>C'e' un mistero in mezzo al mare - Le isole e i loro segreti</title>
+    <title>C'e' Un Mistero In Mezzo Al Mare Le Isole E I Loro Segreti</title>
   </programme>
   <programme start="20261230043800 +0000" stop="20261230052500 +0000" channel="Italia 1">
-    <title>C'e' un mistero in mezzo al mare - Le isole e i loro segreti</title>
+    <title>C'e' Un Mistero In Mezzo Al Mare Le Isole E I Loro Segreti</title>
   </programme>
   <programme start="20261230052500 +0000" stop="20261230061600 +0000" channel="Italia 1">
-    <title>New kids in the wild</title>
+    <title>New Kids In The Wild</title>
   </programme>
   <programme start="20261228002500 +0000" stop="20261228003000 +0000" channel="RAI 1">
     <title>Che tempo fa</title>
@@ -4897,6 +4690,27 @@
   <programme start="20261229222500 +0000" stop="20261229223000 +0000" channel="RAI 1">
     <title>Tg1</title>
   </programme>
+  <programme start="20261229223000 +0000" stop="20261230003000 +0000" channel="RAI 1">
+    <title>Togo - Una grande amicizia</title>
+  </programme>
+  <programme start="20261230003000 +0000" stop="20261230020000 +0000" channel="RAI 1">
+    <title>Sottovoce</title>
+  </programme>
+  <programme start="20261230020000 +0000" stop="20261230024500 +0000" channel="RAI 1">
+    <title>Doc Martin</title>
+  </programme>
+  <programme start="20261230024500 +0000" stop="20261230045500 +0000" channel="RAI 1">
+    <title>RaiNews</title>
+  </programme>
+  <programme start="20261230045500 +0000" stop="20261230052800 +0000" channel="RAI 1">
+    <title>1mattina News</title>
+  </programme>
+  <programme start="20261230052800 +0000" stop="20261230053000 +0000" channel="RAI 1">
+    <title>CCISS - Viaggiare informati</title>
+  </programme>
+  <programme start="20261230053000 +0000" stop="20261230060000 +0000" channel="RAI 1">
+    <title>Tg1</title>
+  </programme>
   <programme start="20261228050000 +0000" stop="20261228051500 +0000" channel="RAI 2">
     <title>Piloti</title>
   </programme>
@@ -4925,7 +4739,7 @@
     <title>TG Sport</title>
   </programme>
   <programme start="20261228101500 +0000" stop="20261228120000 +0000" channel="RAI 2">
-    <title>Sci Alpino: Coppa Del Mondo 2026-2027 - Bormio (ITA): Discesa Maschile</title>
+    <title>Sci Alpino: Coppa Del Mondo 2026-2027 - Bormio: Discesa Libera (1a Parte)</title>
   </programme>
   <programme start="20261228120000 +0000" stop="20261228123000 +0000" channel="RAI 2">
     <title>TG2 GIORNO</title>
@@ -4967,13 +4781,13 @@
     <title>TG2 20.30</title>
   </programme>
   <programme start="20261228200000 +0000" stop="20261228200500 +0000" channel="RAI 2">
-    <title>Will Coyote &amp; Bee Beep - Caduta Massi</title>
+    <title>Looney Tunes</title>
   </programme>
   <programme start="20261228200500 +0000" stop="20261228201000 +0000" channel="RAI 2">
-    <title>Will Coyote &amp; Bee Beep - Forza Telecomandata</title>
+    <title>Looney Tunes</title>
   </programme>
   <programme start="20261228201000 +0000" stop="20261228202000 +0000" channel="RAI 2">
-    <title>Tom &amp; Jerry - Jerry E Il Leone</title>
+    <title>Tom &amp; Jerry</title>
   </programme>
   <programme start="20261228202000 +0000" stop="20261228203000 +0000" channel="RAI 2">
     <title>Gatto Silvestro - Aquila Nana</title>
@@ -5081,10 +4895,10 @@
     <title>TG2 20.30</title>
   </programme>
   <programme start="20261229200000 +0000" stop="20261229200500 +0000" channel="RAI 2">
-    <title>Will Coyote &amp; Bee Beep - Willy Il Visionario</title>
+    <title>Looney Tunes</title>
   </programme>
   <programme start="20261229200500 +0000" stop="20261229201500 +0000" channel="RAI 2">
-    <title>Will Coyote &amp; Bee Beep - Pronti! Attenti! Via!!!</title>
+    <title>Looney Tunes</title>
   </programme>
   <programme start="20261229201500 +0000" stop="20261229203000 +0000" channel="RAI 2">
     <title>Gatto Silvestro - Lezioni Di Caccia</title>
@@ -5098,6 +4912,36 @@
   <programme start="20261230003000 +0000" stop="20261230022100 +0000" channel="RAI 2">
     <title>Lo chiamavano Jeeg Robot</title>
   </programme>
+  <programme start="20261230022100 +0000" stop="20261230022500 +0000" channel="RAI 2">
+    <title>Meteo 2</title>
+  </programme>
+  <programme start="20261230022500 +0000" stop="20261230023000 +0000" channel="RAI 2">
+    <title>Appuntamento Al Cinema</title>
+  </programme>
+  <programme start="20261230023000 +0000" stop="20261230031000 +0000" channel="RAI 2">
+    <title>Un milione di piccole cose</title>
+  </programme>
+  <programme start="20261230031000 +0000" stop="20261230035000 +0000" channel="RAI 2">
+    <title>Un milione di piccole cose</title>
+  </programme>
+  <programme start="20261230035000 +0000" stop="20261230040000 +0000" channel="RAI 2">
+    <title>Zio Gianni</title>
+  </programme>
+  <programme start="20261230040000 +0000" stop="20261230041000 +0000" channel="RAI 2">
+    <title>Impazienti</title>
+  </programme>
+  <programme start="20261230041000 +0000" stop="20261230042500 +0000" channel="RAI 2">
+    <title>Piloti</title>
+  </programme>
+  <programme start="20261230042500 +0000" stop="20261230050000 +0000" channel="RAI 2">
+    <title>Medici in corsia</title>
+  </programme>
+  <programme start="20261230050000 +0000" stop="20261230051500 +0000" channel="RAI 2">
+    <title>Medici in corsia</title>
+  </programme>
+  <programme start="20261230051500 +0000" stop="20261230060500 +0000" channel="RAI 2">
+    <title>La Grande Vallata</title>
+  </programme>
   <programme start="20261228005000 +0000" stop="20261228010000 +0000" channel="RAI 3">
     <title>Fuori Orario. Cose (mai) viste</title>
   </programme>
@@ -5110,131 +4954,119 @@
   <programme start="20261228043800 +0000" stop="20261228050000 +0000" channel="RAI 3">
     <title>Fuori Orario. Cose (mai) viste</title>
   </programme>
-  <programme start="20261228050000 +0000" stop="20261228230500 +0000" channel="RAI 3">
+  <programme start="20261228050000 +0000" stop="20261228060000 +0000" channel="RAI 3">
     <title>RaiNews24</title>
   </programme>
-  <programme start="20261228230500 +0000" stop="20261228231500 +0000" channel="RAI 3">
-    <title>TG3 Sera</title>
-  </programme>
-  <programme start="20261228231500 +0000" stop="20261228232000 +0000" channel="RAI 3">
-    <title>Meteo 3</title>
-  </programme>
-  <programme start="20261228232000 +0000" stop="20261229005000 +0000" channel="RAI 3">
-    <title>La Timeline dell'Anno</title>
-  </programme>
-  <programme start="20261229005000 +0000" stop="20261229010000 +0000" channel="RAI 3">
-    <title>Fuori Orario. Cose (mai) viste</title>
-  </programme>
-  <programme start="20261229010000 +0000" stop="20261229032000 +0000" channel="RAI 3">
-    <title>À Flor do Mar</title>
-  </programme>
-  <programme start="20261229032000 +0000" stop="20261229043800 +0000" channel="RAI 3">
-    <title>Frammenti di un film elemosina</title>
-  </programme>
-  <programme start="20261229043800 +0000" stop="20261229050000 +0000" channel="RAI 3">
-    <title>Fuori Orario. Cose (mai) viste</title>
-  </programme>
-  <programme start="20261229050000 +0000" stop="20261229060000 +0000" channel="RAI 3">
-    <title>RaiNews24</title>
-  </programme>
-  <programme start="20261229060000 +0000" stop="20261229063000 +0000" channel="RAI 3">
+  <programme start="20261228060000 +0000" stop="20261228063000 +0000" channel="RAI 3">
     <title>TGR Buongiorno Italia</title>
   </programme>
-  <programme start="20261229063000 +0000" stop="20261229070000 +0000" channel="RAI 3">
+  <programme start="20261228063000 +0000" stop="20261228070000 +0000" channel="RAI 3">
     <title>TGR Buongiorno Regione</title>
   </programme>
-  <programme start="20261229070000 +0000" stop="20261229073000 +0000" channel="RAI 3">
+  <programme start="20261228070000 +0000" stop="20261228073000 +0000" channel="RAI 3">
     <title>Il fiuto di Sherlock Holmes Episodio 1 -</title>
   </programme>
-  <programme start="20261229073000 +0000" stop="20261229090500 +0000" channel="RAI 3">
+  <programme start="20261228073000 +0000" stop="20261228090500 +0000" channel="RAI 3">
     <title>Un ettaro di cielo</title>
   </programme>
-  <programme start="20261229090500 +0000" stop="20261229105500 +0000" channel="RAI 3">
+  <programme start="20261228090500 +0000" stop="20261228105500 +0000" channel="RAI 3">
     <title>Il Paradiso può attendere</title>
   </programme>
-  <programme start="20261229105500 +0000" stop="20261229110000 +0000" channel="RAI 3">
+  <programme start="20261228105500 +0000" stop="20261228110000 +0000" channel="RAI 3">
     <title>Meteo 3</title>
   </programme>
-  <programme start="20261229110000 +0000" stop="20261229112500 +0000" channel="RAI 3">
+  <programme start="20261228110000 +0000" stop="20261228112500 +0000" channel="RAI 3">
     <title>TG3</title>
   </programme>
-  <programme start="20261229112500 +0000" stop="20261229114500 +0000" channel="RAI 3">
+  <programme start="20261228112500 +0000" stop="20261228114500 +0000" channel="RAI 3">
     <title>Mestieri della Tv Seconda Stagione</title>
   </programme>
-  <programme start="20261229114500 +0000" stop="20261229121500 +0000" channel="RAI 3">
+  <programme start="20261228114500 +0000" stop="20261228121500 +0000" channel="RAI 3">
     <title>Quante storie</title>
   </programme>
-  <programme start="20261229121500 +0000" stop="20261229130000 +0000" channel="RAI 3">
+  <programme start="20261228121500 +0000" stop="20261228130000 +0000" channel="RAI 3">
     <title>Passato e Presente: Gli ultimi pagani co</title>
   </programme>
-  <programme start="20261229130000 +0000" stop="20261229131900 +0000" channel="RAI 3">
+  <programme start="20261228130000 +0000" stop="20261228131900 +0000" channel="RAI 3">
     <title>TG Regione</title>
   </programme>
-  <programme start="20261229131900 +0000" stop="20261229132000 +0000" channel="RAI 3">
+  <programme start="20261228131900 +0000" stop="20261228132000 +0000" channel="RAI 3">
     <title>TG Regione Meteo</title>
   </programme>
-  <programme start="20261229132000 +0000" stop="20261229134900 +0000" channel="RAI 3">
+  <programme start="20261228132000 +0000" stop="20261228134900 +0000" channel="RAI 3">
     <title>TG3</title>
   </programme>
-  <programme start="20261229134900 +0000" stop="20261229135000 +0000" channel="RAI 3">
+  <programme start="20261228134900 +0000" stop="20261228135000 +0000" channel="RAI 3">
     <title>Meteo 3</title>
   </programme>
-  <programme start="20261229135000 +0000" stop="20261229140500 +0000" channel="RAI 3">
+  <programme start="20261228135000 +0000" stop="20261228140500 +0000" channel="RAI 3">
     <title>LEONARDO</title>
   </programme>
-  <programme start="20261229140500 +0000" stop="20261229141500 +0000" channel="RAI 3">
+  <programme start="20261228140500 +0000" stop="20261228141500 +0000" channel="RAI 3">
     <title>PIAZZA AFFARI</title>
   </programme>
-  <programme start="20261229141500 +0000" stop="20261229142000 +0000" channel="RAI 3">
+  <programme start="20261228141500 +0000" stop="20261228142000 +0000" channel="RAI 3">
     <title>TG3 LIS</title>
   </programme>
-  <programme start="20261229142000 +0000" stop="20261229142500 +0000" channel="RAI 3">
+  <programme start="20261228142000 +0000" stop="20261228142500 +0000" channel="RAI 3">
     <title>Rai Parlamento Telegiornale</title>
   </programme>
-  <programme start="20261229142500 +0000" stop="20261229151000 +0000" channel="RAI 3">
+  <programme start="20261228142500 +0000" stop="20261228151000 +0000" channel="RAI 3">
     <title>Caffè Italia</title>
   </programme>
-  <programme start="20261229151000 +0000" stop="20261229152000 +0000" channel="RAI 3">
+  <programme start="20261228151000 +0000" stop="20261228152000 +0000" channel="RAI 3">
     <title>sVista</title>
   </programme>
-  <programme start="20261229152000 +0000" stop="20261229160000 +0000" channel="RAI 3">
+  <programme start="20261228152000 +0000" stop="20261228160000 +0000" channel="RAI 3">
     <title>Aspettando Geo</title>
   </programme>
-  <programme start="20261229160000 +0000" stop="20261229180000 +0000" channel="RAI 3">
+  <programme start="20261228160000 +0000" stop="20261228180000 +0000" channel="RAI 3">
     <title>Geo</title>
   </programme>
-  <programme start="20261229180000 +0000" stop="20261229183000 +0000" channel="RAI 3">
+  <programme start="20261228180000 +0000" stop="20261228183000 +0000" channel="RAI 3">
     <title>TG3</title>
   </programme>
-  <programme start="20261229183000 +0000" stop="20261229185100 +0000" channel="RAI 3">
+  <programme start="20261228183000 +0000" stop="20261228185100 +0000" channel="RAI 3">
     <title>TG Regione</title>
   </programme>
-  <programme start="20261229185100 +0000" stop="20261229190000 +0000" channel="RAI 3">
+  <programme start="20261228185100 +0000" stop="20261228190000 +0000" channel="RAI 3">
     <title>TG Regione Meteo</title>
   </programme>
-  <programme start="20261229190000 +0000" stop="20261229191500 +0000" channel="RAI 3">
+  <programme start="20261228190000 +0000" stop="20261228191500 +0000" channel="RAI 3">
     <title>Blob</title>
   </programme>
-  <programme start="20261229191500 +0000" stop="20261229193500 +0000" channel="RAI 3">
+  <programme start="20261228191500 +0000" stop="20261228193500 +0000" channel="RAI 3">
     <title>Nuovi Eroi</title>
   </programme>
-  <programme start="20261229193500 +0000" stop="20261229194500 +0000" channel="RAI 3">
+  <programme start="20261228193500 +0000" stop="20261228194500 +0000" channel="RAI 3">
     <title>Il Cavallo e la Torre</title>
   </programme>
-  <programme start="20261229194500 +0000" stop="20261229201500 +0000" channel="RAI 3">
+  <programme start="20261228194500 +0000" stop="20261228201500 +0000" channel="RAI 3">
     <title>Un posto al sole</title>
   </programme>
-  <programme start="20261229201500 +0000" stop="20261229215000 +0000" channel="RAI 3">
+  <programme start="20261228201500 +0000" stop="20261228215000 +0000" channel="RAI 3">
     <title>Green Lovers 3</title>
   </programme>
-  <programme start="20261229215000 +0000" stop="20261229220000 +0000" channel="RAI 3">
+  <programme start="20261228215000 +0000" stop="20261228220000 +0000" channel="RAI 3">
     <title>TG3 Sera</title>
   </programme>
-  <programme start="20261229220000 +0000" stop="20261229220500 +0000" channel="RAI 3">
+  <programme start="20261228220000 +0000" stop="20261228220500 +0000" channel="RAI 3">
     <title>Meteo 3</title>
   </programme>
-  <programme start="20261229220500 +0000" stop="20261229233500 +0000" channel="RAI 3">
+  <programme start="20261228220500 +0000" stop="20261228233500 +0000" channel="RAI 3">
     <title>Ciclo Mai Visti Prima Nino. 18 Giorni Pr</title>
+  </programme>
+  <programme start="20261228233500 +0000" stop="20261229002000 +0000" channel="RAI 3">
+    <title>O anche no</title>
+  </programme>
+  <programme start="20261229002000 +0000" stop="20261229005500 +0000" channel="RAI 3">
+    <title>Protestantesimo Voci Cristiane in Palest</title>
+  </programme>
+  <programme start="20261229005500 +0000" stop="20261229050000 +0000" channel="RAI 3">
+    <title>RaiNews24</title>
+  </programme>
+  <programme start="20261229050000 +0000" stop="20261229233500 +0000" channel="RAI 3">
+    <title>RaiNews24</title>
   </programme>
   <programme start="20261229233500 +0000" stop="20261230002000 +0000" channel="RAI 3">
     <title>O anche no</title>
@@ -5245,7 +5077,7 @@
   <programme start="20261230005500 +0000" stop="20261230050000 +0000" channel="RAI 3">
     <title>RaiNews24</title>
   </programme>
-  <programme start="20261230050000 +0000" stop="20261230233500 +0000" channel="RAI 3">
+  <programme start="20261230050000 +0000" stop="20261230060000 +0000" channel="RAI 3">
     <title>RaiNews24</title>
   </programme>
   <programme start="20261228000000 +0000" stop="20261228010000 +0000" channel="5ACTION">
