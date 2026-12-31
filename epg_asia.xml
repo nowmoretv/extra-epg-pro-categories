@@ -4,6 +4,10 @@
     <display-name>CCTV13</display-name>
     <icon src="https://images.open-epg.com/30943.png" />
   </channel>
+  <channel id="NHK World Japan">
+    <display-name>NHK World Japan</display-name>
+    <icon src="https://images.open-epg.com/19984695.png" />
+  </channel>
   <channel id="Arirang TV">
     <display-name>Arirang TV</display-name>
     <icon src="https://images.open-epg.com/x2203.png" />
@@ -16,10 +20,6 @@
     <display-name>Al Jazeera arabic</display-name>
     <icon src="https://images.open-epg.com/12947.png" />
   </channel>
-  <channel id="NDTV 24x7">
-    <display-name>NDTV 24x7</display-name>
-    <icon src="https://images.open-epg.com/16466271.png" />
-  </channel>
   <channel id="Al Jazeera english">
     <display-name>Al Jazeera english</display-name>
     <icon src="https://images.open-epg.com/1299686.png" />
@@ -27,10 +27,6 @@
   <channel id="Sky News Arabia">
     <display-name>Sky News Arabia</display-name>
     <icon src="https://images.open-epg.com/1300090.png" />
-  </channel>
-  <channel id="NHK World Japan">
-    <display-name>NHK World Japan</display-name>
-    <icon src="https://images.open-epg.com/19984695.png" />
   </channel>
   <channel id="Metro TV ID">
     <display-name>Metro TV ID</display-name>
@@ -47,6 +43,10 @@
   <channel id="CNA Mediacorp">
     <display-name>CNA Mediacorp</display-name>
     <icon src="https://images.open-epg.com/6766.png" />
+  </channel>
+  <channel id="NDTV 24x7">
+    <display-name>NDTV 24x7</display-name>
+    <icon src="https://images.open-epg.com/16466271.png" />
   </channel>
   <programme start="20261231000000 +0000" stop="20261231005500 +0000" channel="CCTV13">
     <title> 朝闻天下</title>
@@ -948,6 +948,9 @@
   <programme start="20270102052500 +0000" stop="20270102053000 +0000" channel="NHK World Japan">
     <title>Design Museum Japan</title>
   </programme>
+  <programme start="20270102053000 +0000" stop="20270102060000 +0000" channel="NHK World Japan">
+    <title>Kabuki Kool</title>
+  </programme>
   <programme start="20261231000000 +0000" stop="20261231003000 +0000" channel="NDTV 24x7">
     <title>India Matters</title>
   </programme>
@@ -1268,6 +1271,9 @@
   </programme>
   <programme start="20270102050000 +0000" stop="20270102053000 +0000" channel="NDTV 24x7">
     <title>Fault Lines</title>
+  </programme>
+  <programme start="20270102053000 +0000" stop="20270102060000 +0000" channel="NDTV 24x7">
+    <title>News</title>
   </programme>
   <programme start="20261231170000 +0000" stop="20261231170500 +0000" channel="Metro TV ID">
     <title>Metro TV</title>
@@ -1612,6 +1618,12 @@
     <title>Metro TV</title>
   </programme>
   <programme start="20270102050000 +0000" stop="20270102053000 +0000" channel="Metro TV ID">
+    <title>Metro TV</title>
+  </programme>
+  <programme start="20270102053000 +0000" stop="20270102055500 +0000" channel="Metro TV ID">
+    <title>Metro TV</title>
+  </programme>
+  <programme start="20270102055500 +0000" stop="20270102060000 +0000" channel="Metro TV ID">
     <title>Metro TV</title>
   </programme>
   <programme start="20261231000000 +0000" stop="20261231003000 +0000" channel="Arirang TV">
@@ -1968,26 +1980,8 @@
   <programme start="20270102050000 +0000" stop="20270102053000 +0000" channel="Arirang TV">
     <title>The Art Of Pairing</title>
   </programme>
-  <programme start="20261231002500 +0000" stop="20261231010000 +0000" channel="KBS World">
-    <title>Mission: Mompossible</title>
-  </programme>
-  <programme start="20261231010000 +0000" stop="20261231014000 +0000" channel="KBS World">
-    <title>A Trap Called Desire</title>
-  </programme>
-  <programme start="20261231014000 +0000" stop="20261231022000 +0000" channel="KBS World">
-    <title>Pearl in Red</title>
-  </programme>
-  <programme start="20261231022000 +0000" stop="20261231033500 +0000" channel="KBS World">
-    <title>Love on the Menu</title>
-  </programme>
-  <programme start="20261231033500 +0000" stop="20261231034000 +0000" channel="KBS World">
-    <title>The Best of Immortal Songs</title>
-  </programme>
-  <programme start="20261231034000 +0000" stop="20261231045500 +0000" channel="KBS World">
-    <title>Sound Track</title>
-  </programme>
-  <programme start="20261231045500 +0000" stop="20261231051000 +0000" channel="KBS World">
-    <title>My Run, My Way</title>
+  <programme start="20270102053000 +0000" stop="20270102060000 +0000" channel="Arirang TV">
+    <title>Home Explorers</title>
   </programme>
   <programme start="20261231051000 +0000" stop="20261231062500 +0000" channel="KBS World">
     <title>2026 Quiz on Korea</title>
@@ -2444,6 +2438,9 @@
   </programme>
   <programme start="20270102050000 +0000" stop="20270102053000 +0000" channel="ABS CBN News Channel">
     <title>BEYOND THE EXCHANGE</title>
+  </programme>
+  <programme start="20270102053000 +0000" stop="20270102060000 +0000" channel="ABS CBN News Channel">
+    <title>JUAN CONVERSATIONS</title>
   </programme>
   <programme start="20261231000000 +0000" stop="20261231010000 +0000" channel="Channel 8 Mediacorp">
     <title>The Airport Diary II - EP 5 / 飞常日志 II</title>
@@ -3237,6 +3234,33 @@
   <programme start="20270101233000 +0000" stop="20270102000000 +0000" channel="Al Jazeera english">
     <title>Inside Story</title>
   </programme>
+  <programme start="20270102000000 +0000" stop="20270102010000 +0000" channel="Al Jazeera english">
+    <title>Newshour</title>
+  </programme>
+  <programme start="20270102010000 +0000" stop="20270102020000 +0000" channel="Al Jazeera english">
+    <title>Witness</title>
+  </programme>
+  <programme start="20270102020000 +0000" stop="20270102030000 +0000" channel="Al Jazeera english">
+    <title>Newshour</title>
+  </programme>
+  <programme start="20270102030000 +0000" stop="20270102033000 +0000" channel="Al Jazeera english">
+    <title>News Live</title>
+  </programme>
+  <programme start="20270102033000 +0000" stop="20270102040000 +0000" channel="Al Jazeera english">
+    <title>101 East</title>
+  </programme>
+  <programme start="20270102040000 +0000" stop="20270102043000 +0000" channel="Al Jazeera english">
+    <title>News Live</title>
+  </programme>
+  <programme start="20270102043000 +0000" stop="20270102050000 +0000" channel="Al Jazeera english">
+    <title>Witness</title>
+  </programme>
+  <programme start="20270102050000 +0000" stop="20270102053000 +0000" channel="Al Jazeera english">
+    <title>News Live</title>
+  </programme>
+  <programme start="20270102053000 +0000" stop="20270102060000 +0000" channel="Al Jazeera english">
+    <title>Inside Story</title>
+  </programme>
   <programme start="20261231000000 +0000" stop="20261231010000 +0000" channel="Sky News Arabia">
     <title>سكاي نيوز عربية</title>
   </programme>
@@ -3379,6 +3403,24 @@
     <title>سكاي نيوز عربية</title>
   </programme>
   <programme start="20270101230000 +0000" stop="20270102000000 +0000" channel="Sky News Arabia">
+    <title>سكاي نيوز عربية</title>
+  </programme>
+  <programme start="20270102000000 +0000" stop="20270102010000 +0000" channel="Sky News Arabia">
+    <title>سكاي نيوز عربية</title>
+  </programme>
+  <programme start="20270102010000 +0000" stop="20270102020000 +0000" channel="Sky News Arabia">
+    <title>سكاي نيوز عربية</title>
+  </programme>
+  <programme start="20270102020000 +0000" stop="20270102030000 +0000" channel="Sky News Arabia">
+    <title>سكاي نيوز عربية</title>
+  </programme>
+  <programme start="20270102030000 +0000" stop="20270102040000 +0000" channel="Sky News Arabia">
+    <title>سكاي نيوز عربية</title>
+  </programme>
+  <programme start="20270102040000 +0000" stop="20270102050000 +0000" channel="Sky News Arabia">
+    <title>سكاي نيوز عربية</title>
+  </programme>
+  <programme start="20270102050000 +0000" stop="20270102060000 +0000" channel="Sky News Arabia">
     <title>سكاي نيوز عربية</title>
   </programme>
   <programme start="20261231000000 +0000" stop="20261231000500 +0000" channel="Al Jazeera arabic">
