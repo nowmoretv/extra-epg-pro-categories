@@ -1,5 +1,17 @@
 <?xml version='1.0' encoding='utf-8'?>
 <tv generator_info_name="EPG - Sudamerica">
+  <channel id="America TV PE">
+    <display-name>America TV PE</display-name>
+    <icon src="https://images.open-epg.com/40318.png" />
+  </channel>
+  <channel id="Latina PE">
+    <display-name>Latina PE</display-name>
+    <icon src="https://images.open-epg.com/x1370.png" />
+  </channel>
+  <channel id="TV Peru">
+    <display-name>TV Peru</display-name>
+    <icon src="https://images.open-epg.com/x1408.png" />
+  </channel>
   <channel id="Canal Capital CO">
     <display-name>Canal Capital CO</display-name>
     <icon src="https://images.open-epg.com/x2518.png" />
@@ -24,18 +36,6 @@
     <display-name>Senal Colombia</display-name>
     <icon src="https://images.open-epg.com/20556054.png" />
   </channel>
-  <channel id="America TV PE">
-    <display-name>America TV PE</display-name>
-    <icon src="https://images.open-epg.com/40318.png" />
-  </channel>
-  <channel id="Latina PE">
-    <display-name>Latina PE</display-name>
-    <icon src="https://images.open-epg.com/x1370.png" />
-  </channel>
-  <channel id="TV Peru">
-    <display-name>TV Peru</display-name>
-    <icon src="https://images.open-epg.com/x1408.png" />
-  </channel>
   <channel id="Ecuador TV">
     <display-name>Ecuador TV</display-name>
     <icon src="https://images.open-epg.com/17957542.png" />
@@ -51,46 +51,6 @@
   <channel id="RTS EC">
     <display-name>RTS EC</display-name>
     <icon src="https://images.open-epg.com/17957712.png" />
-  </channel>
-  <channel id="America TV AR">
-    <display-name>America TV AR</display-name>
-    <icon src="https://images.open-epg.com/x932.png" />
-  </channel>
-  <channel id="eltrece AR">
-    <display-name>eltrece AR</display-name>
-    <icon src="https://images.open-epg.com/16782302.png" />
-  </channel>
-  <channel id="Net TV AR">
-    <display-name>Net TV AR</display-name>
-    <icon src="https://images.open-epg.com/16782362.png" />
-  </channel>
-  <channel id="Telefe AR">
-    <display-name>Telefe AR</display-name>
-    <icon src="https://images.open-epg.com/x1002.png" />
-  </channel>
-  <channel id="Telemax AR">
-    <display-name>Telemax AR</display-name>
-    <icon src="https://images.open-epg.com/x1006.png" />
-  </channel>
-  <channel id="Todo Noticias AR">
-    <display-name>Todo Noticias AR</display-name>
-    <icon src="https://images.open-epg.com/16782408.png" />
-  </channel>
-  <channel id="TVP AR">
-    <display-name>TVP AR</display-name>
-    <icon src="https://images.open-epg.com/x1012.png" />
-  </channel>
-  <channel id="Telesur VE">
-    <display-name>Telesur VE</display-name>
-    <icon src="https://images.open-epg.com/11574731.png" />
-  </channel>
-  <channel id="Venevision">
-    <display-name>Venevision</display-name>
-    <icon src="https://images.open-epg.com/12665703.png" />
-  </channel>
-  <channel id="VTV VE">
-    <display-name>VTV VE</display-name>
-    <icon src="https://images.open-epg.com/12665661.png" />
   </channel>
   <channel id="Band BR">
     <display-name>Band BR</display-name>
@@ -144,6 +104,18 @@
     <display-name>Ve Plus VE</display-name>
     <icon src="https://images.open-epg.com/17661.png" />
   </channel>
+  <channel id="Telesur VE">
+    <display-name>Telesur VE</display-name>
+    <icon src="https://images.open-epg.com/11574731.png" />
+  </channel>
+  <channel id="Venevision">
+    <display-name>Venevision</display-name>
+    <icon src="https://images.open-epg.com/12665703.png" />
+  </channel>
+  <channel id="VTV VE">
+    <display-name>VTV VE</display-name>
+    <icon src="https://images.open-epg.com/12665661.png" />
+  </channel>
   <channel id="Canal 13 CL">
     <display-name>Canal 13 CL</display-name>
     <icon src="https://images.open-epg.com/21233.png" />
@@ -168,6 +140,34 @@
     <display-name>TVN CL</display-name>
     <icon src="https://images.open-epg.com/21410.png" />
   </channel>
+  <channel id="America TV AR">
+    <display-name>America TV AR</display-name>
+    <icon src="https://images.open-epg.com/x932.png" />
+  </channel>
+  <channel id="eltrece AR">
+    <display-name>eltrece AR</display-name>
+    <icon src="https://images.open-epg.com/16782302.png" />
+  </channel>
+  <channel id="Net TV AR">
+    <display-name>Net TV AR</display-name>
+    <icon src="https://images.open-epg.com/16782362.png" />
+  </channel>
+  <channel id="Telefe AR">
+    <display-name>Telefe AR</display-name>
+    <icon src="https://images.open-epg.com/x1002.png" />
+  </channel>
+  <channel id="Telemax AR">
+    <display-name>Telemax AR</display-name>
+    <icon src="https://images.open-epg.com/x1006.png" />
+  </channel>
+  <channel id="Todo Noticias AR">
+    <display-name>Todo Noticias AR</display-name>
+    <icon src="https://images.open-epg.com/16782408.png" />
+  </channel>
+  <channel id="TVP AR">
+    <display-name>TVP AR</display-name>
+    <icon src="https://images.open-epg.com/x1012.png" />
+  </channel>
   <channel id="Bolivia TV">
     <display-name>Bolivia TV</display-name>
     <icon src="https://images.open-epg.com/11574690.png" />
@@ -180,12 +180,6 @@
     <display-name>Red Uno BO</display-name>
     <icon src="https://images.open-epg.com/11574723.png" />
   </channel>
-  <programme start="20270101010000 +0000" stop="20270101020000 +0000" channel="America TV AR">
-    <title>BTV buena televisión</title>
-  </programme>
-  <programme start="20270101020000 +0000" stop="20270101030000 +0000" channel="America TV AR">
-    <title>Especial pasión año nuevo</title>
-  </programme>
   <programme start="20270101030000 +0000" stop="20270101040000 +0000" channel="America TV AR">
     <title>Especial pasión año nuevo</title>
   </programme>
@@ -285,12 +279,6 @@
   <programme start="20270103040000 +0000" stop="20270103083000 +0000" channel="America TV AR">
     <title>Pasión de sábado</title>
   </programme>
-  <programme start="20270101000000 +0000" stop="20270101013000 +0000" channel="eltrece AR">
-    <title>Extraños en la noche</title>
-  </programme>
-  <programme start="20270101013000 +0000" stop="20270101023000 +0000" channel="eltrece AR">
-    <title>Abel Pintos en concierto</title>
-  </programme>
   <programme start="20270101023000 +0000" stop="20270101040000 +0000" channel="eltrece AR">
     <title>Lo mejor de la música</title>
   </programme>
@@ -378,12 +366,6 @@
   <programme start="20270103040000 +0000" stop="20270103113000 +0000" channel="eltrece AR">
     <title>Fuera del aire</title>
   </programme>
-  <programme start="20270101000000 +0000" stop="20270101013000 +0000" channel="Net TV AR">
-    <title>Cine Net</title>
-  </programme>
-  <programme start="20270101013000 +0000" stop="20270101030000 +0000" channel="Net TV AR">
-    <title>El señor de los cielos</title>
-  </programme>
   <programme start="20270101030000 +0000" stop="20270101040000 +0000" channel="Net TV AR">
     <title>Biri Biri</title>
   </programme>
@@ -399,38 +381,38 @@
   <programme start="20270101090000 +0000" stop="20270101100000 +0000" channel="Net TV AR">
     <title>El señor de los cielos</title>
   </programme>
-  <programme start="20270101100000 +0000" stop="20270101103000 +0000" channel="Net TV AR">
+  <programme start="20270101100000 +0000" stop="20270101110000 +0000" channel="Net TV AR">
     <title>Programa pagado</title>
-  </programme>
-  <programme start="20270101103000 +0000" stop="20270101110000 +0000" channel="Net TV AR">
-    <title>El señor de los cielos</title>
   </programme>
   <programme start="20270101110000 +0000" stop="20270101120000 +0000" channel="Net TV AR">
     <title>RePerfilAr</title>
   </programme>
-  <programme start="20270101120000 +0000" stop="20270101143000 +0000" channel="Net TV AR">
-    <title>Alégrate la mañana</title>
+  <programme start="20270101120000 +0000" stop="20270101133000 +0000" channel="Net TV AR">
+    <title>Enemigo en casa</title>
   </programme>
-  <programme start="20270101143000 +0000" stop="20270101160000 +0000" channel="Net TV AR">
-    <title>Locas lindas</title>
+  <programme start="20270101133000 +0000" stop="20270101150000 +0000" channel="Net TV AR">
+    <title>La casa</title>
   </programme>
-  <programme start="20270101160000 +0000" stop="20270101173000 +0000" channel="Net TV AR">
-    <title>Gossip</title>
+  <programme start="20270101150000 +0000" stop="20270101163000 +0000" channel="Net TV AR">
+    <title>Especies 3</title>
   </programme>
-  <programme start="20270101173000 +0000" stop="20270101190000 +0000" channel="Net TV AR">
-    <title>Entrometidos</title>
+  <programme start="20270101163000 +0000" stop="20270101180000 +0000" channel="Net TV AR">
+    <title>El quinto infierno</title>
   </programme>
-  <programme start="20270101190000 +0000" stop="20270101210000 +0000" channel="Net TV AR">
-    <title>La piloto</title>
+  <programme start="20270101180000 +0000" stop="20270101193000 +0000" channel="Net TV AR">
+    <title>Enemigo en casa</title>
   </programme>
-  <programme start="20270101210000 +0000" stop="20270101230000 +0000" channel="Net TV AR">
-    <title>Yuyito a la tarde</title>
+  <programme start="20270101193000 +0000" stop="20270101210000 +0000" channel="Net TV AR">
+    <title>La casa</title>
   </programme>
-  <programme start="20270101230000 +0000" stop="20270102000000 +0000" channel="Net TV AR">
-    <title>Caso cerrado</title>
+  <programme start="20270101210000 +0000" stop="20270101223000 +0000" channel="Net TV AR">
+    <title>Especies 3</title>
+  </programme>
+  <programme start="20270101223000 +0000" stop="20270102000000 +0000" channel="Net TV AR">
+    <title>El quinto infierno</title>
   </programme>
   <programme start="20270102000000 +0000" stop="20270102013000 +0000" channel="Net TV AR">
-    <title>Cine Net</title>
+    <title>Prisionero de guerra 2: Desaparecido en acción</title>
   </programme>
   <programme start="20270102013000 +0000" stop="20270102030000 +0000" channel="Net TV AR">
     <title>El señor de los cielos</title>
@@ -450,17 +432,14 @@
   <programme start="20270102090000 +0000" stop="20270102100000 +0000" channel="Net TV AR">
     <title>TV Compras</title>
   </programme>
-  <programme start="20270102100000 +0000" stop="20270102103000 +0000" channel="Net TV AR">
+  <programme start="20270102100000 +0000" stop="20270102110000 +0000" channel="Net TV AR">
     <title>Programa pagado</title>
   </programme>
-  <programme start="20270102103000 +0000" stop="20270102110000 +0000" channel="Net TV AR">
-    <title>Caras y negocios</title>
+  <programme start="20270102110000 +0000" stop="20270102120000 +0000" channel="Net TV AR">
+    <title>La realeza</title>
   </programme>
-  <programme start="20270102110000 +0000" stop="20270102123000 +0000" channel="Net TV AR">
-    <title>Programa pagado</title>
-  </programme>
-  <programme start="20270102123000 +0000" stop="20270102133000 +0000" channel="Net TV AR">
-    <title>Falta sentido común</title>
+  <programme start="20270102120000 +0000" stop="20270102133000 +0000" channel="Net TV AR">
+    <title>Soldado universal 3</title>
   </programme>
   <programme start="20270102133000 +0000" stop="20270102140000 +0000" channel="Net TV AR">
     <title>Música y palabras de inspiración</title>
@@ -474,35 +453,32 @@
   <programme start="20270102150000 +0000" stop="20270102153000 +0000" channel="Net TV AR">
     <title>Argentinos por Argentina</title>
   </programme>
-  <programme start="20270102153000 +0000" stop="20270102170000 +0000" channel="Net TV AR">
-    <title>Película</title>
+  <programme start="20270102153000 +0000" stop="20270102160000 +0000" channel="Net TV AR">
+    <title>La piloto</title>
   </programme>
-  <programme start="20270102170000 +0000" stop="20270102183000 +0000" channel="Net TV AR">
-    <title>Película</title>
+  <programme start="20270102160000 +0000" stop="20270102173000 +0000" channel="Net TV AR">
+    <title>Soldado universal 3</title>
   </programme>
-  <programme start="20270102183000 +0000" stop="20270102200000 +0000" channel="Net TV AR">
-    <title>Película</title>
+  <programme start="20270102173000 +0000" stop="20270102190000 +0000" channel="Net TV AR">
+    <title>Crímenes cruzados</title>
   </programme>
-  <programme start="20270102200000 +0000" stop="20270102213000 +0000" channel="Net TV AR">
-    <title>Película</title>
+  <programme start="20270102190000 +0000" stop="20270102203000 +0000" channel="Net TV AR">
+    <title>Juegos, trampas y dos armas humeantes</title>
   </programme>
-  <programme start="20270102213000 +0000" stop="20270102230000 +0000" channel="Net TV AR">
-    <title>Película</title>
+  <programme start="20270102203000 +0000" stop="20270102220000 +0000" channel="Net TV AR">
+    <title>Efectos especiales</title>
   </programme>
-  <programme start="20270102230000 +0000" stop="20270103003000 +0000" channel="Net TV AR">
-    <title>Película</title>
+  <programme start="20270102220000 +0000" stop="20270102233000 +0000" channel="Net TV AR">
+    <title>Prisionero de guerra 2: Desaparecido en acción</title>
   </programme>
-  <programme start="20270103003000 +0000" stop="20270103020000 +0000" channel="Net TV AR">
-    <title>Película</title>
+  <programme start="20270102233000 +0000" stop="20270103010000 +0000" channel="Net TV AR">
+    <title>El barón rojo</title>
   </programme>
-  <programme start="20270103020000 +0000" stop="20270103030000 +0000" channel="Net TV AR">
-    <title>BPM</title>
+  <programme start="20270103010000 +0000" stop="20270103030000 +0000" channel="Net TV AR">
+    <title>Mi suplente</title>
   </programme>
-  <programme start="20270103030000 +0000" stop="20270103033000 +0000" channel="Net TV AR">
-    <title>Belleza fashion</title>
-  </programme>
-  <programme start="20270103033000 +0000" stop="20270103040000 +0000" channel="Net TV AR">
-    <title>Caras realeza</title>
+  <programme start="20270103030000 +0000" stop="20270103040000 +0000" channel="Net TV AR">
+    <title>Caso cerrado</title>
   </programme>
   <programme start="20270103040000 +0000" stop="20270103050000 +0000" channel="Net TV AR">
     <title>TV Compras</title>
@@ -512,12 +488,6 @@
   </programme>
   <programme start="20270103053000 +0000" stop="20270103090000 +0000" channel="Net TV AR">
     <title>El señor de los cielos</title>
-  </programme>
-  <programme start="20270101000000 +0000" stop="20270101010000 +0000" channel="Telefe AR">
-    <title>Pasapalabra</title>
-  </programme>
-  <programme start="20270101010000 +0000" stop="20270101050000 +0000" channel="Telefe AR">
-    <title>Playlist de tus Fiestas</title>
   </programme>
   <programme start="20270101050000 +0000" stop="20270101081500 +0000" channel="Telefe AR">
     <title>Playlist de tus Fiestas</title>
@@ -576,35 +546,35 @@
   <programme start="20270102061500 +0000" stop="20270102071500 +0000" channel="Telefe AR">
     <title>Ariel en su salsa</title>
   </programme>
-  <programme start="20270102071500 +0000" stop="20270102090000 +0000" channel="Telefe AR">
+  <programme start="20270102071500 +0000" stop="20270102091500 +0000" channel="Telefe AR">
     <title>Cortá por Lozano</title>
   </programme>
-  <programme start="20270102090000 +0000" stop="20270102103000 +0000" channel="Telefe AR">
+  <programme start="20270102091500 +0000" stop="20270102094500 +0000" channel="Telefe AR">
     <title>Disney Junior</title>
   </programme>
-  <programme start="20270102103000 +0000" stop="20270102140000 +0000" channel="Telefe AR">
+  <programme start="20270102094500 +0000" stop="20270102140000 +0000" channel="Telefe AR">
     <title>El Chavo y el Chapulín colorado</title>
   </programme>
-  <programme start="20270102140000 +0000" stop="20270102201500 +0000" channel="Telefe AR">
+  <programme start="20270102140000 +0000" stop="20270102200000 +0000" channel="Telefe AR">
     <title>Los Simpson</title>
   </programme>
-  <programme start="20270102201500 +0000" stop="20270102214500 +0000" channel="Telefe AR">
-    <title>A confirmar</title>
+  <programme start="20270102200000 +0000" stop="20270102213000 +0000" channel="Telefe AR">
+    <title>Mi pobre angelito</title>
   </programme>
-  <programme start="20270102214500 +0000" stop="20270102230000 +0000" channel="Telefe AR">
-    <title>El muro infernal</title>
+  <programme start="20270102213000 +0000" stop="20270102233000 +0000" channel="Telefe AR">
+    <title>Mi pobre angelito 2: Perdido en Nueva York</title>
   </programme>
-  <programme start="20270102230000 +0000" stop="20270102231500 +0000" channel="Telefe AR">
+  <programme start="20270102233000 +0000" stop="20270103004500 +0000" channel="Telefe AR">
+    <title>Pasapalabra - Emisión especial</title>
+  </programme>
+  <programme start="20270103004500 +0000" stop="20270103020000 +0000" channel="Telefe AR">
     <title>Pasapalabra</title>
   </programme>
-  <programme start="20270102231500 +0000" stop="20270103003000 +0000" channel="Telefe AR">
-    <title>Pasapalabra</title>
+  <programme start="20270103020000 +0000" stop="20270103034500 +0000" channel="Telefe AR">
+    <title>PH: Podemos hablar - Emisión especial</title>
   </programme>
-  <programme start="20270103003000 +0000" stop="20270103024500 +0000" channel="Telefe AR">
-    <title>PH: Podemos hablar</title>
-  </programme>
-  <programme start="20270103024500 +0000" stop="20270103030000 +0000" channel="Telefe AR">
-    <title>Tierras</title>
+  <programme start="20270103034500 +0000" stop="20270103080000 +0000" channel="Telefe AR">
+    <title>Playlist de tus Fiestas</title>
   </programme>
   <programme start="20270101030000 +0000" stop="20270101090000 +0000" channel="Telemax AR">
     <title>Documentales de interés general</title>
@@ -636,14 +606,59 @@
   <programme start="20270101200000 +0000" stop="20270101210000 +0000" channel="Telemax AR">
     <title>Raíces salteñas</title>
   </programme>
-  <programme start="20270101000000 +0000" stop="20270101003000 +0000" channel="Todo Noticias AR">
-    <title>La semana de Tarico Fake News</title>
+  <programme start="20270101210000 +0000" stop="20270102030000 +0000" channel="Telemax AR">
+    <title>Selecciones Telemax</title>
   </programme>
-  <programme start="20270101003000 +0000" stop="20270101010000 +0000" channel="Todo Noticias AR">
-    <title>El baúl de Charlie López</title>
+  <programme start="20270102030000 +0000" stop="20270102050000 +0000" channel="Telemax AR">
+    <title>La canchita de mi barrio</title>
   </programme>
-  <programme start="20270101010000 +0000" stop="20270101020000 +0000" channel="Todo Noticias AR">
-    <title>TN Extremo plus</title>
+  <programme start="20270102050000 +0000" stop="20270102090000 +0000" channel="Telemax AR">
+    <title>Documentales de interés general</title>
+  </programme>
+  <programme start="20270102090000 +0000" stop="20270102100000 +0000" channel="Telemax AR">
+    <title>Datos curiosos</title>
+  </programme>
+  <programme start="20270102100000 +0000" stop="20270102123000 +0000" channel="Telemax AR">
+    <title>Vida de campo</title>
+  </programme>
+  <programme start="20270102123000 +0000" stop="20270102130000 +0000" channel="Telemax AR">
+    <title>Tiempo de viajar</title>
+  </programme>
+  <programme start="20270102130000 +0000" stop="20270102133000 +0000" channel="Telemax AR">
+    <title>Paralelo turístico</title>
+  </programme>
+  <programme start="20270102133000 +0000" stop="20270102140000 +0000" channel="Telemax AR">
+    <title>Turismo Argentina</title>
+  </programme>
+  <programme start="20270102140000 +0000" stop="20270102150000 +0000" channel="Telemax AR">
+    <title>Memoria frágil</title>
+  </programme>
+  <programme start="20270102150000 +0000" stop="20270102160000 +0000" channel="Telemax AR">
+    <title>Apadrinando</title>
+  </programme>
+  <programme start="20270102160000 +0000" stop="20270102170000 +0000" channel="Telemax AR">
+    <title>Jineteando</title>
+  </programme>
+  <programme start="20270102170000 +0000" stop="20270102180000 +0000" channel="Telemax AR">
+    <title>Alma Gaucha</title>
+  </programme>
+  <programme start="20270102180000 +0000" stop="20270102190000 +0000" channel="Telemax AR">
+    <title>Identidad nacional</title>
+  </programme>
+  <programme start="20270102190000 +0000" stop="20270102200000 +0000" channel="Telemax AR">
+    <title>La patria jinetea y canta</title>
+  </programme>
+  <programme start="20270102200000 +0000" stop="20270102210000 +0000" channel="Telemax AR">
+    <title>Lo mejor de Entre mate y mate</title>
+  </programme>
+  <programme start="20270102210000 +0000" stop="20270102213000 +0000" channel="Telemax AR">
+    <title>Planeta vinos</title>
+  </programme>
+  <programme start="20270102213000 +0000" stop="20270102223000 +0000" channel="Telemax AR">
+    <title>Salta es una canción</title>
+  </programme>
+  <programme start="20270102223000 +0000" stop="20270103020000 +0000" channel="Telemax AR">
+    <title>Documentales de interés general</title>
   </programme>
   <programme start="20270101020000 +0000" stop="20270101050000 +0000" channel="Todo Noticias AR">
     <title>La fiesta de El Pase</title>
@@ -750,12 +765,6 @@
   <programme start="20270103053000 +0000" stop="20270103060000 +0000" channel="Todo Noticias AR">
     <title>En el camino</title>
   </programme>
-  <programme start="20270101010000 +0000" stop="20270101023000 +0000" channel="TVP AR">
-    <title>Desde el palacio</title>
-  </programme>
-  <programme start="20270101023000 +0000" stop="20270101030000 +0000" channel="TVP AR">
-    <title>Cumbia de la buena</title>
-  </programme>
   <programme start="20270101030000 +0000" stop="20270101094500 +0000" channel="TVP AR">
     <title>Fuera del aire</title>
   </programme>
@@ -817,19 +826,19 @@
     <title>Nuestro ejército</title>
   </programme>
   <programme start="20270102120000 +0000" stop="20270102130000 +0000" channel="TVP AR">
-    <title>Aires de campo</title>
+    <title>Equilibrios: Parques nacionales</title>
   </programme>
   <programme start="20270102130000 +0000" stop="20270102140000 +0000" channel="TVP AR">
-    <title>Documentales en la Televisión Pública Argentina</title>
+    <title>Paka Paka</title>
   </programme>
   <programme start="20270102140000 +0000" stop="20270102150000 +0000" channel="TVP AR">
     <title>ADN, buena salud</title>
   </programme>
-  <programme start="20270102150000 +0000" stop="20270102160000 +0000" channel="TVP AR">
-    <title>Las mañanas con Andino</title>
+  <programme start="20270102150000 +0000" stop="20270102164500 +0000" channel="TVP AR">
+    <title>Especiales 75 años : Badía en concierto</title>
   </programme>
-  <programme start="20270102160000 +0000" stop="20270102170000 +0000" channel="TVP AR">
-    <title>Capitanes</title>
+  <programme start="20270102164500 +0000" stop="20270102170000 +0000" channel="TVP AR">
+    <title>De clubes y potreros</title>
   </programme>
   <programme start="20270102170000 +0000" stop="20270102180000 +0000" channel="TVP AR">
     <title>Hay grip</title>
@@ -846,17 +855,23 @@
   <programme start="20270102220000 +0000" stop="20270102230000 +0000" channel="TVP AR">
     <title>Vivir viajando</title>
   </programme>
-  <programme start="20270102230000 +0000" stop="20270103000000 +0000" channel="TVP AR">
+  <programme start="20270102230000 +0000" stop="20270103003000 +0000" channel="TVP AR">
+    <title>Desde el palacio</title>
+  </programme>
+  <programme start="20270103003000 +0000" stop="20270103010000 +0000" channel="TVP AR">
     <title>Lo mejor de: Se siente Argentina</title>
   </programme>
-  <programme start="20270103000000 +0000" stop="20270103010000 +0000" channel="TVP AR">
-    <title>Se siente Argentina</title>
-  </programme>
   <programme start="20270103010000 +0000" stop="20270103011000 +0000" channel="TVP AR">
+    <title>Sorteo de Loto Plus</title>
+  </programme>
+  <programme start="20270103011000 +0000" stop="20270103013000 +0000" channel="TVP AR">
+    <title>Lo mejor de: Se siente Argentina</title>
+  </programme>
+  <programme start="20270103013000 +0000" stop="20270103013500 +0000" channel="TVP AR">
     <title>Loto 5</title>
   </programme>
-  <programme start="20270103011000 +0000" stop="20270103023000 +0000" channel="TVP AR">
-    <title>Desde el palacio</title>
+  <programme start="20270103013500 +0000" stop="20270103023000 +0000" channel="TVP AR">
+    <title>Lo mejor de: Se siente Argentina</title>
   </programme>
   <programme start="20270103023000 +0000" stop="20270103033000 +0000" channel="TVP AR">
     <title>Tengo un amigo judío</title>
@@ -1440,15 +1455,6 @@
   <programme start="20270103050000 +0000" stop="20270103061500 +0000" channel="Band BR">
     <title>Me Ame Duas Vezes</title>
   </programme>
-  <programme start="20270101002000 +0000" stop="20270101013000 +0000" channel="TV Globo BR">
-    <title>Quem Ama Cuida</title>
-  </programme>
-  <programme start="20270101013000 +0000" stop="20270101025000 +0000" channel="TV Globo BR">
-    <title>Show da Virada</title>
-  </programme>
-  <programme start="20270101025000 +0000" stop="20270101030000 +0000" channel="TV Globo BR">
-    <title>Giro Jornalismo</title>
-  </programme>
   <programme start="20270101030000 +0000" stop="20270101031500 +0000" channel="TV Globo BR">
     <title>Queima de Fogos</title>
   </programme>
@@ -1899,29 +1905,101 @@
   <programme start="20270103053000 +0000" stop="20270103090000 +0000" channel="SBT BR">
     <title>SBT Notícias</title>
   </programme>
-  <programme start="20270101000000 +0000" stop="20270101010000 +0000" channel="Canal 13 CL">
-    <title>El crucero</title>
-  </programme>
-  <programme start="20270101010000 +0000" stop="20270101013000 +0000" channel="Canal 13 CL">
-    <title>Agenda hoy XL</title>
-  </programme>
-  <programme start="20270101013000 +0000" stop="20270101023000 +0000" channel="Canal 13 CL">
-    <title>City Tour</title>
-  </programme>
-  <programme start="20270101023000 +0000" stop="20270102023000 +0000" channel="Canal 13 CL">
+  <programme start="20270101023000 +0000" stop="20270101033000 +0000" channel="Canal 13 CL">
     <title>Only Comparini</title>
   </programme>
-  <programme start="20270102023000 +0000" stop="20270102033000 +0000" channel="Canal 13 CL">
-    <title>Only Comparini</title>
-  </programme>
-  <programme start="20270102033000 +0000" stop="20270102043000 +0000" channel="Canal 13 CL">
+  <programme start="20270101033000 +0000" stop="20270101043000 +0000" channel="Canal 13 CL">
     <title>Avivando la cumbia</title>
   </programme>
-  <programme start="20270102043000 +0000" stop="20270102050000 +0000" channel="Canal 13 CL">
+  <programme start="20270101043000 +0000" stop="20270101050000 +0000" channel="Canal 13 CL">
     <title>Si suena se toca</title>
   </programme>
-  <programme start="20270102050000 +0000" stop="20270102060000 +0000" channel="Canal 13 CL">
+  <programme start="20270101050000 +0000" stop="20270101060000 +0000" channel="Canal 13 CL">
     <title>El crucero</title>
+  </programme>
+  <programme start="20270101060000 +0000" stop="20270101070000 +0000" channel="Canal 13 CL">
+    <title>Recomiendo Chile</title>
+  </programme>
+  <programme start="20270101070000 +0000" stop="20270101080000 +0000" channel="Canal 13 CL">
+    <title>Lugares que hablan</title>
+  </programme>
+  <programme start="20270101080000 +0000" stop="20270101090000 +0000" channel="Canal 13 CL">
+    <title>El crucero</title>
+  </programme>
+  <programme start="20270101090000 +0000" stop="20270101100000 +0000" channel="Canal 13 CL">
+    <title>Recomiendo Chile</title>
+  </programme>
+  <programme start="20270101100000 +0000" stop="20270101110000 +0000" channel="Canal 13 CL">
+    <title>Al sur del mundo - Remasterizado</title>
+  </programme>
+  <programme start="20270101110000 +0000" stop="20270101120000 +0000" channel="Canal 13 CL">
+    <title>El crucero</title>
+  </programme>
+  <programme start="20270101120000 +0000" stop="20270101130000 +0000" channel="Canal 13 CL">
+    <title>Carlo cocina</title>
+  </programme>
+  <programme start="20270101130000 +0000" stop="20270101140000 +0000" channel="Canal 13 CL">
+    <title>Recomiendo Chile</title>
+  </programme>
+  <programme start="20270101140000 +0000" stop="20270101150000 +0000" channel="Canal 13 CL">
+    <title>Lugares que hablan</title>
+  </programme>
+  <programme start="20270101150000 +0000" stop="20270101153000 +0000" channel="Canal 13 CL">
+    <title>Cortá por lo sano</title>
+  </programme>
+  <programme start="20270101153000 +0000" stop="20270101160000 +0000" channel="Canal 13 CL">
+    <title>Hacedores de pan</title>
+  </programme>
+  <programme start="20270101160000 +0000" stop="20270101163000 +0000" channel="Canal 13 CL">
+    <title>Dieta mediterránea de Italia a Chile</title>
+  </programme>
+  <programme start="20270101163000 +0000" stop="20270101170000 +0000" channel="Canal 13 CL">
+    <title>El camino del fuego</title>
+  </programme>
+  <programme start="20270101170000 +0000" stop="20270101180000 +0000" channel="Canal 13 CL">
+    <title>Recomiendo Chile</title>
+  </programme>
+  <programme start="20270101180000 +0000" stop="20270101190000 +0000" channel="Canal 13 CL">
+    <title>Al sur del mundo - Remasterizado</title>
+  </programme>
+  <programme start="20270101190000 +0000" stop="20270101193000 +0000" channel="Canal 13 CL">
+    <title>Llegó la Navidad con Lore Salinas</title>
+  </programme>
+  <programme start="20270101193000 +0000" stop="20270101200000 +0000" channel="Canal 13 CL">
+    <title>Agenda hoy XL</title>
+  </programme>
+  <programme start="20270101200000 +0000" stop="20270101210000 +0000" channel="Canal 13 CL">
+    <title>Carnaval</title>
+  </programme>
+  <programme start="20270101210000 +0000" stop="20270101220000 +0000" channel="Canal 13 CL">
+    <title>María Magdalena</title>
+  </programme>
+  <programme start="20270101220000 +0000" stop="20270101230000 +0000" channel="Canal 13 CL">
+    <title>Partir de cero</title>
+  </programme>
+  <programme start="20270101230000 +0000" stop="20270102000000 +0000" channel="Canal 13 CL">
+    <title>Only Comparini</title>
+  </programme>
+  <programme start="20270102000000 +0000" stop="20270102010000 +0000" channel="Canal 13 CL">
+    <title>El crucero</title>
+  </programme>
+  <programme start="20270102010000 +0000" stop="20270102013000 +0000" channel="Canal 13 CL">
+    <title>Plan de viaje</title>
+  </programme>
+  <programme start="20270102013000 +0000" stop="20270102023000 +0000" channel="Canal 13 CL">
+    <title>Carnaval</title>
+  </programme>
+  <programme start="20270102023000 +0000" stop="20270102030000 +0000" channel="Canal 13 CL">
+    <title>Si suena se toca</title>
+  </programme>
+  <programme start="20270102030000 +0000" stop="20270102040000 +0000" channel="Canal 13 CL">
+    <title>Only Comparini</title>
+  </programme>
+  <programme start="20270102040000 +0000" stop="20270102050000 +0000" channel="Canal 13 CL">
+    <title>María Magdalena</title>
+  </programme>
+  <programme start="20270102050000 +0000" stop="20270102060000 +0000" channel="Canal 13 CL">
+    <title>City Tour</title>
   </programme>
   <programme start="20270102060000 +0000" stop="20270102070000 +0000" channel="Canal 13 CL">
     <title>Recomiendo Chile</title>
@@ -1936,31 +2014,34 @@
     <title>Recomiendo Chile</title>
   </programme>
   <programme start="20270102100000 +0000" stop="20270102110000 +0000" channel="Canal 13 CL">
-    <title>Al sur del mundo - Remasterizado</title>
+    <title>Lugares que hablan</title>
   </programme>
   <programme start="20270102110000 +0000" stop="20270102120000 +0000" channel="Canal 13 CL">
-    <title>El crucero</title>
+    <title>Lugares que hablan</title>
   </programme>
   <programme start="20270102120000 +0000" stop="20270102130000 +0000" channel="Canal 13 CL">
     <title>Carlo cocina</title>
   </programme>
-  <programme start="20270102130000 +0000" stop="20270102140000 +0000" channel="Canal 13 CL">
-    <title>Recomiendo Chile</title>
-  </programme>
-  <programme start="20270102140000 +0000" stop="20270102150000 +0000" channel="Canal 13 CL">
-    <title>Lugares que hablan</title>
-  </programme>
-  <programme start="20270102150000 +0000" stop="20270102153000 +0000" channel="Canal 13 CL">
+  <programme start="20270102130000 +0000" stop="20270102133000 +0000" channel="Canal 13 CL">
     <title>Cortá por lo sano</title>
   </programme>
-  <programme start="20270102153000 +0000" stop="20270102160000 +0000" channel="Canal 13 CL">
+  <programme start="20270102133000 +0000" stop="20270102140000 +0000" channel="Canal 13 CL">
+    <title>El camino del fuego</title>
+  </programme>
+  <programme start="20270102140000 +0000" stop="20270102143000 +0000" channel="Canal 13 CL">
+    <title>Llegó la Navidad con Lore Salinas</title>
+  </programme>
+  <programme start="20270102143000 +0000" stop="20270102150000 +0000" channel="Canal 13 CL">
     <title>Hacedores de pan</title>
   </programme>
+  <programme start="20270102150000 +0000" stop="20270102160000 +0000" channel="Canal 13 CL">
+    <title>Vive sustentable</title>
+  </programme>
   <programme start="20270102160000 +0000" stop="20270102163000 +0000" channel="Canal 13 CL">
-    <title>Dieta mediterránea de Italia a Chile</title>
+    <title>Cortá por lo sano</title>
   </programme>
   <programme start="20270102163000 +0000" stop="20270102170000 +0000" channel="Canal 13 CL">
-    <title>El camino del fuego</title>
+    <title>Dieta mediterránea de Italia a Chile</title>
   </programme>
   <programme start="20270102170000 +0000" stop="20270102180000 +0000" channel="Canal 13 CL">
     <title>Recomiendo Chile</title>
@@ -1969,94 +2050,91 @@
     <title>Al sur del mundo - Remasterizado</title>
   </programme>
   <programme start="20270102190000 +0000" stop="20270102193000 +0000" channel="Canal 13 CL">
-    <title>Llegó la Navidad con Lore Salinas</title>
+    <title>La aventura de emprender</title>
   </programme>
-  <programme start="20270102193000 +0000" stop="20270102200000 +0000" channel="Canal 13 CL">
-    <title>Agenda hoy XL</title>
-  </programme>
-  <programme start="20270102200000 +0000" stop="20270102210000 +0000" channel="Canal 13 CL">
-    <title>Carnaval</title>
-  </programme>
-  <programme start="20270102210000 +0000" stop="20270102220000 +0000" channel="Canal 13 CL">
-    <title>María Magdalena</title>
-  </programme>
-  <programme start="20270102220000 +0000" stop="20270102230000 +0000" channel="Canal 13 CL">
+  <programme start="20270102193000 +0000" stop="20270102203000 +0000" channel="Canal 13 CL">
     <title>Partir de cero</title>
   </programme>
-  <programme start="20270102230000 +0000" stop="20270103000000 +0000" channel="Canal 13 CL">
-    <title>Only Comparini</title>
-  </programme>
-  <programme start="20270103000000 +0000" stop="20270103010000 +0000" channel="Canal 13 CL">
-    <title>El crucero</title>
-  </programme>
-  <programme start="20270103010000 +0000" stop="20270103013000 +0000" channel="Canal 13 CL">
+  <programme start="20270102203000 +0000" stop="20270102210000 +0000" channel="Canal 13 CL">
     <title>Plan de viaje</title>
   </programme>
-  <programme start="20270103013000 +0000" stop="20270103023000 +0000" channel="Canal 13 CL">
+  <programme start="20270102210000 +0000" stop="20270102220000 +0000" channel="Canal 13 CL">
     <title>Carnaval</title>
   </programme>
-  <programme start="20270103023000 +0000" stop="20270103030000 +0000" channel="Canal 13 CL">
-    <title>Si suena se toca</title>
+  <programme start="20270102220000 +0000" stop="20270102223000 +0000" channel="Canal 13 CL">
+    <title>Agenda hoy XL</title>
   </programme>
-  <programme start="20270103030000 +0000" stop="20270103040000 +0000" channel="Canal 13 CL">
-    <title>Only Comparini</title>
-  </programme>
-  <programme start="20270103040000 +0000" stop="20270103050000 +0000" channel="Canal 13 CL">
-    <title>María Magdalena</title>
-  </programme>
-  <programme start="20270103050000 +0000" stop="20270103060000 +0000" channel="Canal 13 CL">
+  <programme start="20270102223000 +0000" stop="20270102233000 +0000" channel="Canal 13 CL">
     <title>City Tour</title>
   </programme>
-  <programme start="20270101013000 +0000" stop="20270102013000 +0000" channel="Chilevision">
+  <programme start="20270102233000 +0000" stop="20270103000000 +0000" channel="Canal 13 CL">
+    <title>Scroll</title>
+  </programme>
+  <programme start="20270103000000 +0000" stop="20270103003000 +0000" channel="Canal 13 CL">
+    <title>En la makinita</title>
+  </programme>
+  <programme start="20270103003000 +0000" stop="20270103013000 +0000" channel="Canal 13 CL">
+    <title>Only Comparini</title>
+  </programme>
+  <programme start="20270103013000 +0000" stop="20270103030000 +0000" channel="Canal 13 CL">
+    <title>Siempre hay un chileno</title>
+  </programme>
+  <programme start="20270103030000 +0000" stop="20270103033000 +0000" channel="Canal 13 CL">
+    <title>El alambique</title>
+  </programme>
+  <programme start="20270103033000 +0000" stop="20270103040000 +0000" channel="Canal 13 CL">
+    <title>En la makinita</title>
+  </programme>
+  <programme start="20270103040000 +0000" stop="20270103050000 +0000" channel="Canal 13 CL">
+    <title>Al sur del mundo - Remasterizado</title>
+  </programme>
+  <programme start="20270103050000 +0000" stop="20270103060000 +0000" channel="Canal 13 CL">
+    <title>El crucero</title>
+  </programme>
+  <programme start="20270101013000 +0000" stop="20270101040000 +0000" channel="Chilevision">
     <title>Especial - Humor</title>
   </programme>
-  <programme start="20270102013000 +0000" stop="20270102040000 +0000" channel="Chilevision">
-    <title>Especial - Humor</title>
-  </programme>
-  <programme start="20270102040000 +0000" stop="20270102050000 +0000" channel="Chilevision">
+  <programme start="20270101040000 +0000" stop="20270101050000 +0000" channel="Chilevision">
     <title>Espiando la casa</title>
   </programme>
-  <programme start="20270102050000 +0000" stop="20270102060000 +0000" channel="Chilevision">
+  <programme start="20270101050000 +0000" stop="20270101060000 +0000" channel="Chilevision">
     <title>Traicionada</title>
   </programme>
-  <programme start="20270102060000 +0000" stop="20270102083000 +0000" channel="Chilevision">
+  <programme start="20270101060000 +0000" stop="20270101083000 +0000" channel="Chilevision">
     <title>Programación de trasnoche</title>
   </programme>
-  <programme start="20270102083000 +0000" stop="20270102101500 +0000" channel="Chilevision">
+  <programme start="20270101083000 +0000" stop="20270101101500 +0000" channel="Chilevision">
     <title>¿Bailamos?</title>
   </programme>
-  <programme start="20270102101500 +0000" stop="20270102120000 +0000" channel="Chilevision">
+  <programme start="20270101101500 +0000" stop="20270101120000 +0000" channel="Chilevision">
     <title>Sabingo AM</title>
   </programme>
-  <programme start="20270102120000 +0000" stop="20270102160000 +0000" channel="Chilevision">
+  <programme start="20270101120000 +0000" stop="20270101160000 +0000" channel="Chilevision">
     <title>Contigo en la mañana</title>
   </programme>
-  <programme start="20270102160000 +0000" stop="20270102183000 +0000" channel="Chilevision">
+  <programme start="20270101160000 +0000" stop="20270101183000 +0000" channel="Chilevision">
     <title>CHV Noticias tarde</title>
   </programme>
-  <programme start="20270102183000 +0000" stop="20270102200000 +0000" channel="Chilevision">
-    <title>La mexicana</title>
+  <programme start="20270101183000 +0000" stop="20270101213000 +0000" channel="Chilevision">
+    <title>Sabingo Especial</title>
   </programme>
-  <programme start="20270102200000 +0000" stop="20270102213000 +0000" channel="Chilevision">
-    <title>Baywatch: guardianes de la bahía</title>
-  </programme>
-  <programme start="20270102213000 +0000" stop="20270102230000 +0000" channel="Chilevision">
+  <programme start="20270101213000 +0000" stop="20270101230000 +0000" channel="Chilevision">
     <title>Especial - Humor</title>
   </programme>
-  <programme start="20270102230000 +0000" stop="20270103012500 +0000" channel="Chilevision">
+  <programme start="20270101230000 +0000" stop="20270102012500 +0000" channel="Chilevision">
     <title>CHV noticias Central</title>
   </programme>
-  <programme start="20270103012500 +0000" stop="20270104012500 +0000" channel="Chilevision">
+  <programme start="20270102012500 +0000" stop="20270103012500 +0000" channel="Chilevision">
     <title>Primer plano</title>
   </programme>
-  <programme start="20270101010000 +0000" stop="20270101013000 +0000" channel="CHV Noticias">
-    <title>Reportajes: CHV Noticias</title>
+  <programme start="20270103012500 +0000" stop="20270103033000 +0000" channel="Chilevision">
+    <title>Primer plano</title>
   </programme>
-  <programme start="20270101013000 +0000" stop="20270101020000 +0000" channel="CHV Noticias">
-    <title>Hoy en el mundo</title>
+  <programme start="20270103033000 +0000" stop="20270103050000 +0000" channel="Chilevision">
+    <title>Gran hermano</title>
   </programme>
-  <programme start="20270101020000 +0000" stop="20270101030000 +0000" channel="CHV Noticias">
-    <title>Bolsillo CHV</title>
+  <programme start="20270103050000 +0000" stop="20270103090000 +0000" channel="Chilevision">
+    <title>Programación de trasnoche</title>
   </programme>
   <programme start="20270101030000 +0000" stop="20270101033000 +0000" channel="CHV Noticias">
     <title>El año en una semana</title>
@@ -2232,56 +2310,44 @@
   <programme start="20270103053000 +0000" stop="20270103060000 +0000" channel="CHV Noticias">
     <title>El año en una semana</title>
   </programme>
-  <programme start="20270101004500 +0000" stop="20270101005000 +0000" channel="Mega CL">
-    <title>El tiempo</title>
-  </programme>
-  <programme start="20270101005000 +0000" stop="20270102005000 +0000" channel="Mega CL">
+  <programme start="20270101005000 +0000" stop="20270101043000 +0000" channel="Mega CL">
     <title>Año Nuevo Torre Entel 2027</title>
   </programme>
-  <programme start="20270102005000 +0000" stop="20270102043000 +0000" channel="Mega CL">
-    <title>Año Nuevo Torre Entel 2027</title>
-  </programme>
-  <programme start="20270102043000 +0000" stop="20270102100000 +0000" channel="Mega CL">
+  <programme start="20270101043000 +0000" stop="20270101100000 +0000" channel="Mega CL">
     <title>Meganoticias ahora</title>
   </programme>
-  <programme start="20270102100000 +0000" stop="20270102110000 +0000" channel="Mega CL">
+  <programme start="20270101100000 +0000" stop="20270101110000 +0000" channel="Mega CL">
     <title>Meganoticias amanece</title>
   </programme>
-  <programme start="20270102110000 +0000" stop="20270102160000 +0000" channel="Mega CL">
+  <programme start="20270101110000 +0000" stop="20270101160000 +0000" channel="Mega CL">
     <title>Meganoticias siempre juntos</title>
   </programme>
-  <programme start="20270102160000 +0000" stop="20270102185500 +0000" channel="Mega CL">
+  <programme start="20270101160000 +0000" stop="20270101185500 +0000" channel="Mega CL">
     <title>Meganoticias alerta</title>
   </programme>
-  <programme start="20270102185500 +0000" stop="20270102190000 +0000" channel="Mega CL">
+  <programme start="20270101185500 +0000" stop="20270101190000 +0000" channel="Mega CL">
     <title>El tiempo</title>
   </programme>
-  <programme start="20270102190000 +0000" stop="20270102211500 +0000" channel="Mega CL">
+  <programme start="20270101190000 +0000" stop="20270101211500 +0000" channel="Mega CL">
     <title>Rápidos y furiosos 6</title>
   </programme>
-  <programme start="20270102211500 +0000" stop="20270102230000 +0000" channel="Mega CL">
+  <programme start="20270101211500 +0000" stop="20270101230000 +0000" channel="Mega CL">
     <title>Legalmente rubia</title>
   </programme>
-  <programme start="20270102230000 +0000" stop="20270103010500 +0000" channel="Mega CL">
+  <programme start="20270101230000 +0000" stop="20270102010500 +0000" channel="Mega CL">
     <title>Meganoticias Prime</title>
   </programme>
-  <programme start="20270103010500 +0000" stop="20270103011000 +0000" channel="Mega CL">
+  <programme start="20270102010500 +0000" stop="20270102011000 +0000" channel="Mega CL">
     <title>El tiempo</title>
   </programme>
-  <programme start="20270103011000 +0000" stop="20270104011000 +0000" channel="Mega CL">
+  <programme start="20270102011000 +0000" stop="20270103011000 +0000" channel="Mega CL">
     <title>Lo mejor - Detrás del muro</title>
   </programme>
-  <programme start="20270101000000 +0000" stop="20270101010500 +0000" channel="T13 CL">
-    <title>Teletrece Noticias</title>
+  <programme start="20270103011000 +0000" stop="20270103033000 +0000" channel="Mega CL">
+    <title>Lo mejor - Detrás del muro</title>
   </programme>
-  <programme start="20270101010500 +0000" stop="20270101011500 +0000" channel="T13 CL">
-    <title>El tiempo</title>
-  </programme>
-  <programme start="20270101011500 +0000" stop="20270101013000 +0000" channel="T13 CL">
-    <title>Conversaciones T13</title>
-  </programme>
-  <programme start="20270101013000 +0000" stop="20270101023000 +0000" channel="T13 CL">
-    <title>Micrófono abierto</title>
+  <programme start="20270103033000 +0000" stop="20270103060000 +0000" channel="Mega CL">
+    <title>Lo mejor - ¿Volverías con tu ex? 2</title>
   </programme>
   <programme start="20270101023000 +0000" stop="20270101040000 +0000" channel="T13 CL">
     <title>Informe T13</title>
@@ -2460,77 +2526,71 @@
   <programme start="20270103050000 +0000" stop="20270103060000 +0000" channel="T13 CL">
     <title>Conversaciones T13</title>
   </programme>
-  <programme start="20270101000000 +0000" stop="20270101015500 +0000" channel="TVN CL">
-    <title>24 Horas Central</title>
-  </programme>
-  <programme start="20270101015500 +0000" stop="20270101020000 +0000" channel="TVN CL">
-    <title>TV Tiempo</title>
-  </programme>
-  <programme start="20270101020000 +0000" stop="20270102020000 +0000" channel="TVN CL">
+  <programme start="20270101020000 +0000" stop="20270101033000 +0000" channel="TVN CL">
     <title>Bienvenido 2027 - Noche especial</title>
   </programme>
-  <programme start="20270102020000 +0000" stop="20270102033000 +0000" channel="TVN CL">
-    <title>Bienvenido 2027 - Noche especial</title>
-  </programme>
-  <programme start="20270102033000 +0000" stop="20270102052500 +0000" channel="TVN CL">
+  <programme start="20270101033000 +0000" stop="20270101052500 +0000" channel="TVN CL">
     <title>Un año más bailable</title>
   </programme>
-  <programme start="20270102052500 +0000" stop="20270102061500 +0000" channel="TVN CL">
+  <programme start="20270101052500 +0000" stop="20270101061500 +0000" channel="TVN CL">
     <title>TV Tiempo - Informe final</title>
   </programme>
-  <programme start="20270102061500 +0000" stop="20270102073000 +0000" channel="TVN CL">
+  <programme start="20270101061500 +0000" stop="20270101073000 +0000" channel="TVN CL">
     <title>El día menos pensado</title>
   </programme>
-  <programme start="20270102073000 +0000" stop="20270102081500 +0000" channel="TVN CL">
+  <programme start="20270101073000 +0000" stop="20270101081500 +0000" channel="TVN CL">
     <title>El cuento del tío</title>
   </programme>
-  <programme start="20270102081500 +0000" stop="20270102090000 +0000" channel="TVN CL">
+  <programme start="20270101081500 +0000" stop="20270101090000 +0000" channel="TVN CL">
     <title>La vida es una lotería</title>
   </programme>
-  <programme start="20270102090000 +0000" stop="20270102103000 +0000" channel="TVN CL">
+  <programme start="20270101090000 +0000" stop="20270101103000 +0000" channel="TVN CL">
     <title>Frutos del país</title>
   </programme>
-  <programme start="20270102103000 +0000" stop="20270102123000 +0000" channel="TVN CL">
+  <programme start="20270101103000 +0000" stop="20270101123000 +0000" channel="TVN CL">
     <title>El Chavo</title>
   </programme>
-  <programme start="20270102123000 +0000" stop="20270102143000 +0000" channel="TVN CL">
+  <programme start="20270101123000 +0000" stop="20270101143000 +0000" channel="TVN CL">
     <title>Descendientes</title>
   </programme>
-  <programme start="20270102143000 +0000" stop="20270102160000 +0000" channel="TVN CL">
+  <programme start="20270101143000 +0000" stop="20270101160000 +0000" channel="TVN CL">
     <title>Aladdín</title>
   </programme>
-  <programme start="20270102160000 +0000" stop="20270102174500 +0000" channel="TVN CL">
+  <programme start="20270101160000 +0000" stop="20270101174500 +0000" channel="TVN CL">
     <title>24 horas al día</title>
   </programme>
-  <programme start="20270102174500 +0000" stop="20270102201500 +0000" channel="TVN CL">
+  <programme start="20270101174500 +0000" stop="20270101201500 +0000" channel="TVN CL">
     <title>Día de la Independencia</title>
   </programme>
-  <programme start="20270102201500 +0000" stop="20270102221500 +0000" channel="TVN CL">
+  <programme start="20270101201500 +0000" stop="20270101221500 +0000" channel="TVN CL">
     <title>El día después de mañana</title>
   </programme>
-  <programme start="20270102221500 +0000" stop="20270103000000 +0000" channel="TVN CL">
+  <programme start="20270101221500 +0000" stop="20270102000000 +0000" channel="TVN CL">
     <title>Lo imposible</title>
   </programme>
-  <programme start="20270103000000 +0000" stop="20270103013000 +0000" channel="TVN CL">
+  <programme start="20270102000000 +0000" stop="20270102013000 +0000" channel="TVN CL">
     <title>24 Horas Central</title>
   </programme>
-  <programme start="20270103013000 +0000" stop="20270103013500 +0000" channel="TVN CL">
+  <programme start="20270102013000 +0000" stop="20270102013500 +0000" channel="TVN CL">
     <title>TV Tiempo</title>
   </programme>
-  <programme start="20270103013500 +0000" stop="20270104013500 +0000" channel="TVN CL">
+  <programme start="20270102013500 +0000" stop="20270103013500 +0000" channel="TVN CL">
     <title>La guerra de los mundos</title>
   </programme>
-  <programme start="20270101000000 +0000" stop="20270101003000 +0000" channel="Canal Capital CO">
-    <title>Bogotá improvisa</title>
+  <programme start="20270103013500 +0000" stop="20270103033000 +0000" channel="TVN CL">
+    <title>La guerra de los mundos</title>
   </programme>
-  <programme start="20270101003000 +0000" stop="20270101010000 +0000" channel="Canal Capital CO">
-    <title>Noticiero de la cámara o el senado</title>
+  <programme start="20270103033000 +0000" stop="20270103041500 +0000" channel="TVN CL">
+    <title>El día menos pensado</title>
   </programme>
-  <programme start="20270101010000 +0000" stop="20270101020000 +0000" channel="Canal Capital CO">
-    <title>The Hardy Boys</title>
+  <programme start="20270103041500 +0000" stop="20270103051000 +0000" channel="TVN CL">
+    <title>El día menos pensado</title>
   </programme>
-  <programme start="20270101020000 +0000" stop="20270101030000 +0000" channel="Canal Capital CO">
-    <title>Honores policiales</title>
+  <programme start="20270103051000 +0000" stop="20270103051500 +0000" channel="TVN CL">
+    <title>TV Tiempo - Informe final</title>
+  </programme>
+  <programme start="20270103051500 +0000" stop="20270103060000 +0000" channel="TVN CL">
+    <title>El cuento del tío</title>
   </programme>
   <programme start="20270101030000 +0000" stop="20270101033000 +0000" channel="Canal Capital CO">
     <title>Ahora 6:30 P.M.</title>
@@ -2649,15 +2709,6 @@
   <programme start="20270103023000 +0000" stop="20270104023000 +0000" channel="Canal Capital CO">
     <title>Sobreviviendo con lobos</title>
   </programme>
-  <programme start="20270101000000 +0000" stop="20270101003000 +0000" channel="Caracol TV">
-    <title>Noticiero del Senado</title>
-  </programme>
-  <programme start="20270101003000 +0000" stop="20270101010000 +0000" channel="Caracol TV">
-    <title>Noticias Caracol: Edición central</title>
-  </programme>
-  <programme start="20270101010000 +0000" stop="20270101023000 +0000" channel="Caracol TV">
-    <title>El paseo 4: La familia va a Miami</title>
-  </programme>
   <programme start="20270101023000 +0000" stop="20270101040000 +0000" channel="Caracol TV">
     <title>Uno al Año no Hace Daño 2</title>
   </programme>
@@ -2679,13 +2730,10 @@
   <programme start="20270101103000 +0000" stop="20270101110000 +0000" channel="Caracol TV">
     <title>Los cuentos de los hermanos Grimm</title>
   </programme>
-  <programme start="20270101110000 +0000" stop="20270101113000 +0000" channel="Caracol TV">
-    <title>Ángelus</title>
-  </programme>
-  <programme start="20270101113000 +0000" stop="20270101124500 +0000" channel="Caracol TV">
+  <programme start="20270101110000 +0000" stop="20270101121500 +0000" channel="Caracol TV">
     <title>Misa de solemnidad de María santísima, Madre de Dios</title>
   </programme>
-  <programme start="20270101124500 +0000" stop="20270101133000 +0000" channel="Caracol TV">
+  <programme start="20270101121500 +0000" stop="20270101133000 +0000" channel="Caracol TV">
     <title>Los cuentos de los hermanos Grimm</title>
   </programme>
   <programme start="20270101133000 +0000" stop="20270101151500 +0000" channel="Caracol TV">
@@ -2765,12 +2813,6 @@
   </programme>
   <programme start="20270103050000 +0000" stop="20270103060000 +0000" channel="Caracol TV">
     <title>The Final Score</title>
-  </programme>
-  <programme start="20270101010000 +0000" stop="20270101020000 +0000" channel="Citytv CO">
-    <title>Citynoticias de las 8</title>
-  </programme>
-  <programme start="20270101020000 +0000" stop="20270101030000 +0000" channel="Citytv CO">
-    <title>Los Simpson</title>
   </programme>
   <programme start="20270101030000 +0000" stop="20270101040000 +0000" channel="Citytv CO">
     <title>Bravíssimo sin tapujos</title>
@@ -2891,18 +2933,6 @@
   </programme>
   <programme start="20270103053000 +0000" stop="20270103060000 +0000" channel="Citytv CO">
     <title>Programa pagado</title>
-  </programme>
-  <programme start="20270101000000 +0000" stop="20270101010000 +0000" channel="NTN24 CO">
-    <title>El informativo</title>
-  </programme>
-  <programme start="20270101010000 +0000" stop="20270101020000 +0000" channel="NTN24 CO">
-    <title>El informativo</title>
-  </programme>
-  <programme start="20270101020000 +0000" stop="20270101023000 +0000" channel="NTN24 CO">
-    <title>El punto clave de la noticia</title>
-  </programme>
-  <programme start="20270101023000 +0000" stop="20270101030000 +0000" channel="NTN24 CO">
-    <title>Exclusivas NTN24</title>
   </programme>
   <programme start="20270101030000 +0000" stop="20270101040000 +0000" channel="NTN24 CO">
     <title>El informativo</title>
@@ -3055,7 +3085,7 @@
     <title>Nuestra Tele Deportes</title>
   </programme>
   <programme start="20270103050000 +0000" stop="20270103060000 +0000" channel="NTN24 CO">
-    <title>Exclusivas NTN24</title>
+    <title>El informativo</title>
   </programme>
   <programme start="20270101000000 +0000" stop="20270101003000 +0000" channel="RCN CO">
     <title>Noticiero de la Cámara</title>
@@ -3174,20 +3204,17 @@
   <programme start="20270102230000 +0000" stop="20270103000000 +0000" channel="RCN CO">
     <title>Caso cerrado</title>
   </programme>
-  <programme start="20270101000000 +0000" stop="20270101010000 +0000" channel="Senal Colombia">
-    <title>Hijos de las estrellas : Sol</title>
+  <programme start="20270103000000 +0000" stop="20270103010000 +0000" channel="RCN CO">
+    <title>Noticias RCN</title>
   </programme>
-  <programme start="20270101010000 +0000" stop="20270101013000 +0000" channel="Senal Colombia">
-    <title>Doctor Faga : Dietas</title>
+  <programme start="20270103010000 +0000" stop="20270103030000 +0000" channel="RCN CO">
+    <title>Retrato Hablado</title>
   </programme>
-  <programme start="20270101013000 +0000" stop="20270101020000 +0000" channel="Senal Colombia">
-    <title>Colombia desde adentro</title>
+  <programme start="20270103030000 +0000" stop="20270103050000 +0000" channel="RCN CO">
+    <title>El show de las estrellas</title>
   </programme>
-  <programme start="20270101020000 +0000" stop="20270101023000 +0000" channel="Senal Colombia">
-    <title>Danza Colombia: Trayecto urbano : Cortocinesis - Bogotá</title>
-  </programme>
-  <programme start="20270101023000 +0000" stop="20270101030000 +0000" channel="Senal Colombia">
-    <title>Diálogo de saberes</title>
+  <programme start="20270103050000 +0000" stop="20270103060000 +0000" channel="RCN CO">
+    <title>Los comediantes de la noche</title>
   </programme>
   <programme start="20270101030000 +0000" stop="20270101040000 +0000" channel="Senal Colombia">
     <title>Reportera Y: Tras las huellas del profesor Preus : Las zonas grises</title>
@@ -3594,6 +3621,30 @@
   <programme start="20270102233000 +0000" stop="20270103000000 +0000" channel="Ecuador TV">
     <title>Próxima parada</title>
   </programme>
+  <programme start="20270103000000 +0000" stop="20270103003000 +0000" channel="Ecuador TV">
+    <title>Telediario</title>
+  </programme>
+  <programme start="20270103003000 +0000" stop="20270103010000 +0000" channel="Ecuador TV">
+    <title>Fanático</title>
+  </programme>
+  <programme start="20270103010000 +0000" stop="20270103013000 +0000" channel="Ecuador TV">
+    <title>Próxima parada</title>
+  </programme>
+  <programme start="20270103013000 +0000" stop="20270103023000 +0000" channel="Ecuador TV">
+    <title>Esta es mi canción</title>
+  </programme>
+  <programme start="20270103023000 +0000" stop="20270103033000 +0000" channel="Ecuador TV">
+    <title>Cortometraje</title>
+  </programme>
+  <programme start="20270103033000 +0000" stop="20270103043000 +0000" channel="Ecuador TV">
+    <title>Próxima parada</title>
+  </programme>
+  <programme start="20270103043000 +0000" stop="20270103053000 +0000" channel="Ecuador TV">
+    <title>Telediario</title>
+  </programme>
+  <programme start="20270103053000 +0000" stop="20270103063000 +0000" channel="Ecuador TV">
+    <title>Fanático</title>
+  </programme>
   <programme start="20270101010000 +0000" stop="20270101030000 +0000" channel="Ecuavisa">
     <title>Beethoven Súper estrella</title>
   </programme>
@@ -3672,26 +3723,20 @@
   <programme start="20270102220000 +0000" stop="20270103000000 +0000" channel="Ecuavisa">
     <title>La Sirenita</title>
   </programme>
-  <programme start="20270101020000 +0000" stop="20270101030000 +0000" channel="Ecuavisa Internacional">
+  <programme start="20270103000000 +0000" stop="20270103003000 +0000" channel="Ecuavisa">
     <title>Televistazo</title>
   </programme>
-  <programme start="20270101030000 +0000" stop="20270101040000 +0000" channel="Ecuavisa Internacional">
-    <title>Punto límite</title>
+  <programme start="20270103003000 +0000" stop="20270103023000 +0000" channel="Ecuavisa">
+    <title>Alerta En Lo Profundo 2</title>
   </programme>
-  <programme start="20270101040000 +0000" stop="20270101043000 +0000" channel="Ecuavisa Internacional">
-    <title>Punto límite</title>
+  <programme start="20270103023000 +0000" stop="20270103043000 +0000" channel="Ecuavisa">
+    <title>Alerta En Lo Profundo 3</title>
   </programme>
-  <programme start="20270101043000 +0000" stop="20270101053000 +0000" channel="Ecuavisa Internacional">
-    <title>Secretos</title>
+  <programme start="20270103043000 +0000" stop="20270103054500 +0000" channel="Ecuavisa">
+    <title>Chicago Fire</title>
   </programme>
-  <programme start="20270101053000 +0000" stop="20270101063000 +0000" channel="Ecuavisa Internacional">
-    <title>Milagros</title>
-  </programme>
-  <programme start="20270101063000 +0000" stop="20270101070000 +0000" channel="Ecuavisa Internacional">
-    <title>Programa Pagado</title>
-  </programme>
-  <programme start="20270101070000 +0000" stop="20270101080000 +0000" channel="Ecuavisa Internacional">
-    <title>Los García</title>
+  <programme start="20270103054500 +0000" stop="20270103100000 +0000" channel="Ecuavisa">
+    <title>Combo amarillo</title>
   </programme>
   <programme start="20270101080000 +0000" stop="20270101090000 +0000" channel="Ecuavisa Internacional">
     <title>Los García</title>
@@ -3925,7 +3970,7 @@
     <title>Mi ex es un Espía</title>
   </programme>
   <programme start="20270101160000 +0000" stop="20270101180000 +0000" channel="RTS EC">
-    <title>Desfile de Las Rosas 2027</title>
+    <title>138th Rose Parade</title>
   </programme>
   <programme start="20270101180000 +0000" stop="20270101190000 +0000" channel="RTS EC">
     <title>La Rosa de Guadalupe</title>
@@ -4005,14 +4050,20 @@
   <programme start="20270102230000 +0000" stop="20270103000000 +0000" channel="RTS EC">
     <title>María la del Barrio</title>
   </programme>
-  <programme start="20270101000000 +0000" stop="20270101010000 +0000" channel="C9N PY">
-    <title>Mano a mano</title>
+  <programme start="20270103000000 +0000" stop="20270103010000 +0000" channel="RTS EC">
+    <title>Caso Cerrado</title>
   </programme>
-  <programme start="20270101010000 +0000" stop="20270101020000 +0000" channel="C9N PY">
-    <title>24 horas</title>
+  <programme start="20270103010000 +0000" stop="20270103020000 +0000" channel="RTS EC">
+    <title>Caso Cerrado</title>
   </programme>
-  <programme start="20270101020000 +0000" stop="20270101030000 +0000" channel="C9N PY">
-    <title>Cápsulas musicales - Año Nuevo</title>
+  <programme start="20270103020000 +0000" stop="20270103030000 +0000" channel="RTS EC">
+    <title>La Rosa de Guadalupe</title>
+  </programme>
+  <programme start="20270103030000 +0000" stop="20270103050000 +0000" channel="RTS EC">
+    <title>Lucha Libre TNA Impact</title>
+  </programme>
+  <programme start="20270103050000 +0000" stop="20270103060000 +0000" channel="RTS EC">
+    <title>El transportador</title>
   </programme>
   <programme start="20270101030000 +0000" stop="20270101080000 +0000" channel="C9N PY">
     <title>Cápsulas musicales - Año Nuevo</title>
@@ -4116,9 +4167,6 @@
   <programme start="20270103030000 +0000" stop="20270103090000 +0000" channel="C9N PY">
     <title>Fin de transmisión</title>
   </programme>
-  <programme start="20270101010000 +0000" stop="20270101030000 +0000" channel="Latele PY">
-    <title>Esperando el 2027</title>
-  </programme>
   <programme start="20270101030000 +0000" stop="20270101090000 +0000" channel="Latele PY">
     <title>Esperando el 2027</title>
   </programme>
@@ -4131,50 +4179,53 @@
   <programme start="20270102210000 +0000" stop="20270103090000 +0000" channel="Latele PY">
     <title>Especial de Año Nuevo</title>
   </programme>
-  <programme start="20270101013000 +0000" stop="20270102013000 +0000" channel="SNT PY">
+  <programme start="20270101013000 +0000" stop="20270101090000 +0000" channel="SNT PY">
     <title>Concierto Jorge Castro</title>
   </programme>
-  <programme start="20270102013000 +0000" stop="20270102090000 +0000" channel="SNT PY">
-    <title>Concierto Jorge Castro</title>
-  </programme>
-  <programme start="20270102090000 +0000" stop="20270102093000 +0000" channel="SNT PY">
+  <programme start="20270101090000 +0000" stop="20270101093000 +0000" channel="SNT PY">
     <title>Concierto Año Nuevo</title>
   </programme>
-  <programme start="20270102093000 +0000" stop="20270102111500 +0000" channel="SNT PY">
+  <programme start="20270101093000 +0000" stop="20270101111500 +0000" channel="SNT PY">
     <title>Flubber, el invento del siglo</title>
   </programme>
-  <programme start="20270102111500 +0000" stop="20270102131500 +0000" channel="SNT PY">
+  <programme start="20270101111500 +0000" stop="20270101131500 +0000" channel="SNT PY">
     <title>¿Quién engañó a Roger Rabbit?</title>
   </programme>
-  <programme start="20270102131500 +0000" stop="20270102160000 +0000" channel="SNT PY">
+  <programme start="20270101131500 +0000" stop="20270101160000 +0000" channel="SNT PY">
     <title>Piratas del Caribe: El cofre de la muerte</title>
   </programme>
-  <programme start="20270102160000 +0000" stop="20270102190000 +0000" channel="SNT PY">
+  <programme start="20270101160000 +0000" stop="20270101190000 +0000" channel="SNT PY">
     <title>Desfile de Las Rosas 2027</title>
   </programme>
-  <programme start="20270102190000 +0000" stop="20270102214500 +0000" channel="SNT PY">
+  <programme start="20270101190000 +0000" stop="20270101214500 +0000" channel="SNT PY">
     <title>Armagedón</title>
   </programme>
-  <programme start="20270102214500 +0000" stop="20270102234500 +0000" channel="SNT PY">
+  <programme start="20270101214500 +0000" stop="20270101234500 +0000" channel="SNT PY">
     <title>Noticiero central resumen noticias</title>
   </programme>
-  <programme start="20270102234500 +0000" stop="20270103234500 +0000" channel="SNT PY">
+  <programme start="20270101234500 +0000" stop="20270102234500 +0000" channel="SNT PY">
     <title>Concierto Año Nuevo desde Viena</title>
   </programme>
-  <programme start="20270101013000 +0000" stop="20270101031500 +0000" channel="Trece PY">
-    <title>Otro día perdido</title>
+  <programme start="20270102234500 +0000" stop="20270103033000 +0000" channel="SNT PY">
+    <title>Concierto Año Nuevo desde Viena</title>
   </programme>
-  <programme start="20270101031500 +0000" stop="20270101040000 +0000" channel="Trece PY">
-    <title>En síntesis</title>
+  <programme start="20270103033000 +0000" stop="20270103090000 +0000" channel="SNT PY">
+    <title>Cine trasnoche</title>
   </programme>
-  <programme start="20270101040000 +0000" stop="20270101041500 +0000" channel="Trece PY">
-    <title>Cucinare</title>
+  <programme start="20270101000000 +0000" stop="20270101013000 +0000" channel="Trece PY">
+    <title>Extraños en la noche</title>
   </programme>
-  <programme start="20270101041500 +0000" stop="20270101093000 +0000" channel="Trece PY">
+  <programme start="20270101013000 +0000" stop="20270101023000 +0000" channel="Trece PY">
+    <title>Abel Pintos en concierto</title>
+  </programme>
+  <programme start="20270101023000 +0000" stop="20270101030000 +0000" channel="Trece PY">
+    <title>Lo mejor de la música</title>
+  </programme>
+  <programme start="20270101030000 +0000" stop="20270101041500 +0000" channel="Trece PY">
+    <title>Lo mejor de la música</title>
+  </programme>
+  <programme start="20270101041500 +0000" stop="20270101100000 +0000" channel="Trece PY">
     <title>Fin de transmisión</title>
-  </programme>
-  <programme start="20270101093000 +0000" stop="20270101100000 +0000" channel="Trece PY">
-    <title>Tiempo del tiempo</title>
   </programme>
   <programme start="20270101100000 +0000" stop="20270101120000 +0000" channel="Trece PY">
     <title>Arriba argentinos</title>
@@ -4194,19 +4245,22 @@
   <programme start="20270101173000 +0000" stop="20270101191500 +0000" channel="Trece PY">
     <title>La cocina rebelde</title>
   </programme>
-  <programme start="20270101191500 +0000" stop="20270101211500 +0000" channel="Trece PY">
+  <programme start="20270101191500 +0000" stop="20270101213000 +0000" channel="Trece PY">
     <title>Cuestión de peso</title>
   </programme>
-  <programme start="20270101211500 +0000" stop="20270101230000 +0000" channel="Trece PY">
+  <programme start="20270101213000 +0000" stop="20270101230000 +0000" channel="Trece PY">
     <title>Ahora caigo</title>
   </programme>
-  <programme start="20270101230000 +0000" stop="20270102013000 +0000" channel="Trece PY">
+  <programme start="20270101230000 +0000" stop="20270102000000 +0000" channel="Trece PY">
     <title>Telenoche</title>
   </programme>
-  <programme start="20270102013000 +0000" stop="20270102031500 +0000" channel="Trece PY">
+  <programme start="20270102000000 +0000" stop="20270102013000 +0000" channel="Trece PY">
+    <title>Es mi sueño - Los mejores momentos</title>
+  </programme>
+  <programme start="20270102013000 +0000" stop="20270102030000 +0000" channel="Trece PY">
     <title>Otro día perdido</title>
   </programme>
-  <programme start="20270102031500 +0000" stop="20270102034500 +0000" channel="Trece PY">
+  <programme start="20270102030000 +0000" stop="20270102034500 +0000" channel="Trece PY">
     <title>En síntesis</title>
   </programme>
   <programme start="20270102034500 +0000" stop="20270102040000 +0000" channel="Trece PY">
@@ -4247,12 +4301,6 @@
   </programme>
   <programme start="20270103040000 +0000" stop="20270103114500 +0000" channel="Trece PY">
     <title>Fin de transmisión</title>
-  </programme>
-  <programme start="20270101000000 +0000" stop="20270101020000 +0000" channel="Paraguay TV">
-    <title>Ñañembyaty</title>
-  </programme>
-  <programme start="20270101020000 +0000" stop="20270101030000 +0000" channel="Paraguay TV">
-    <title>Paraguay noticias - Edición central</title>
   </programme>
   <programme start="20270101030000 +0000" stop="20270101050000 +0000" channel="Paraguay TV">
     <title>Duplex nacional</title>
@@ -4371,47 +4419,47 @@
   <programme start="20270103010000 +0000" stop="20270104010000 +0000" channel="Paraguay TV">
     <title>Festivales / Conciertos / Musicales</title>
   </programme>
-  <programme start="20270101000000 +0000" stop="20270102000000 +0000" channel="Telefuturo PY">
+  <programme start="20270101000000 +0000" stop="20270101040000 +0000" channel="Telefuturo PY">
     <title>Revolucionando el año nuevo</title>
   </programme>
-  <programme start="20270102000000 +0000" stop="20270102040000 +0000" channel="Telefuturo PY">
-    <title>Revolucionando el año nuevo</title>
-  </programme>
-  <programme start="20270102040000 +0000" stop="20270102080000 +0000" channel="Telefuturo PY">
+  <programme start="20270101040000 +0000" stop="20270101080000 +0000" channel="Telefuturo PY">
     <title>Fin de transmisión</title>
   </programme>
-  <programme start="20270102080000 +0000" stop="20270102090000 +0000" channel="Telefuturo PY">
+  <programme start="20270101080000 +0000" stop="20270101090000 +0000" channel="Telefuturo PY">
     <title>Expreso de año nuevo</title>
   </programme>
-  <programme start="20270102090000 +0000" stop="20270102105000 +0000" channel="Telefuturo PY">
+  <programme start="20270101090000 +0000" stop="20270101105000 +0000" channel="Telefuturo PY">
     <title>Rápido y furioso</title>
   </programme>
-  <programme start="20270102105000 +0000" stop="20270102124500 +0000" channel="Telefuturo PY">
+  <programme start="20270101105000 +0000" stop="20270101124500 +0000" channel="Telefuturo PY">
     <title>Más rápido y más furioso</title>
   </programme>
-  <programme start="20270102124500 +0000" stop="20270102143000 +0000" channel="Telefuturo PY">
+  <programme start="20270101124500 +0000" stop="20270101143000 +0000" channel="Telefuturo PY">
     <title>Rápido y furioso, aún más rápido</title>
   </programme>
-  <programme start="20270102143000 +0000" stop="20270102164500 +0000" channel="Telefuturo PY">
+  <programme start="20270101143000 +0000" stop="20270101164500 +0000" channel="Telefuturo PY">
     <title>Rápidos y furiosos 5in control</title>
   </programme>
-  <programme start="20270102164500 +0000" stop="20270102190000 +0000" channel="Telefuturo PY">
+  <programme start="20270101164500 +0000" stop="20270101190000 +0000" channel="Telefuturo PY">
     <title>Rápidos y furiosos 6</title>
   </programme>
-  <programme start="20270102190000 +0000" stop="20270102212000 +0000" channel="Telefuturo PY">
+  <programme start="20270101190000 +0000" stop="20270101212000 +0000" channel="Telefuturo PY">
     <title>Rápidos y furiosos 7</title>
   </programme>
-  <programme start="20270102212000 +0000" stop="20270102234000 +0000" channel="Telefuturo PY">
+  <programme start="20270101212000 +0000" stop="20270101234000 +0000" channel="Telefuturo PY">
     <title>Rápidos y furiosos 8</title>
   </programme>
-  <programme start="20270102234000 +0000" stop="20270103020000 +0000" channel="Telefuturo PY">
+  <programme start="20270101234000 +0000" stop="20270102020000 +0000" channel="Telefuturo PY">
     <title>Rápidos y furiosos 9</title>
   </programme>
-  <programme start="20270103020000 +0000" stop="20270104020000 +0000" channel="Telefuturo PY">
+  <programme start="20270102020000 +0000" stop="20270103020000 +0000" channel="Telefuturo PY">
     <title>Rápidos y furiosos X</title>
   </programme>
-  <programme start="20270101011500 +0000" stop="20270101030000 +0000" channel="America TV PE">
-    <title>Grupo Niche vs. Grupo 5</title>
+  <programme start="20270103020000 +0000" stop="20270103043000 +0000" channel="Telefuturo PY">
+    <title>Rápidos y furiosos X</title>
+  </programme>
+  <programme start="20270103043000 +0000" stop="20270103082000 +0000" channel="Telefuturo PY">
+    <title>Fin de transmisión</title>
   </programme>
   <programme start="20270101030000 +0000" stop="20270101060000 +0000" channel="America TV PE">
     <title>El reventonazo de fin de año</title>
@@ -4524,12 +4572,6 @@
   <programme start="20270103043000 +0000" stop="20270103060000 +0000" channel="America TV PE">
     <title>¡Asu Mare! 3</title>
   </programme>
-  <programme start="20270101000000 +0000" stop="20270101010000 +0000" channel="Latina PE">
-    <title>Pituca sin Lucas</title>
-  </programme>
-  <programme start="20270101010000 +0000" stop="20270101022000 +0000" channel="Latina PE">
-    <title>Latina noticias central</title>
-  </programme>
   <programme start="20270101022000 +0000" stop="20270101042000 +0000" channel="Latina PE">
     <title>Yo soy</title>
   </programme>
@@ -4622,18 +4664,6 @@
   </programme>
   <programme start="20270103053000 +0000" stop="20270103063000 +0000" channel="Latina PE">
     <title>Espacio alquilado (Nutrisa)</title>
-  </programme>
-  <programme start="20270101000000 +0000" stop="20270101003000 +0000" channel="TV Peru">
-    <title>Destinos y sabores divinos</title>
-  </programme>
-  <programme start="20270101003000 +0000" stop="20270101010000 +0000" channel="TV Peru">
-    <title>Reportaje al Perú</title>
-  </programme>
-  <programme start="20270101010000 +0000" stop="20270101020000 +0000" channel="TV Peru">
-    <title>Hora central</title>
-  </programme>
-  <programme start="20270101020000 +0000" stop="20270101030000 +0000" channel="TV Peru">
-    <title>En pared</title>
   </programme>
   <programme start="20270101030000 +0000" stop="20270101040000 +0000" channel="TV Peru">
     <title>El Congreso Informa</title>
@@ -4782,17 +4812,95 @@
   <programme start="20270103050000 +0000" stop="20270103060000 +0000" channel="TV Peru">
     <title>TV Perú norte</title>
   </programme>
-  <programme start="20270101010000 +0000" stop="20270101020000 +0000" channel="Union Continental Latinoamerica">
+  <programme start="20270101040000 +0000" stop="20270101043000 +0000" channel="Union Continental Latinoamerica">
+    <title>OEA News / UCL News</title>
+  </programme>
+  <programme start="20270101043000 +0000" stop="20270101050000 +0000" channel="Union Continental Latinoamerica">
+    <title>Noticiero portavoz</title>
+  </programme>
+  <programme start="20270101050000 +0000" stop="20270101063000 +0000" channel="Union Continental Latinoamerica">
     <title>Autores en vivo</title>
   </programme>
-  <programme start="20270101020000 +0000" stop="20270101030000 +0000" channel="Union Continental Latinoamerica">
-    <title>Autores en vivo</title>
+  <programme start="20270101063000 +0000" stop="20270101070000 +0000" channel="Union Continental Latinoamerica">
+    <title>El invitado RFI</title>
   </programme>
-  <programme start="20270101030000 +0000" stop="20270101033000 +0000" channel="Union Continental Latinoamerica">
+  <programme start="20270101070000 +0000" stop="20270101093000 +0000" channel="Union Continental Latinoamerica">
+    <title>Hola Mendoza</title>
+  </programme>
+  <programme start="20270101093000 +0000" stop="20270101100000 +0000" channel="Union Continental Latinoamerica">
+    <title>TDC Agro</title>
+  </programme>
+  <programme start="20270101100000 +0000" stop="20270101103000 +0000" channel="Union Continental Latinoamerica">
+    <title>Hecho en Alemania</title>
+  </programme>
+  <programme start="20270101103000 +0000" stop="20270101110000 +0000" channel="Union Continental Latinoamerica">
     <title>¿Cómo te afecta?</title>
   </programme>
-  <programme start="20270101033000 +0000" stop="20270101225900 +0000" channel="Union Continental Latinoamerica">
+  <programme start="20270101110000 +0000" stop="20270101113000 +0000" channel="Union Continental Latinoamerica">
+    <title>Connie sin prisa</title>
+  </programme>
+  <programme start="20270101113000 +0000" stop="20270101120000 +0000" channel="Union Continental Latinoamerica">
+    <title>Fuera de Molde</title>
+  </programme>
+  <programme start="20270101120000 +0000" stop="20270101123000 +0000" channel="Union Continental Latinoamerica">
+    <title>Vinos y placeres</title>
+  </programme>
+  <programme start="20270101123000 +0000" stop="20270101130000 +0000" channel="Union Continental Latinoamerica">
+    <title>Animal del fish</title>
+  </programme>
+  <programme start="20270101130000 +0000" stop="20270101140000 +0000" channel="Union Continental Latinoamerica">
+    <title>Periodismo puro</title>
+  </programme>
+  <programme start="20270101140000 +0000" stop="20270101143000 +0000" channel="Union Continental Latinoamerica">
+    <title>Mundo cooperativo</title>
+  </programme>
+  <programme start="20270101143000 +0000" stop="20270101153000 +0000" channel="Union Continental Latinoamerica">
+    <title>Mi mejor versión</title>
+  </programme>
+  <programme start="20270101153000 +0000" stop="20270101160000 +0000" channel="Union Continental Latinoamerica">
+    <title>Driving</title>
+  </programme>
+  <programme start="20270101160000 +0000" stop="20270101163000 +0000" channel="Union Continental Latinoamerica">
+    <title>Full Contact</title>
+  </programme>
+  <programme start="20270101163000 +0000" stop="20270101173000 +0000" channel="Union Continental Latinoamerica">
+    <title>Todos podemos viajar</title>
+  </programme>
+  <programme start="20270101173000 +0000" stop="20270101180000 +0000" channel="Union Continental Latinoamerica">
+    <title>Jueces x la paz</title>
+  </programme>
+  <programme start="20270101180000 +0000" stop="20270101183000 +0000" channel="Union Continental Latinoamerica">
+    <title>Hecho en Alemania</title>
+  </programme>
+  <programme start="20270101183000 +0000" stop="20270101190000 +0000" channel="Union Continental Latinoamerica">
+    <title>¿Cómo te afecta?</title>
+  </programme>
+  <programme start="20270101190000 +0000" stop="20270101210000 +0000" channel="Union Continental Latinoamerica">
+    <title>Especiales CGTN</title>
+  </programme>
+  <programme start="20270101210000 +0000" stop="20270101213000 +0000" channel="Union Continental Latinoamerica">
     <title>El invitado RFI</title>
+  </programme>
+  <programme start="20270101213000 +0000" stop="20270101220000 +0000" channel="Union Continental Latinoamerica">
+    <title>OEA News / UCL News</title>
+  </programme>
+  <programme start="20270101220000 +0000" stop="20270101223000 +0000" channel="Union Continental Latinoamerica">
+    <title>OEA News / UCL News</title>
+  </programme>
+  <programme start="20270101223000 +0000" stop="20270101233000 +0000" channel="Union Continental Latinoamerica">
+    <title>Conversando la noche</title>
+  </programme>
+  <programme start="20270101233000 +0000" stop="20270102010000 +0000" channel="Union Continental Latinoamerica">
+    <title>Noche de furia</title>
+  </programme>
+  <programme start="20270102010000 +0000" stop="20270102020000 +0000" channel="Union Continental Latinoamerica">
+    <title>Autores en vivo</title>
+  </programme>
+  <programme start="20270102020000 +0000" stop="20270102030000 +0000" channel="Union Continental Latinoamerica">
+    <title>Autores en vivo</title>
+  </programme>
+  <programme start="20270102030000 +0000" stop="20270102225900 +0000" channel="Union Continental Latinoamerica">
+    <title>Autores en vivo</title>
   </programme>
   <programme start="20270101000000 +0000" stop="20270101010000 +0000" channel="Ve Plus VE">
     <title>Casos de Familia</title>
@@ -5484,17 +5592,8 @@
   <programme start="20270103044500 +0000" stop="20270103064500 +0000" channel="Venevision">
     <title>Súper sábado sensacional</title>
   </programme>
-  <programme start="20270101000000 +0000" stop="20270101010000 +0000" channel="VTV VE">
-    <title>Entrevista</title>
-  </programme>
-  <programme start="20270101010000 +0000" stop="20270101023000 +0000" channel="VTV VE">
-    <title>Silva en la noche</title>
-  </programme>
-  <programme start="20270101023000 +0000" stop="20270101030000 +0000" channel="VTV VE">
-    <title>Noticiero Internacional</title>
-  </programme>
-  <programme start="20270101030000 +0000" stop="20270101040000 +0000" channel="VTV VE">
-    <title>La noticia estelar</title>
+  <programme start="20270101000000 +0000" stop="20270101040000 +0000" channel="VTV VE">
+    <title>Especial navideño</title>
   </programme>
   <programme start="20270101040000 +0000" stop="20270101050000 +0000" channel="VTV VE">
     <title>Himno nacional de la República Bolivariana de Venezuela</title>
@@ -5506,19 +5605,22 @@
     <title>Compacto informativo</title>
   </programme>
   <programme start="20270101080000 +0000" stop="20270101093000 +0000" channel="VTV VE">
-    <title>Compacto informativo</title>
+    <title>Compacto informativo redifusión</title>
   </programme>
   <programme start="20270101093000 +0000" stop="20270101100000 +0000" channel="VTV VE">
     <title>Compacto informativo</title>
   </programme>
   <programme start="20270101100000 +0000" stop="20270101120000 +0000" channel="VTV VE">
-    <title>Entrevistas</title>
+    <title>Sector agricola y porcino</title>
   </programme>
   <programme start="20270101120000 +0000" stop="20270101130000 +0000" channel="VTV VE">
     <title>Especial Fin de Año</title>
   </programme>
-  <programme start="20270101130000 +0000" stop="20270101140000 +0000" channel="VTV VE">
-    <title>Juegos parasuramericanos valledupar / Juegos cetroamericanos y del caribe.</title>
+  <programme start="20270101130000 +0000" stop="20270101133000 +0000" channel="VTV VE">
+    <title>Deportes redifusión</title>
+  </programme>
+  <programme start="20270101133000 +0000" stop="20270101140000 +0000" channel="VTV VE">
+    <title>Clásico mundial</title>
   </programme>
   <programme start="20270101140000 +0000" stop="20270101143000 +0000" channel="VTV VE">
     <title>Ruta del pan de jamón</title>
@@ -5527,10 +5629,10 @@
     <title>La gaita, parranda y aguinaldos</title>
   </programme>
   <programme start="20270101150000 +0000" stop="20270101170000 +0000" channel="VTV VE">
-    <title>Entrevista</title>
+    <title>Zonas turisticas especiales</title>
   </programme>
   <programme start="20270101170000 +0000" stop="20270101180000 +0000" channel="VTV VE">
-    <title>Entrevista</title>
+    <title>Construir la paz desde lo cotidiano</title>
   </programme>
   <programme start="20270101180000 +0000" stop="20270101183000 +0000" channel="VTV VE">
     <title>Ruta del pan de jamón</title>
@@ -5539,16 +5641,16 @@
     <title>La gaita, parranda y aguinaldos</title>
   </programme>
   <programme start="20270101190000 +0000" stop="20270101200000 +0000" channel="VTV VE">
-    <title>Entrevista</title>
+    <title>Proyeccion economica</title>
   </programme>
   <programme start="20270101200000 +0000" stop="20270101213000 +0000" channel="VTV VE">
-    <title>Grandes ligas 2026</title>
+    <title>Santa Fe</title>
   </programme>
   <programme start="20270101213000 +0000" stop="20270101220000 +0000" channel="VTV VE">
     <title>La noticia vespertina</title>
   </programme>
   <programme start="20270101220000 +0000" stop="20270101230000 +0000" channel="VTV VE">
-    <title>Entrevista</title>
+    <title>Fin de año - Martin pulgar</title>
   </programme>
   <programme start="20270101230000 +0000" stop="20270102000000 +0000" channel="VTV VE">
     <title>La noticia estelar</title>
@@ -5560,7 +5662,7 @@
     <title>Silva en la noche</title>
   </programme>
   <programme start="20270102023000 +0000" stop="20270102030000 +0000" channel="VTV VE">
-    <title>Avances tecnológicos</title>
+    <title>Noticiero Internacional</title>
   </programme>
   <programme start="20270102030000 +0000" stop="20270102040000 +0000" channel="VTV VE">
     <title>La noticia estelar</title>
